@@ -2,8 +2,16 @@
  * Aitmaad Engineering - Aura (Premium Visual Layer)
  * Loaded last, after polish.css. Elevates the existing black + signal-red
  * (logo-sampled) system with depth, glow, sheen and ambient atmosphere.
- * All effects are subtle, class-scoped to real components, and reduced-motion safe.
+ * Palette: "Graphite & Ember" — signal red brand + a copper/amber secondary
+ * accent for a warmer, premium industrial feel. All effects are subtle,
+ * class-scoped to real components, and reduced-motion safe.
  */
+
+:root {
+  --ember-500: #F2A33C;  /* copper / amber secondary accent */
+  --ember-600: #D9871E;
+  --ember-glow: rgba(242, 163, 60, 0.18);
+}
 
 /* ------------------------------------------------------------------ *
  * 1. Ambient atmosphere — a faint red glow + fine grain so flat dark
@@ -17,7 +25,8 @@ body::before {
   pointer-events: none;
   background:
     radial-gradient(60% 50% at 85% 0%, rgba(238, 28, 37, 0.10), transparent 60%),
-    radial-gradient(50% 40% at 0% 100%, rgba(79, 168, 255, 0.05), transparent 60%);
+    radial-gradient(45% 40% at 10% 15%, var(--ember-glow), transparent 60%),
+    radial-gradient(50% 40% at 0% 100%, rgba(79, 168, 255, 0.04), transparent 60%);
 }
 /* Keep real content above the ambient layer. */
 .site-header, main, footer, .site-footer { position: relative; z-index: 1; }
@@ -133,9 +142,21 @@ section + section::before {
 }
 
 /* ------------------------------------------------------------------ *
- * 7. Eyebrow labels get a subtle red glow dot (ties to brand).
+ * 7. Ember secondary accent — eyebrows and secondary buttons pick up the
+ *    warm copper tone so the palette reads as "Graphite & Ember", not red-only.
  * ------------------------------------------------------------------ */
-.eyebrow { letter-spacing: 0.18em; }
+.eyebrow { letter-spacing: 0.18em; color: var(--ember-500); }
+.eyebrow::before { background: var(--ember-500) !important; }
+
+.btn-secondary-light, .btn-secondary-dark {
+  transition: color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.btn-secondary-light:hover, .btn-secondary-dark:hover {
+  border-color: var(--ember-500);
+  color: var(--ember-500);
+  box-shadow: 0 0 0 1px var(--ember-glow), 0 8px 22px -10px var(--ember-glow);
+}
+.btn-arrow:hover { color: var(--ember-500); }
 
 /* ------------------------------------------------------------------ *
  * 8. Respect reduced motion — freeze animated accents.
