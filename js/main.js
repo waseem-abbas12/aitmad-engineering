@@ -3,9 +3,9 @@
  * Spec: Sections 5, 6, 8, 12
  */
 
-import { i18n } from './i18n.js?v=3';
+import { i18n } from './i18n.js?v=4';
 import { Hero3DScene } from './hero3d.js';
-import { ProjectsManager } from './projects.js';
+import { ProjectsManager } from './projects.js?v=4';
 import { QuoteFormHandler } from './forms.js';
 import { testimonials } from '../data/testimonials.js';
 import { AnimationEngine } from './animations.js';

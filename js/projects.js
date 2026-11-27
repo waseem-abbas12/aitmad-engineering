@@ -217,6 +217,8 @@ export class ProjectsManager {
     if (this.currentFilter !== 'All') {
       filtered = filtered.filter(p => p.category.toLowerCase() === this.currentFilter.toLowerCase());
     }
+    const categoryPriority = { warehouse: 0, industrial: 1, commercial: 2, institutional: 3, agricultural: 4 };
+    filtered = [...filtered].sort((a, b) => (categoryPriority[a.category.toLowerCase()] ?? 9) - (categoryPriority[b.category.toLowerCase()] ?? 9));
     const displayed = filtered.slice(0, limit);
     this.renderCustomList(container, displayed, editorialLayout);
   }

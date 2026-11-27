@@ -19,8 +19,8 @@ export const translations = {
     // Hero
     hero_eyebrow: "Steel Building Specialists",
     hero_live_badge: "Pakistan's #1 Certified PEB & Structural Steel Specialists",
-    hero_title_lead: "Turnkey Pre-Engineered Steel Buildings & ",
-    hero_title_accent: "High-Bay Warehouses",
+    hero_title_lead: "Turnkey Pre‑Engineered Steel Buildings & ",
+    hero_title_accent: "High‑Bay Warehouses",
     hero_sub: "From Tekla LOD 400 engineering to certified fabrication and rapid nationwide site erection — 100+ delivered facilities across Pakistan.",
     hero_point_1: "<strong>Turnkey PEB:</strong> Column-Free Spans up to 90m",
     hero_point_2: "<strong>Certified Steel:</strong> ASTM A572 Grade 50 & AWS Certified",
