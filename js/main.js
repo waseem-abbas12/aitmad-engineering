@@ -3,7 +3,7 @@
  * Spec: Sections 5, 6, 8, 12
  */
 
-import { i18n } from './i18n.js';
+import { i18n } from './i18n.js?v=3';
 import { Hero3DScene } from './hero3d.js';
 import { ProjectsManager } from './projects.js';
 import { QuoteFormHandler } from './forms.js';

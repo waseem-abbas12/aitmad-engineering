@@ -121,6 +121,14 @@ export const translations = {
     testimonials_h2: "Voices of Industrial Trust",
 
     // Final CTA
+    // Areas We Serve (GEO)
+    areas_eyebrow: "Nationwide Coverage",
+    areas_h2: "Pre-Engineered Buildings Across Pakistan",
+    areas_sub: "From our Lahore design office we deliver PEB sheds, warehouses, factories and structural steel turnkey — in every major industrial hub of Pakistan.",
+    // FAQ (AEO)
+    faq_eyebrow: "Frequently Asked Questions",
+    faq_h2: "Everything About Pre-Engineered Steel Buildings",
+    faq_sub: "Clear answers on cost, timelines, spans and coverage — the questions engineers and plant owners ask us most.",
     cta_h2: "Let's Build Something That Lasts.",
     cta_sub: "Tell us about your project dimensions, location, and operational requirements. Our senior structural engineers respond with preliminary estimates within 24 hours.",
     cta_whatsapp: "Chat on WhatsApp",
@@ -265,6 +273,13 @@ export const translations = {
     testimonials_h2: "صنعتکاروں کے تاثرات",
 
     // Final CTA
+    areas_eyebrow: "ملک گیر خدمات",
+    areas_h2: "پاکستان بھر میں پری انجینئرڈ عمارتیں",
+    areas_sub: "ہمارے لاہور ڈیزائن آفس سے ہم PEB شیڈز، ویئر ہاؤسز، فیکٹریاں اور اسٹرکچرل اسٹیل ٹرن کی بنیاد پر پاکستان کے ہر بڑے صنعتی مرکز میں فراہم کرتے ہیں۔",
+    faq_eyebrow: "اکثر پوچھے جانے والے سوالات",
+    faq_h2: "پری انجینئرڈ اسٹیل عمارتوں کے بارے میں سب کچھ",
+    faq_sub: "لاگت، دورانیہ، اسپین اور کوریج پر واضح جوابات — وہ سوالات جو انجینئرز اور پلانٹ مالکان ہم سے سب سے زیادہ پوچھتے ہیں۔",
+
     cta_h2: "آئیے ایک پائیدار عمارت تعمیر کریں۔",
     cta_sub: "ہمیں اپنے پروجیکٹ کی تفصیلات، رقبہ اور مقام بتائیں۔ ہمارے سینئر اسٹرکچرل انجینئرز 24 گھنٹوں میں تخمینہ فراہم کریں گے۔",
     cta_whatsapp: "واٹس ایپ پر رابطہ کریں",
