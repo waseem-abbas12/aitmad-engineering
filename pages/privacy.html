@@ -130,6 +130,10 @@
       <a href="../index.html" class="site-logo" aria-label="Aitmaad Engineering Home">
         <img src="../assets/logo.svg" alt="ATMAAD ENGINEERING" class="site-logo-img" width="170" height="57" decoding="async">
       </a>
+            <button class="lang-toggle-btn" aria-label="Toggle language between English and Urdu">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span>اردو</span>
+      </button>
       <a href="../index.html" class="btn btn-primary btn-sm"><span>Return Home</span></a>
     </div>
   </header>
@@ -242,5 +246,9 @@
     </a>
   </nav>
 
+  <script type="module">
+    import { i18n } from '../js/i18n.js';
+    document.querySelectorAll('.lang-toggle-btn').forEach(function(b){ b.addEventListener('click', function(){ i18n.toggleLanguage(); }); });
+  </script>
 </body>
 </html>
