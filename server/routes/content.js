@@ -5,9 +5,9 @@ import { authenticateToken } from '../middleware/auth.js';
 const router = express.Router();
 
 // GET /api/content - All public content
-router.get('/', (req, res) => {
+router.get('/', async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     res.json({
       success: true,
       siteSettings: db.siteSettings || {},
@@ -28,11 +28,11 @@ router.get('/', (req, res) => {
 });
 
 // Helper for saving section
-function updateSection(key, req, res) {
+async function updateSection(key, req, res) {
   try {
-    const db = getDB();
+    const db = await getDB();
     db[key] = Array.isArray(req.body) ? req.body : { ...db[key], ...req.body };
-    saveDB(db);
+    await saveDB(db);
     res.json({ success: true, message: `${key} updated successfully`, [key]: db[key] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });

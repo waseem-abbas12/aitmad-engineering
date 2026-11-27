@@ -31,7 +31,9 @@
   <link rel="stylesheet" href="css/tokens.css?v=7">
   <link rel="stylesheet" href="css/base.css?v=7">
   <link rel="stylesheet" href="css/components.css?v=7">
-  <link rel="stylesheet" href="css/pages.css?v=7">
+  <link rel="stylesheet" href="css/pages.css?v=8">
+  <link rel="stylesheet" href="css/polish.css?v=1">
+  <link rel="stylesheet" href="css/aura.css?v=1">
 
   <!-- Tailwind CSS CDN & Brand Configuration -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -94,6 +96,120 @@
     }
   }
   </script>
+  <!-- SEO-SCHEMA (auto) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "GeneralContractor",
+        "Organization"
+      ],
+      "@id": "https://aitmaadengineering.com/#business",
+      "name": "Aitmaad Engineering (Pvt.) Ltd.",
+      "alternateName": "اعتماد انجینئرنگ",
+      "url": "https://aitmaadengineering.com",
+      "logo": "https://aitmaadengineering.com/assets/logo.svg",
+      "image": "https://aitmaadengineering.com/assets/projects/project-1.webp",
+      "telephone": "+92-300-4589192",
+      "email": "aitmaadengineering@gmail.com",
+      "foundingDate": "2014",
+      "priceRange": "$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "First Floor, 102 Park View, Quaid Commercial, Opposite Eiffel Tower, Bahria Town",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "53720",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.3684,
+        "longitude": 74.2122
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Pakistan"
+      },
+      "sameAs": [
+        "https://facebook.com/aitmaadengineering",
+        "https://linkedin.com/company/aitmaad-engineering",
+        "https://instagram.com/aitmaadengineering",
+        "https://youtube.com/@aitmaadengineering"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aitmaadengineering.com/#website",
+      "url": "https://aitmaadengineering.com",
+      "name": "Aitmaad Engineering",
+      "inLanguage": [
+        "en",
+        "ur"
+      ],
+      "publisher": {
+        "@id": "https://aitmaadengineering.com/#business"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aitmaadengineering.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Home",
+          "item": "https://aitmaadengineering.com/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Aitmaad Engineering do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aitmaad Engineering is a Pakistani firm specialising in pre-engineered steel buildings (PEB), structural steel fabrication, warehouses, cold storage, factories and turnkey industrial construction."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Aitmaad Engineering located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The head office is in Bahria Town, Lahore, Punjab, and Aitmaad delivers projects nationwide across Pakistan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes Aitmaad different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Certified engineering (LOD 400 detailing), AWS welding standards, 2M+ safe man-hours, rapid 60–90 day erection and turnkey delivery from design to site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share your building dimensions and location through the Request a Quote form or WhatsApp, and Aitmaad’s engineers will respond with a turnkey proposal."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <!-- Accessibility Skip Link -->
@@ -108,7 +224,7 @@
 
   <!-- Preloader Screen (Spec 5.5) -->
   <div class="preloader" id="site-preloader">
-    <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="preloader-logo" style="width: 220px; height: auto; margin-bottom: 20px; filter: drop-shadow(0 4px 16px rgba(238, 28, 37, 0.4));">
+    <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="preloader-logo" style="width: 220px; height: auto; margin-bottom: 20px; filter: drop-shadow(0 4px 16px rgba(238, 28, 37, 0.4));" decoding="async">
     <div class="preloader-text" style="color: var(--steel-light); letter-spacing: 0.32em; font-size: 0.78rem;">BUILT ON TRUST • ENGINEERED IN STEEL</div>
   </div>
 
@@ -120,7 +236,7 @@
     <div class="container header-container">
       <!-- Logo -->
       <a href="index.html" class="site-logo" aria-label="Aitmaad Engineering Home">
-        <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="site-logo-img" width="170" height="57">
+        <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="site-logo-img" width="170" height="57" decoding="async">
       </a>
 
       <!-- Desktop Nav (Spec 5.1) -->
@@ -326,7 +442,7 @@
           <div class="hero-visual-col">
             <div class="hero-project-spotlight">
               <div class="spotlight-image-container">
-                <img src="assets/projects/project-2.webp" alt="Falcon Logistics High-Bay Distribution Terminal" class="spotlight-img" width="560" height="380" loading="eager" fetchpriority="high">
+                <img src="assets/projects/project-2.webp" alt="Falcon Logistics High-Bay Distribution Terminal" class="spotlight-img" width="560" height="380" loading="eager" fetchpriority="high" decoding="async">
                 <div class="spotlight-overlay"></div>
                 <div class="spotlight-badge">
                   <span class="spotlight-beacon"></span>
@@ -511,7 +627,7 @@
         <div class="about-preview-grid reveal-up">
           <!-- Image with Copper Corner Brackets & Floating Badge -->
           <div class="corner-frame about-img-wrap">
-            <img src="assets/projects/project-1.webp" alt="Aitmaad Engineering High-Tolerance Steel Structure Erection" loading="lazy">
+            <img src="assets/projects/project-1.webp" alt="Aitmaad Engineering High-Tolerance Steel Structure Erection" loading="lazy" decoding="async">
             <div class="since-badge">
               <span class="since-badge-num"><span class="counter-val" data-target="10">0</span>+</span>
               <span class="since-badge-lbl" data-i18n="since_label">Years Excellence</span>
@@ -641,7 +757,7 @@
 
           <!-- 1. Bento Card: PEB -->
           <a href="pages/service-peb.html" class="bento-card">
-            <img src="assets/projects/project-2.webp" alt="Pre-Engineered Steel Building Project" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-2.webp" alt="Pre-Engineered Steel Building Project" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -664,7 +780,7 @@
 
           <!-- 2. Bento Card: Structural Fabrication -->
           <a href="pages/service-structural-steel.html" class="bento-card">
-            <img src="assets/projects/project-5.webp" alt="Heavy Steel Fabrication & Crane Gantry" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-5.webp" alt="Heavy Steel Fabrication & Crane Gantry" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -686,7 +802,7 @@
 
           <!-- 3. Bento Card: Warehouses & Cold Storage -->
           <a href="pages/service-warehouses.html" class="bento-card">
-            <img src="assets/projects/project-6.webp" alt="Cold Storage and High Bay Warehouse" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-6.webp" alt="Cold Storage and High Bay Warehouse" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -708,7 +824,7 @@
 
           <!-- 4. Bento Card: Factories & Sheds -->
           <a href="pages/service-factories.html" class="bento-card">
-            <img src="assets/projects/project-3.webp" alt="Textile Complex and Manufacturing Shed" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-3.webp" alt="Textile Complex and Manufacturing Shed" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -730,7 +846,7 @@
 
           <!-- 5. Bento Card: Roofing & Cladding -->
           <a href="pages/service-roofing.html" class="bento-card">
-            <img src="assets/projects/project-7.webp" alt="Standing Seam Roofing and Envelope Project" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-7.webp" alt="Standing Seam Roofing and Envelope Project" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -752,7 +868,7 @@
 
           <!-- 6. Bento Card: BIM Consultancy -->
           <a href="pages/service-consultancy.html" class="bento-card">
-            <img src="assets/projects/project-10.webp" alt="Tekla LOD 400 BIM and Structural Engineering Modeling" class="bento-card-bg" loading="lazy">
+            <img src="assets/projects/project-10.webp" alt="Tekla LOD 400 BIM and Structural Engineering Modeling" class="bento-card-bg" loading="lazy" decoding="async">
             <div class="bento-card-overlay"></div>
             <div class="bento-card-content">
               <div class="bento-icon-badge">
@@ -1203,7 +1319,7 @@
         <!-- Col 1: About & Logo -->
         <div>
           <a href="index.html" class="site-logo" aria-label="Aitmaad Engineering Home" style="margin-bottom: 20px;">
-            <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="site-logo-img" width="180" height="61">
+            <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="site-logo-img" width="180" height="61" decoding="async">
           </a>
           <p style="color: var(--steel-light); font-size: 0.88rem; line-height: 1.65; max-width: 320px;" data-i18n="footer_tagline">
             Built on Trust. Engineered in Steel. Delivering Pakistan's premier pre-engineered buildings and industrial steel infrastructure with 10+ years of engineering excellence.

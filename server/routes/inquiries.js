@@ -1,11 +1,12 @@
 import express from 'express';
 import { getDB, saveDB } from '../db.js';
 import { authenticateToken } from '../middleware/auth.js';
+import { publicFormLimiter } from '../middleware/security.js';
 
 const router = express.Router();
 
 // POST /api/inquiries - Public form submission (from contact/quote forms)
-router.post('/', (req, res) => {
+router.post('/', publicFormLimiter, async (req, res) => {
   try {
     const { name, phone, email, projectType, dimensions, location, message } = req.body;
 
@@ -13,7 +14,7 @@ router.post('/', (req, res) => {
       return res.status(400).json({ success: false, message: 'Name and phone number are required' });
     }
 
-    const db = getDB();
+    const db = await getDB();
     if (!db.inquiries) db.inquiries = [];
 
     const newInquiry = {
@@ -30,7 +31,7 @@ router.post('/', (req, res) => {
     };
 
     db.inquiries.unshift(newInquiry);
-    saveDB(db);
+    await saveDB(db);
 
     res.status(201).json({
       success: true,
@@ -44,9 +45,9 @@ router.post('/', (req, res) => {
 });
 
 // GET /api/inquiries - List all inquiries (Protected)
-router.get('/', authenticateToken, (req, res) => {
+router.get('/', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     res.json({ success: true, inquiries: db.inquiries || [] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -54,9 +55,9 @@ router.get('/', authenticateToken, (req, res) => {
 });
 
 // PATCH /api/inquiries/:id - Update status (Protected)
-router.patch('/:id', authenticateToken, (req, res) => {
+router.patch('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.inquiries.findIndex(i => i.id === id);
 
@@ -66,7 +67,7 @@ router.patch('/:id', authenticateToken, (req, res) => {
 
     const { status } = req.body;
     db.inquiries[index].status = status || db.inquiries[index].status;
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Status updated', inquiry: db.inquiries[index] });
   } catch (err) {
@@ -75,9 +76,9 @@ router.patch('/:id', authenticateToken, (req, res) => {
 });
 
 // DELETE /api/inquiries/:id (Protected)
-router.delete('/:id', authenticateToken, (req, res) => {
+router.delete('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.inquiries.findIndex(i => i.id === id);
 
@@ -86,7 +87,7 @@ router.delete('/:id', authenticateToken, (req, res) => {
     }
 
     const deleted = db.inquiries.splice(index, 1)[0];
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Inquiry deleted', deleted });
   } catch (err) {

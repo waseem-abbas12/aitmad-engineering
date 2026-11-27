@@ -5,9 +5,9 @@ import { authenticateToken } from '../middleware/auth.js';
 const router = express.Router();
 
 // GET /api/testimonials
-router.get('/', (req, res) => {
+router.get('/', async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     res.json({ success: true, testimonials: db.testimonials || [] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -15,9 +15,9 @@ router.get('/', (req, res) => {
 });
 
 // POST /api/testimonials (Protected)
-router.post('/', authenticateToken, (req, res) => {
+router.post('/', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const newTest = req.body;
 
     if (!newTest.quote || !newTest.author || !newTest.company) {
@@ -39,7 +39,7 @@ router.post('/', authenticateToken, (req, res) => {
     };
 
     db.testimonials.push(testimonial);
-    saveDB(db);
+    await saveDB(db);
 
     res.status(201).json({ success: true, message: 'Testimonial added successfully', testimonial });
   } catch (err) {
@@ -48,9 +48,9 @@ router.post('/', authenticateToken, (req, res) => {
 });
 
 // PUT /api/testimonials/:id (Protected)
-router.put('/:id', authenticateToken, (req, res) => {
+router.put('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.testimonials.findIndex(t => String(t.id) === String(id));
 
@@ -68,7 +68,7 @@ router.put('/:id', authenticateToken, (req, res) => {
       rating: Number(update.rating) || current.rating
     };
 
-    saveDB(db);
+    await saveDB(db);
     res.json({ success: true, message: 'Testimonial updated successfully', testimonial: db.testimonials[index] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -76,9 +76,9 @@ router.put('/:id', authenticateToken, (req, res) => {
 });
 
 // DELETE /api/testimonials/:id (Protected)
-router.delete('/:id', authenticateToken, (req, res) => {
+router.delete('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.testimonials.findIndex(t => String(t.id) === String(id));
 
@@ -87,7 +87,7 @@ router.delete('/:id', authenticateToken, (req, res) => {
     }
 
     const deleted = db.testimonials.splice(index, 1)[0];
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Testimonial deleted successfully', deleted });
   } catch (err) {

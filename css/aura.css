@@ -1,0 +1,148 @@
+/**
+ * Aitmaad Engineering - Aura (Premium Visual Layer)
+ * Loaded last, after polish.css. Elevates the existing black + signal-red
+ * (logo-sampled) system with depth, glow, sheen and ambient atmosphere.
+ * All effects are subtle, class-scoped to real components, and reduced-motion safe.
+ */
+
+/* ------------------------------------------------------------------ *
+ * 1. Ambient atmosphere — a faint red glow + fine grain so flat dark
+ *    surfaces feel deep and premium instead of plain black.
+ * ------------------------------------------------------------------ */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 50% at 85% 0%, rgba(238, 28, 37, 0.10), transparent 60%),
+    radial-gradient(50% 40% at 0% 100%, rgba(79, 168, 255, 0.05), transparent 60%);
+}
+/* Keep real content above the ambient layer. */
+.site-header, main, footer, .site-footer { position: relative; z-index: 1; }
+
+/* ------------------------------------------------------------------ *
+ * 2. Premium primary button — metallic sheen sweep on hover + red glow.
+ * ------------------------------------------------------------------ */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 60%;
+  height: 100%;
+  z-index: 1;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transform: skewX(-18deg);
+  transition: left 0.6s var(--ease-out, ease);
+  pointer-events: none;
+}
+.btn-primary:hover::after { left: 140%; }
+.btn-primary:hover {
+  box-shadow: var(--shadow-red, 0 8px 24px rgba(238, 28, 37, 0.35)),
+              0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+}
+
+/* ------------------------------------------------------------------ *
+ * 3. Cards — deeper, layered elevation + a red edge-light on hover so
+ *    the project / bento / stat grids read as crafted, not flat.
+ * ------------------------------------------------------------------ */
+.bento-card, .stat-card, .pathway-card {
+  transition: transform 0.4s var(--ease-out, ease),
+              box-shadow 0.4s var(--ease-out, ease),
+              border-color 0.4s ease;
+}
+.bento-card:hover, .pathway-card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 24px 50px -12px rgba(4, 8, 11, 0.55),
+    0 0 0 1px rgba(238, 28, 37, 0.25),
+    0 -1px 0 0 rgba(255, 255, 255, 0.04) inset;
+}
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px -14px rgba(4, 8, 11, 0.5), 0 0 0 1px rgba(238, 28, 37, 0.22);
+}
+
+/* Subtle moving highlight across the bento image on hover (depth cue). */
+.bento-card-bg { transition: transform 0.9s var(--ease-out, ease), filter 0.5s ease; }
+.bento-card:hover .bento-card-bg { transform: scale(1.06); filter: saturate(1.08) contrast(1.04); }
+
+/* ------------------------------------------------------------------ *
+ * 4. Hero accent word — animated gradient underline for a flagship feel.
+ * ------------------------------------------------------------------ */
+.hero-keyword-accent {
+  position: relative;
+  background: linear-gradient(100deg, var(--red-400, #FF3B30), var(--red-600, #D0171F));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-keyword-accent::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.12em;
+  height: 3px;
+  width: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--red-500, #EE1C25), transparent);
+  transform-origin: left;
+  animation: aura-underline 2.4s var(--ease-out, ease) both;
+}
+@keyframes aura-underline {
+  from { transform: scaleX(0); opacity: 0; }
+  to   { transform: scaleX(1); opacity: 1; }
+}
+
+/* ------------------------------------------------------------------ *
+ * 5. Live pill — soft pulsing glow (flagship "we're active" signal).
+ * ------------------------------------------------------------------ */
+.hero-live-pill {
+  box-shadow: 0 0 0 0 rgba(238, 28, 37, 0.45);
+  animation: aura-pulse 2.6s ease-in-out infinite;
+}
+@keyframes aura-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(238, 28, 37, 0.40); }
+  50%      { box-shadow: 0 0 0 10px rgba(238, 28, 37, 0); }
+}
+
+/* ------------------------------------------------------------------ *
+ * 6. Section rhythm — a faint top hairline on major dark sections so
+ *    the page reads as distinct, engineered bands.
+ * ------------------------------------------------------------------ */
+section + section {
+  position: relative;
+}
+section + section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1200px, 90%);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(238, 28, 37, 0.25), transparent);
+  opacity: 0.6;
+}
+
+/* ------------------------------------------------------------------ *
+ * 7. Eyebrow labels get a subtle red glow dot (ties to brand).
+ * ------------------------------------------------------------------ */
+.eyebrow { letter-spacing: 0.18em; }
+
+/* ------------------------------------------------------------------ *
+ * 8. Respect reduced motion — freeze animated accents.
+ * ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary::after { display: none; }
+  .hero-keyword-accent::after { animation: none; transform: scaleX(1); opacity: 1; }
+  .hero-live-pill { animation: none; }
+  .bento-card:hover, .pathway-card:hover, .stat-card:hover { transform: none; }
+}

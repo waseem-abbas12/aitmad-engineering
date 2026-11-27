@@ -5,9 +5,9 @@ import { authenticateToken } from '../middleware/auth.js';
 const router = express.Router();
 
 // GET /api/projects - Public / Admin list
-router.get('/', (req, res) => {
+router.get('/', async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     res.json({ success: true, projects: db.projects || [] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -15,9 +15,9 @@ router.get('/', (req, res) => {
 });
 
 // GET /api/projects/:idOrSlug
-router.get('/:idOrSlug', (req, res) => {
+router.get('/:idOrSlug', async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const param = req.params.idOrSlug;
     const project = db.projects.find(p => p.id === param || p.slug === param);
     if (!project) {
@@ -30,9 +30,9 @@ router.get('/:idOrSlug', (req, res) => {
 });
 
 // POST /api/projects - Create project (Protected)
-router.post('/', authenticateToken, (req, res) => {
+router.post('/', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const newProj = req.body;
 
     if (!newProj.title) {
@@ -75,7 +75,7 @@ router.post('/', authenticateToken, (req, res) => {
     };
 
     db.projects.unshift(project);
-    saveDB(db);
+    await saveDB(db);
 
     res.status(201).json({ success: true, message: 'Project created successfully', project });
   } catch (err) {
@@ -85,9 +85,9 @@ router.post('/', authenticateToken, (req, res) => {
 });
 
 // PUT /api/projects/:id - Update project (Protected)
-router.put('/:id', authenticateToken, (req, res) => {
+router.put('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.projects.findIndex(p => p.id === id || p.slug === id);
 
@@ -108,7 +108,7 @@ router.put('/:id', authenticateToken, (req, res) => {
     };
 
     db.projects[index] = updatedProject;
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Project updated successfully', project: updatedProject });
   } catch (err) {
@@ -118,9 +118,9 @@ router.put('/:id', authenticateToken, (req, res) => {
 });
 
 // DELETE /api/projects/:id - Delete project (Protected)
-router.delete('/:id', authenticateToken, (req, res) => {
+router.delete('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.projects.findIndex(p => p.id === id || p.slug === id);
 
@@ -129,7 +129,7 @@ router.delete('/:id', authenticateToken, (req, res) => {
     }
 
     const deleted = db.projects.splice(index, 1)[0];
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Project deleted successfully', deleted });
   } catch (err) {

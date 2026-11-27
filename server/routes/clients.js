@@ -5,9 +5,9 @@ import { authenticateToken } from '../middleware/auth.js';
 const router = express.Router();
 
 // GET /api/clients
-router.get('/', (req, res) => {
+router.get('/', async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     res.json({ success: true, clients: db.clientsMarquee || [] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -15,9 +15,9 @@ router.get('/', (req, res) => {
 });
 
 // POST /api/clients (Protected)
-router.post('/', authenticateToken, (req, res) => {
+router.post('/', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const { name, logo } = req.body;
 
     if (!name) {
@@ -32,7 +32,7 @@ router.post('/', authenticateToken, (req, res) => {
 
     if (!db.clientsMarquee) db.clientsMarquee = [];
     db.clientsMarquee.push(newClient);
-    saveDB(db);
+    await saveDB(db);
 
     res.status(201).json({ success: true, message: 'Client added to marquee', client: newClient });
   } catch (err) {
@@ -41,9 +41,9 @@ router.post('/', authenticateToken, (req, res) => {
 });
 
 // PUT /api/clients/:id (Protected)
-router.put('/:id', authenticateToken, (req, res) => {
+router.put('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.clientsMarquee.findIndex(c => c.id === id);
 
@@ -58,7 +58,7 @@ router.put('/:id', authenticateToken, (req, res) => {
       logo: logo !== undefined ? logo : db.clientsMarquee[index].logo
     };
 
-    saveDB(db);
+    await saveDB(db);
     res.json({ success: true, message: 'Client updated', client: db.clientsMarquee[index] });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -66,9 +66,9 @@ router.put('/:id', authenticateToken, (req, res) => {
 });
 
 // DELETE /api/clients/:id (Protected)
-router.delete('/:id', authenticateToken, (req, res) => {
+router.delete('/:id', authenticateToken, async (req, res) => {
   try {
-    const db = getDB();
+    const db = await getDB();
     const id = req.params.id;
     const index = db.clientsMarquee.findIndex(c => c.id === id);
 
@@ -77,7 +77,7 @@ router.delete('/:id', authenticateToken, (req, res) => {
     }
 
     const deleted = db.clientsMarquee.splice(index, 1)[0];
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Client removed from marquee', deleted });
   } catch (err) {

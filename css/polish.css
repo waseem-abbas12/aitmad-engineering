@@ -1,0 +1,121 @@
+/**
+ * Aitmaad Engineering - Polish Layer
+ * Loaded last. Fills smoothness/UX gaps on top of the existing design system
+ * without altering the established look. Safe, additive refinements only.
+ */
+
+/* ------------------------------------------------------------------ *
+ * 1. Anchor jumps land below the sticky header (was hidden under it).
+ * ------------------------------------------------------------------ */
+html {
+  scroll-padding-top: 100px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+@media (max-width: 768px) {
+  html { scroll-padding-top: 80px; }
+}
+
+/* ------------------------------------------------------------------ *
+ * 2. Mobile feel: no grey tap flash, no rubber-band scroll chaining.
+ * ------------------------------------------------------------------ */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  overscroll-behavior-y: none;
+}
+
+/* Let text stay selectable, but stop accidental selection on interactive chrome. */
+.btn, .nav-link, .mobile-nav-toggle, .lang-toggle-btn,
+.filter-tab, .accordion-header, button {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* ------------------------------------------------------------------ *
+ * 3. GPU hints for transformed/animated elements → smoother motion,
+ *    no sub-pixel shimmer on hover-lift cards and the 3D tilt cards.
+ * ------------------------------------------------------------------ */
+.reveal-up, .reveal-scale, .reveal-stagger > *,
+.card, .service-card, .project-card, .tilt-card,
+.btn, .marquee-track {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* Only promote to its own layer while actually interacting (avoids wasted memory). */
+.card:hover, .service-card:hover, .project-card:hover {
+  will-change: transform;
+}
+
+/* ------------------------------------------------------------------ *
+ * 4. Media: crisp images, graceful lazy fade-in, no layout jank.
+ * ------------------------------------------------------------------ */
+img {
+  image-rendering: auto;
+}
+/* Opt-in fade: only images that explicitly carry .lazy-fade start hidden, and
+   JS adds .is-loaded on load — so no image can ever be stuck invisible. */
+img.lazy-fade {
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-out, ease);
+}
+img.lazy-fade.is-loaded { opacity: 1; }
+
+/* ------------------------------------------------------------------ *
+ * 5. Offscreen sections skip rendering work until near the viewport.
+ *    Big smoothness win on long pages; contain-intrinsic-size avoids
+ *    scrollbar jump. Applied to generic content sections only.
+ * ------------------------------------------------------------------ */
+.section-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 800px;
+}
+
+/* ------------------------------------------------------------------ *
+ * 6. Consistent, accessible focus ring in brand red across the site.
+ * ------------------------------------------------------------------ */
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--red-500, #EE1C25);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ------------------------------------------------------------------ *
+ * 7. Buttons: subtle press feedback for a tactile, "app-like" feel.
+ * ------------------------------------------------------------------ */
+.btn:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* ------------------------------------------------------------------ *
+ * 8. Smooth scrollbar (desktop) that matches the dark industrial theme.
+ * ------------------------------------------------------------------ */
+@media (pointer: fine) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--red-700, #B81119) transparent;
+  }
+  *::-webkit-scrollbar { width: 10px; height: 10px; }
+  *::-webkit-scrollbar-track { background: transparent; }
+  *::-webkit-scrollbar-thumb {
+    background: var(--black-600, #1B2834);
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: var(--red-700, #B81119);
+    background-clip: content-box;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * 9. Honor reduced-motion for the additions above too.
+ * ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  img[loading="lazy"] { opacity: 1 !important; transition: none !important; }
+  .btn:active { transform: none; }
+}

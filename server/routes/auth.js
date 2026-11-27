@@ -3,18 +3,19 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { getDB, saveDB } from '../db.js';
 import { JWT_SECRET, authenticateToken } from '../middleware/auth.js';
+import { loginLimiter } from '../middleware/security.js';
 
 const router = express.Router();
 
 // POST /api/auth/login
-router.post('/login', async (req, res) => {
+router.post('/login', loginLimiter, async (req, res) => {
   try {
     const { username, password } = req.body;
     if (!username || !password) {
       return res.status(400).json({ success: false, message: 'Username and password are required' });
     }
 
-    const db = getDB();
+    const db = await getDB();
     const user = db.users.find(u => u.username.toLowerCase() === username.toLowerCase());
 
     if (!user) {
@@ -45,7 +46,7 @@ router.post('/login', async (req, res) => {
 });
 
 // GET /api/auth/me - Verify current token
-router.get('/me', authenticateToken, (req, res) => {
+router.get('/me', authenticateToken, async (req, res) => {
   res.json({ success: true, user: req.user });
 });
 
@@ -56,11 +57,11 @@ router.post('/change-password', authenticateToken, async (req, res) => {
     if (!currentPassword || !newPassword) {
       return res.status(400).json({ success: false, message: 'Both current and new password are required' });
     }
-    if (newPassword.length < 6) {
-      return res.status(400).json({ success: false, message: 'New password must be at least 6 characters' });
+    if (newPassword.length < 12) {
+      return res.status(400).json({ success: false, message: 'New password must be at least 12 characters' });
     }
 
-    const db = getDB();
+    const db = await getDB();
     const userIndex = db.users.findIndex(u => u.id === req.user.id);
     if (userIndex === -1) {
       return res.status(404).json({ success: false, message: 'User not found' });
@@ -74,7 +75,7 @@ router.post('/change-password', authenticateToken, async (req, res) => {
 
     user.passwordHash = await bcrypt.hash(newPassword, 10);
     db.users[userIndex] = user;
-    saveDB(db);
+    await saveDB(db);
 
     res.json({ success: true, message: 'Password successfully updated' });
   } catch (err) {
