@@ -205,3 +205,8 @@ section[aria-label="Key Performance Statistics"]{display:none !important;}
   #hero-3d-canvas{display:none !important;}
   .hero-fallback-bg{opacity:1 !important;}
 }
+
+/* ===== Polish pass v6 (mobile hero readability) ===== */
+@media (max-width: 768px){
+  .hero-fallback-bg{opacity:1 !important; filter:brightness(.36) contrast(1.06) saturate(1.05) !important;}
+}
