@@ -210,3 +210,30 @@ section[aria-label="Key Performance Statistics"]{display:none !important;}
 @media (max-width: 768px){
   .hero-fallback-bg{opacity:1 !important; filter:brightness(.36) contrast(1.06) saturate(1.05) !important;}
 }
+
+/* ===== Polish pass v7 (mobile scroll hard-fix, incl. iOS Safari) ===== */
+@media (max-width: 768px){
+  html{
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    height: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    overscroll-behavior-y: auto !important;
+    touch-action: pan-y !important;
+  }
+  body{
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+    height: auto !important;
+    min-height: 100% !important;
+    touch-action: pan-y !important;
+  }
+  /* hidden full-screen overlays must never intercept touch */
+  .lightbox-modal:not(.active),
+  .mobile-menu:not(.active),
+  .global-3d-ambient-grid{ pointer-events: none !important; }
+  #hero-3d-canvas{ display: none !important; }
+  .hero-fallback-bg{ pointer-events: none !important; }
+  /* make sure no element silently disables vertical panning */
+  .hero-section, .hero-section *{ touch-action: pan-y !important; }
+}
