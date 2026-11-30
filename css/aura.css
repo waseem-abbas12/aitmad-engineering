@@ -199,3 +199,9 @@ section[aria-label="Key Performance Statistics"]{display:none !important;}
 @media(max-width:640px){.cookie-banner#cookie-notice{left:10px;right:10px;max-width:none;bottom:88px;}}
 /* perf: drop the heavy ambient 3D grid on phones */
 @media(max-width:768px){.global-3d-ambient-grid{display:none !important;}}
+
+/* ===== Polish pass v5 (mobile scroll/perf) ===== */
+@media (max-width: 768px){
+  #hero-3d-canvas{display:none !important;}
+  .hero-fallback-bg{opacity:1 !important;}
+}

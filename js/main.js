@@ -4,11 +4,11 @@
  */
 
 import { i18n } from './i18n.js?v=4';
-import { Hero3DScene } from './hero3d.js';
+import { Hero3DScene } from './hero3d.js?v=5';
 import { ProjectsManager } from './projects.js?v=4';
 import { QuoteFormHandler } from './forms.js';
 import { testimonials } from '../data/testimonials.js';
-import { AnimationEngine } from './animations.js';
+import { AnimationEngine } from './animations.js?v=5';
 
 
 class AitmaadApp {

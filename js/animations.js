@@ -24,8 +24,8 @@ export class AnimationEngine {
     this.initScrollReveals();
     this.initGSAPCounters();
     this.initMagneticCardTilt();
-    this.initParallaxScrub();
-    this.initSteelBackgroundParallax();
+    if (!window.matchMedia('(max-width: 768px)').matches) this.initParallaxScrub();
+    if (!window.matchMedia('(max-width: 768px)').matches) this.initSteelBackgroundParallax();
   }
 
   // 1. Hero Cinematic Entrance Timeline

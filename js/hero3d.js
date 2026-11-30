@@ -11,7 +11,7 @@ export class Hero3DScene {
     if (!this.container) return;
 
     this.checkReducedMotion();
-    if (this.reducedMotion) {
+    if (this.reducedMotion || window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches) {
       this.activateFallback();
       return;
     }
