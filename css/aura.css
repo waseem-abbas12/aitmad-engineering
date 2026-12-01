@@ -29,7 +29,8 @@ body::before {
     radial-gradient(50% 40% at 0% 100%, rgba(79, 168, 255, 0.04), transparent 60%);
 }
 /* Keep real content above the ambient layer. */
-.site-header, main, footer, .site-footer { position: relative; z-index: 1; }
+main, footer, .site-footer { position: relative; z-index: 1; }
+.site-header { position: fixed; z-index: 1000; }
 
 /* ------------------------------------------------------------------ *
  * 2. Premium primary button — metallic sheen sweep on hover + red glow.
@@ -208,32 +209,42 @@ section[aria-label="Key Performance Statistics"]{display:none !important;}
 
 /* ===== Polish pass v6 (mobile hero readability) ===== */
 @media (max-width: 768px){
-  .hero-fallback-bg{opacity:1 !important; filter:brightness(.36) contrast(1.06) saturate(1.05) !important;}
+  .hero-fallback-bg{opacity:0.42 !important; animation:none !important; filter:none !important;}
 }
 
-/* ===== Polish pass v7 (mobile scroll hard-fix, incl. iOS Safari) ===== */
+/* ===== Polish pass v8 (native mobile scrolling — zero scroll-container traps) ===== */
 @media (max-width: 768px){
-  html{
-    overflow-x: hidden !important;
-    overflow-y: auto !important;
-    height: auto !important;
-    -webkit-overflow-scrolling: touch !important;
-    overscroll-behavior-y: auto !important;
-    touch-action: pan-y !important;
-  }
-  body{
-    overflow-x: hidden !important;
+  html, body{
+    overflow-x: clip !important;
     overflow-y: visible !important;
     height: auto !important;
-    min-height: 100% !important;
-    touch-action: pan-y !important;
+    max-height: none !important;
+    overscroll-behavior-y: auto !important;
+    touch-action: manipulation !important;
   }
-  /* hidden full-screen overlays must never intercept touch */
+  /* Keep inner wrappers from leaking horizontal scroll without trapping body vertical scroll */
+  #main-content, .site-footer, .marquee-wrapper, .industrial-ticker{
+    overflow-x: hidden !important;
+    overflow-x: clip !important;
+  }
+  /* Preloader and hidden full-screen overlays must never intercept touch or hold GPU blur */
+  .preloader{ pointer-events: none !important; }
   .lightbox-modal:not(.active),
   .mobile-menu:not(.active),
-  .global-3d-ambient-grid{ pointer-events: none !important; }
+  .global-3d-ambient-grid{
+    pointer-events: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  body::before{ display: none !important; }
   #hero-3d-canvas{ display: none !important; }
   .hero-fallback-bg{ pointer-events: none !important; }
-  /* make sure no element silently disables vertical panning */
-  .hero-section, .hero-section *{ touch-action: pan-y !important; }
+  .spotlight-section{ background-attachment: scroll !important; }
+  .cursor-dot, .cursor-ring{ display: none !important; }
+  .cookie-banner#cookie-notice{
+    left: 10px !important;
+    right: 10px !important;
+    bottom: 74px !important;
+    padding: 10px 12px !important;
+  }
 }

@@ -4,11 +4,11 @@
  */
 
 import { i18n } from './i18n.js?v=4';
-import { Hero3DScene } from './hero3d.js?v=5';
+import { Hero3DScene } from './hero3d.js?v=6';
 import { ProjectsManager } from './projects.js?v=4';
 import { QuoteFormHandler } from './forms.js';
 import { testimonials } from '../data/testimonials.js';
-import { AnimationEngine } from './animations.js?v=5';
+import { AnimationEngine } from './animations.js?v=6';
 
 
 class AitmaadApp {
@@ -31,14 +31,16 @@ class AitmaadApp {
     this.initModules();
   }
 
-  // Preloader (Spec 5.5: Max 1.4s, once per session)
+  // Preloader (Spec 5.5: Fast, non-blocking, once per session)
   initPreloader() {
     const preloader = document.getElementById('site-preloader');
     if (!preloader) return;
 
     const hasSeen = sessionStorage.getItem('aitmaad_preloader_seen');
-    if (hasSeen) {
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    if (hasSeen || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       preloader.style.display = 'none';
+      preloader.remove();
       return;
     }
 
@@ -47,8 +49,8 @@ class AitmaadApp {
       sessionStorage.setItem('aitmaad_preloader_seen', 'true');
       setTimeout(() => {
         preloader.remove();
-      }, 600);
-    }, 1200);
+      }, 450);
+    }, isMobile ? 250 : 600);
   }
 
   // Header Scroll Transformation (Spec 5.1)
@@ -81,12 +83,16 @@ class AitmaadApp {
     const menu = document.querySelector('.mobile-menu');
     if (!toggleBtn || !menu) return;
 
+    const closeMenu = () => {
+      menu.classList.remove('active');
+      toggleBtn.classList.remove('active');
+      document.body.style.overflow = '';
+    };
+
     toggleBtn.addEventListener('click', () => {
       const isOpen = menu.classList.contains('active');
       if (isOpen) {
-        menu.classList.remove('active');
-        toggleBtn.classList.remove('active');
-        document.body.style.overflow = '';
+        closeMenu();
       } else {
         menu.classList.add('active');
         toggleBtn.classList.add('active');
@@ -94,14 +100,17 @@ class AitmaadApp {
       }
     });
 
-    // Close on link click
+    // Close on link click, Escape key, resize to desktop, or bfcache restore
     menu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        menu.classList.remove('active');
-        toggleBtn.classList.remove('active');
-        document.body.style.overflow = '';
-      });
+      link.addEventListener('click', closeMenu);
     });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('active')) closeMenu();
+    });
+    window.addEventListener('pageshow', closeMenu);
+    window.addEventListener('resize', () => {
+      if (window.innerWidth >= 1024 && menu.classList.contains('active')) closeMenu();
+    }, { passive: true });
   }
 
   // Scroll Reveal Animations (Phase 2 Animation System)
@@ -109,23 +118,25 @@ class AitmaadApp {
     const revealElements = document.querySelectorAll('.reveal-up, .reveal-scale, .reveal-stagger');
     if (revealElements.length === 0) return;
 
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries, obs) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-revealed');
-            obs.unobserve(entry.target);
-          }
-        });
-      }, {
-        threshold: 0.12,
-        rootMargin: '0px 0px -40px 0px'
-      });
-
-      revealElements.forEach(el => observer.observe(el));
-    } else {
+    const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    if (isMobile || !('IntersectionObserver' in window)) {
       revealElements.forEach(el => el.classList.add('is-revealed'));
+      return;
     }
+
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.05,
+      rootMargin: '0px 0px 40px 0px'
+    });
+
+    revealElements.forEach(el => observer.observe(el));
   }
 
   // Scroll Progress Bar (Spec 5.5)

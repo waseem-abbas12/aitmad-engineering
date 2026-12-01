@@ -20,12 +20,20 @@ export class AnimationEngine {
   init() {
     if (this.reducedMotion) return;
 
-    this.initHeroCinematic();
-    this.initScrollReveals();
+    const isMobile = window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches;
+
+    if (!isMobile) {
+      this.initHeroCinematic();
+      this.initScrollReveals();
+      this.initParallaxScrub();
+      this.initSteelBackgroundParallax();
+    }
     this.initGSAPCounters();
     this.initMagneticCardTilt();
-    if (!window.matchMedia('(max-width: 768px)').matches) this.initParallaxScrub();
-    if (!window.matchMedia('(max-width: 768px)').matches) this.initSteelBackgroundParallax();
+
+    if (this.hasScrollTrigger) {
+      window.addEventListener('load', () => window.ScrollTrigger.refresh(), { once: true });
+    }
   }
 
   // 1. Hero Cinematic Entrance Timeline

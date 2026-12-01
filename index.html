@@ -29,42 +29,15 @@
 
   <!-- CSS Layers -->
   <link rel="stylesheet" href="css/tokens.css?v=7">
-  <link rel="stylesheet" href="css/base.css?v=7">
-  <link rel="stylesheet" href="css/components.css?v=7">
-  <link rel="stylesheet" href="css/pages.css?v=8">
-  <link rel="stylesheet" href="css/polish.css?v=1">
-  <link rel="stylesheet" href="css/aura.css?v=7">
-
-  <!-- Tailwind CSS CDN & Brand Configuration -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      corePlugins: { preflight: false },
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              dark: '#071218',
-              surface: '#0B131A',
-              card: '#121D26',
-              border: 'rgba(255, 255, 255, 0.12)',
-              red: '#EE1C25',
-              'red-hover': '#D0171F'
-            }
-          },
-          fontFamily: {
-            heading: ['Sora', 'Manrope', 'sans-serif'],
-            body: ['Inter', 'sans-serif']
-          }
-        }
-      }
-    };
-  </script>
+  <link rel="stylesheet" href="css/base.css?v=8">
+  <link rel="stylesheet" href="css/components.css?v=8">
+  <link rel="stylesheet" href="css/pages.css?v=9">
+  <link rel="stylesheet" href="css/polish.css?v=2">
+  <link rel="stylesheet" href="css/aura.css?v=8">
 
   <!-- GSAP 3.12.5 & ScrollTrigger CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 
   <!-- JSON-LD Structured Data (Spec 10) -->
 
@@ -295,6 +268,7 @@
     <img src="assets/logo.svg" alt="ATMAAD ENGINEERING" class="preloader-logo" style="width: 220px; height: auto; margin-bottom: 20px; filter: drop-shadow(0 4px 16px rgba(238, 28, 37, 0.4));" decoding="async">
     <div class="preloader-text" style="color: var(--steel-light); letter-spacing: 0.32em; font-size: 0.78rem;">BUILT ON TRUST • ENGINEERED IN STEEL</div>
   </div>
+  <script data-id="aitmaad_preloader_failsafe">if(sessionStorage.getItem("aitmaad_preloader_seen")){var p=document.getElementById("site-preloader");if(p)p.style.display="none";}setTimeout(function(){var p=document.getElementById("site-preloader");if(p){p.classList.add("fade-out");setTimeout(function(){if(p&&p.parentNode)p.parentNode.removeChild(p);},450);}},1600);</script>
 
   <!-- Global 3D Ambient Engineering Depth & Structural Coordinates Backdrop -->
   <div class="global-3d-ambient-grid" aria-hidden="true"></div>
@@ -552,7 +526,7 @@
       </div>
 
       <!-- Clean Minimal Scroll Indicator -->
-      <a href="#main-content" class="hero-scroll-cue" aria-label="Scroll down to explore">
+      <a href="#trusted-clients" class="hero-scroll-cue" aria-label="Scroll down to explore">
         <span class="hero-scroll-mouse">
           <span class="hero-scroll-wheel"></span>
         </span>
@@ -614,7 +588,7 @@
     </section>
 
     <!-- 6.2 Trust Strip (Ivory Background, Infinite Marquee) -->
-    <section class="section bg-ivory" style="padding-block: var(--space-8); border-bottom: 1px solid var(--stone);" aria-label="Trusted Clients">
+    <section id="trusted-clients" class="section bg-ivory" style="padding-block: var(--space-8); border-bottom: 1px solid var(--stone);" aria-label="Trusted Clients">
       <div class="container" style="text-align: center; margin-bottom: var(--space-6);">
         <p style="font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--steel); font-weight: 600;" data-i18n="trusted_by_heading">
           Trusted by Pakistan's Leading Industrial Enterprises
@@ -1575,10 +1549,10 @@
   </div>
 
   <!-- Three.js CDN (Pinned Version r128 per Spec 10) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 
   <!-- Main ES Module -->
   <script src="js/cms-sync.js"></script>
-  <script type="module" src="js/main.js?v=10"></script>
+  <script type="module" src="js/main.js?v=11"></script>
 </body>
 </html>

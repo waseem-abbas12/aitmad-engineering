@@ -17,13 +17,13 @@ html {
 }
 
 /* ------------------------------------------------------------------ *
- * 2. Mobile feel: no grey tap flash, no rubber-band scroll chaining.
+ * 2. Mobile feel: no grey tap flash, native scroll chaining.
  * ------------------------------------------------------------------ */
 * {
   -webkit-tap-highlight-color: transparent;
 }
 body {
-  overscroll-behavior-y: none;
+  overscroll-behavior-y: auto;
 }
 
 /* Let text stay selectable, but stop accidental selection on interactive chrome. */
@@ -34,20 +34,20 @@ body {
 }
 
 /* ------------------------------------------------------------------ *
- * 3. GPU hints for transformed/animated elements → smoother motion,
- *    no sub-pixel shimmer on hover-lift cards and the 3D tilt cards.
+ * 3. GPU hints only for actively animating marquee tracks & hover cards.
+ *    Avoid forcing translateZ(0) on dozens of cards/buttons on mobile.
  * ------------------------------------------------------------------ */
-.reveal-up, .reveal-scale, .reveal-stagger > *,
-.card, .service-card, .project-card, .tilt-card,
-.btn, .marquee-track {
+.marquee-track {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   transform: translateZ(0);
 }
 
 /* Only promote to its own layer while actually interacting (avoids wasted memory). */
-.card:hover, .service-card:hover, .project-card:hover {
-  will-change: transform;
+@media (hover: hover) and (pointer: fine) {
+  .card:hover, .service-card:hover, .project-card:hover {
+    will-change: transform;
+  }
 }
 
 /* ------------------------------------------------------------------ *

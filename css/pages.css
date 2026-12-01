@@ -1393,6 +1393,12 @@ html[dir="rtl"] .since-badge {
   overflow: hidden;
 }
 
+@media (max-width: 1024px), (pointer: coarse) {
+  .spotlight-section {
+    background-attachment: scroll !important;
+  }
+}
+
 .spotlight-overlay {
   position: absolute;
   inset: 0;
