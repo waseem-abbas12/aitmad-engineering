@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aitmadengineering.com/sitemap.xml
+# AI crawlers: structured overview available at /llms.txt
+Sitemap: https://aitmaadengineering.com/sitemap.xml
+

@@ -1885,3 +1885,304 @@ html[dir="rtl"] .specs-table td {
   }
 }
 
+/* ==========================================================================
+   SEO / AEO / GEO Utility Components
+   ========================================================================== */
+
+/* 1. AEO Direct-Answer Callout Box (45-60 word snippets) */
+.aeo-answer-box {
+  background-color: var(--stone-light);
+  border: 1px solid var(--stone);
+  border-inline-start: 4px solid var(--copper-500);
+  border-radius: var(--radius-card);
+  padding: 20px 24px;
+  margin-block: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+}
+
+@media (min-width: 768px) {
+  .aeo-answer-box {
+    padding: 26px 32px;
+  }
+}
+
+.aeo-answer-box h2,
+.aeo-answer-box h3 {
+  font-family: var(--font-heading);
+  font-size: var(--text-h4);
+  font-weight: 700;
+  color: var(--pine-900);
+  margin-bottom: 10px;
+}
+
+.aeo-answer-box p {
+  font-size: var(--text-body);
+  line-height: 1.68;
+  color: var(--steel);
+  margin: 0;
+  max-width: 72ch;
+}
+
+.aeo-answer-box p + p {
+  margin-top: 10px;
+}
+
+.aeo-answer-box strong {
+  color: var(--pine-900);
+}
+
+/* 2. Mobile-Scrollable Engineering Comparison Tables */
+.spec-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--ivory);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-sm);
+  margin-block: var(--space-6);
+}
+
+.spec-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  text-align: start;
+  font-size: var(--text-sm);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.spec-table thead th {
+  background-color: var(--pine-900);
+  color: var(--ivory);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 14px 18px;
+  border-bottom: 2px solid var(--copper-500);
+  white-space: nowrap;
+}
+
+.spec-table tbody th,
+.spec-table tbody td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--stone);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.spec-table tbody th {
+  font-weight: 600;
+  color: var(--pine-900);
+}
+
+.spec-table tbody td {
+  color: var(--steel);
+}
+
+.spec-table tbody tr:nth-child(even) {
+  background-color: var(--stone-light);
+}
+
+.spec-table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.spec-table tbody tr:hover {
+  background-color: rgba(238, 28, 37, 0.04);
+}
+
+.spec-table tbody tr:last-child th,
+.spec-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 640px) {
+  .spec-table thead th,
+  .spec-table tbody th,
+  .spec-table tbody td {
+    padding: 12px 14px;
+  }
+}
+
+/* 3. Interactive PEB Cost & Tonnage Calculator */
+.calculator-card {
+  background-color: var(--ivory);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 768px) {
+  .calculator-card {
+    padding: 36px;
+  }
+}
+
+.calculator-card input,
+.calculator-card select,
+.calculator-card button {
+  min-height: 44px;
+}
+
+.calculator-card input:focus-visible,
+.calculator-card select:focus-visible,
+.calculator-card button:focus-visible {
+  outline: 2px solid var(--copper-500);
+  outline-offset: 2px;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .calc-grid {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 36px;
+  }
+}
+
+.calc-output-panel {
+  background-color: var(--pine-900);
+  color: var(--ivory);
+  border: 1px solid var(--pine-800);
+  border-top: 4px solid var(--copper-500);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 768px) {
+  .calc-output-panel {
+    padding: 28px 32px;
+  }
+}
+
+.calc-output-panel h3,
+.calc-output-panel h4 {
+  color: var(--ivory);
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+.calc-output-panel p {
+  color: var(--steel-light);
+  margin: 0;
+}
+
+.calc-output-panel .calc-highlight {
+  color: var(--copper-300);
+  font-weight: 700;
+}
+
+/* 4. GEO Hub-and-Spoke City / Industrial-Zone Grid */
+.geo-link-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-block: var(--space-6);
+}
+
+.geo-pill-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  padding: 14px 18px;
+  background-color: var(--ivory);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-card);
+  color: var(--pine-900);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.geo-pill-card:hover {
+  border-color: var(--copper-500);
+  background-color: var(--stone-light);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+
+.geo-pill-card:focus-visible {
+  outline: 2px solid var(--copper-500);
+  outline-offset: 2px;
+}
+
+.geo-pill-card small,
+.geo-pill-card .geo-pill-meta {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--steel);
+  margin-top: 2px;
+}
+
+/* 5. Case Study Engineering Metadata Grid */
+.case-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  background-color: var(--stone-light);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-card);
+  padding: 18px;
+  margin-block: var(--space-6);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 768px) {
+  .case-spec-grid {
+    padding: 24px;
+    gap: 16px;
+  }
+}
+
+.case-spec-grid > * {
+  background-color: var(--ivory);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius-btn);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.case-spec-grid dt,
+.case-spec-grid .case-spec-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--steel);
+  margin: 0;
+}
+
+.case-spec-grid dd,
+.case-spec-grid .case-spec-value {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--pine-900);
+  margin: 0;
+}
+
+
