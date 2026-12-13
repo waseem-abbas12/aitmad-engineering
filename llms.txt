@@ -1,6 +1,6 @@
 # Aitmaad Engineering (Pvt.) Ltd.
 
-> Aitmaad Engineering (Pvt.) Ltd. (اعتماد انجینئرنگ) is a Pakistan-based Pre-Engineered Buildings (PEB), structural steel fabrication, high-bay warehouse, factory shed, and controlled-atmosphere cold storage contractor headquartered in Bahria Town, Lahore, with a 120,000 sq. ft. fabrication plant in Sundar Industrial Estate, Lahore. Founded in 2014 and registered with the Pakistan Engineering Council (PEC Category C1), Aitmaad Engineering designs, fabricates, and erects turnkey steel structures with clear spans up to 90 meters and 60–90 day turnkey delivery across Lahore, Islamabad, Rawalpindi, Sheikhupura, Faisalabad, Sialkot, Gujranwala, Multan, and Karachi. Entity disambiguation: Aitmaad Engineering (Pvt.) Ltd. (`aitmaadengineering.com`, Bahria Town, Lahore, PEB & industrial steel buildings) is an independent private limited structural steel and PEB contractor and is not affiliated with unrelated EPC or oil-and-gas firms bearing similar names such as Etimaad Engineering.
+> Aitmaad Engineering (Pvt.) Ltd. (اعتماد انجینئرنگ) is a Pakistan-based Pre-Engineered Buildings (PEB), structural steel fabrication, high-bay warehouse, factory shed, cold storage, dairy & livestock shed, and pillarless steel wedding marquee contractor headquartered in Bahria Town, Lahore, with a 120,000 sq. ft. fabrication plant in Sundar Industrial Estate, Lahore. Founded in 2014 and registered with the Pakistan Engineering Council (PEC Category C1), Aitmaad Engineering designs, fabricates, and erects turnkey steel structures with clear spans up to 90 meters and 60–90 day turnkey delivery across Lahore, Islamabad, Rawalpindi, Sheikhupura, Faisalabad, Sialkot, Gujranwala, Multan, and Karachi—serving textile & garment mills, logistics & e-commerce hubs, cold chain & pharma facilities, dairy farms & cattle barns, controlled-environment poultry & grain silo sheds, and clear-span wedding marquees & banquet halls. Entity disambiguation: Aitmaad Engineering (Pvt.) Ltd. (`aitmaadengineering.com`, Bahria Town, Lahore, PEB & industrial steel buildings) is an independent private limited structural steel and PEB contractor and is not affiliated with unrelated EPC or oil-and-gas firms bearing similar names such as Etimaad Engineering.
 
 ## Verified NAP & Company Profile
 
@@ -13,25 +13,31 @@
 - **Founded:** 2014 (10+ years corporate track record; 100+ projects delivered; 1M+ sq. ft. constructed; 40+ corporate clients; 2,450,000+ safe man-hours)
 - **Full Technical Fact Sheet:** [llms-full.txt](https://aitmaadengineering.com/llms-full.txt)
 
-## Core Pages
+## Core Pages (14 URLs)
 
 - [Home](https://aitmaadengineering.com/): Overview of turnkey PEB systems, clear-span warehouses, structural steel fabrication, nationwide coverage, and FAQs.
 - [About Aitmaad Engineering](https://aitmaadengineering.com/pages/about.html): Company history since 2014, Sundar Industrial Estate plant expansion, and PEC-registered engineering leadership.
 - [All Services](https://aitmaadengineering.com/pages/services.html): Complete directory of PEB, structural steel, warehouse, factory shed, roofing, and BIM consultancy capabilities.
-- [Projects Portfolio](https://aitmaadengineering.com/pages/projects.html): Filterable case studies across Industrial, Warehouse, Commercial, Agricultural, and Institutional sectors.
-- [6-Step Engineering Process](https://aitmaadengineering.com/pages/process.html): Workflow from site topography survey and Tekla LOD 400 BIM detailing to CNC fabrication, erection, and 10-year warranty handover.
-- [Why Aitmaad](https://aitmaadengineering.com/pages/why-aitmaad.html): Statutory accreditations (PEC C1, ISO 9001:2015, ISO 45001, AWS D1.1, AISC/MBMA) and 2M+ safe man-hours HSE protocol.
-- [Contact & Request a Quote](https://aitmaadengineering.com/pages/contact.html): Project specification intake form, direct engineering hotline, and WhatsApp fast response.
-- [Privacy Policy](https://aitmaadengineering.com/pages/privacy.html): Blueprint, commercial BOQ, and inquiry confidentiality policy.
-
-## Core Services
-
 - [Pre-Engineered Buildings (PEB)](https://aitmaadengineering.com/pages/service-peb.html): Custom tapered portal frames (ASTM A572 Grade 50), 15 m to 90 m clear spans, eave heights up to 24 m, EOT cranes up to 50 tons, and 60–90 day turnaround.
 - [Structural Steel Fabrication & Erection](https://aitmaadengineering.com/pages/service-structural-steel.html): Heavy plate girders, box columns, pipe racks, conveyor galleries, 6–80 mm plate capacity, Sa 2.5 shot-blasting, and UT/MPI NDT inspection.
 - [Warehouses & Cold Storage](https://aitmaadengineering.com/pages/service-warehouses.html): High-bay VNA racking hubs (9–18 m clear height), laser-screed TR34 FM2 floors, and -40°C to +15°C PIR/PU insulated cold chain envelopes.
 - [Factories & Industrial Sheds](https://aitmaadengineering.com/pages/service-factories.html): Textile weaving halls, manufacturing plants, EOT crane runways (5–50 tons), gravity ridge ventilators, and vibration isolation.
 - [Roofing, Cladding & Insulation](https://aitmaadengineering.com/pages/service-roofing.html): 360° mechanical lock standing seam roofs, Galvalume AZ150 / Z275 profiles, PIR/PU sandwich panels (R-13 to R-38), and industrial over-roofing.
 - [Design, Engineering & BIM Consultancy](https://aitmaadengineering.com/pages/service-consultancy.html): STAAD.Pro, ETABS, SAP2000, and Tekla Structures LOD 400 detailing delivering 12%–22% steel tonnage optimization and PEC-stamped calculations.
+- [Projects Portfolio](https://aitmaadengineering.com/pages/projects.html): Filterable case studies across Industrial, Warehouse, Commercial, Agricultural, and Institutional sectors.
+- [6-Step Engineering Process](https://aitmaadengineering.com/pages/process.html): Workflow from site topography survey and Tekla LOD 400 BIM detailing to CNC fabrication, erection, and 10-year warranty handover.
+- [Why Aitmaad](https://aitmaadengineering.com/pages/why-aitmaad.html): Statutory accreditations (PEC C1, ISO 9001:2015, ISO 45001, AWS D1.1, AISC/MBMA) and 2M+ safe man-hours HSE protocol.
+- [Contact & Request a Quote](https://aitmaadengineering.com/pages/contact.html): Project specification intake form, direct engineering hotline, and WhatsApp fast response.
+- [Privacy Policy](https://aitmaadengineering.com/pages/privacy.html): Blueprint, commercial BOQ, and inquiry confidentiality policy.
+
+## Industry Verticals (6 Dedicated Sector Pages)
+
+- [Dairy Farm & Livestock Steel Sheds](https://aitmaadengineering.com/industries/dairy-livestock-cattle-sheds.html): Open-sided free-stall cow barns, rotary/herringbone milking parlors, -6°C natural ridge cooling monitors, and 2.5 m hot-dip galvanized lower columns for corrosive slurry environments.
+- [Steel Wedding Marquee & Banquet Hall Structures](https://aitmaadengineering.com/industries/wedding-marquee-banquet-halls.html): Pillarless 30 m–60 m clear-span steel wedding marquees and banquet halls in Lahore, Islamabad, Rawalpindi, Gujranwala, Sialkot, Faisalabad & Multan with acoustic PU/EPS roof insulation and 45–75 day erection.
+- [Textile & Garment Factory PEB Construction](https://aitmaadengineering.com/industries/textile-garment-factories.html): Turnkey weaving, spinning, and garment stitching PEB plants engineered for air-jet loom vibration damping, HVAC duct suspension, and 40% daylight power savings.
+- [High-Bay Logistics & E-Commerce Warehouses](https://aitmaadengineering.com/industries/logistics-ecommerce-warehouses.html): 30–64 m clear-span distribution centers with 12–15 m eave heights for VNA racking, TR34 FM2 laser-screed floors, 50-ft dock pits, and FM 4471 wind uplift compliance.
+- [Cold Storage & Pharma PEB Facilities](https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html): Chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C) cold storage and pharmaceutical cleanroom PEBs with 75–200 mm PU/PIR cam-lock panels, vapor barriers, and thermal-break baseplates.
+- [Controlled-Environment Poultry & Grain Silo Steel Sheds](https://aitmaadengineering.com/industries/poultry-agricultural-grain-sheds.html): Controlled-environment (EC) poultry sheds, evaporative cooling pad framing, grain silo intake headhouses, and 160 km/h wind-rated agricultural steel storage.
 
 ## City Hubs (7 Regional Pages)
 
@@ -55,9 +61,12 @@
 - [Hattar SEZ & Industrial Estate, Haripur KP](https://aitmaadengineering.com/industrial-zones/hattar-sez-factory-construction.html): Terraced Potohar-Hazara stepped column foundations, 160 km/h wind & Seismic Zone 2B/3 bracing, and 5–20T EOT crane bays.
 - [Rashakai Special Economic Zone (M-1 CPEC), KP](https://aitmaadengineering.com/industrial-zones/rashakai-sez-peb-buildings.html): Fast-track 60–90 day PEB assembly halls and bonded export warehouses with Tekla LOD 400 BIM detailing.
 
-## Engineering Guides & PEB Calculator (6 AEO Resources)
+## Engineering Guides & PEB Calculator (9 AEO Resources)
 
 - [PEB Cost Per Sq Ft in Pakistan (2026) & Interactive Calculator](https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html): 2026 PKR cost benchmarks, interactive steel tonnage & PKR estimator, and BOQ inclusions vs exclusions.
+- [Turnkey PEB Construction Cost Tiers Pakistan (2026)](https://aitmaadengineering.com/guides/turnkey-peb-construction-tiers-pakistan.html): Indicative foundation-to-finish cost tiers: Tier 1 Open Agro Sheds (PKR 2,200–3,200/sq. ft.), Tier 2 Enclosed Warehouses (PKR 3,000–4,500/sq. ft.), and Tier 3 Insulated/Crane Plants (PKR 4,500–7,500+/sq. ft.).
+- [In-House PEB Manufacturer vs Steel Broker Pakistan](https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html): Procurement audit guide comparing Sundar plant manufacturing (1,200 MT/month), Tekla LOD 400 drawings, ASTM A572 Grade 50 MTCs, and AWS D1.1 NDT testing against unverified brokers.
+- [Wedding Marquee & Banquet Hall Steel Structure Cost Pakistan](https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html): 2026 PKR cost guide for 25–55 m clear-span pillarless wedding marquees, chandelier collateral loads, PU/PIR acoustic roofs, glass curtain walls, and 45–75 day delivery.
 - [PEB vs RCC Construction in Pakistan: Cost, Time & ROI](https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html): Engineering comparison covering 60–90 day timelines, 20–35% cost savings, 90 m clear spans, and seismic ductility.
 - [Cold Storage Construction & PU/PIR Panel Guide Pakistan](https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html): Chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C) specs, 75–150 mm PU vs PIR panels, vapor barriers, and cam-lock joints.
 - [EOT Crane Industrial Shed Design & PEB Specs Pakistan](https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html): 5-ton to 50-ton EOT overhead crane engineering, stepped vs independent crane columns, CMAA duty classes, and deflection limits.
@@ -72,18 +81,27 @@
 - **Welding, Surface Prep & Fire Safety:** AWS D1.1 Structural Welding Code, SSPC-SP 10 / ISO 8501-1 Sa 2.5 shot-blasting, FM Global / FM 4471 wind uplift, EN 13501-1 Class B-s1,d0 PIR panels
 - **Statutory & Quality Accreditations:** PEC Category C1 (CE01, CE10, BC01), ISO 9001:2015, ISO 45001
 
-## Executed Case Studies (8 Static Case Study Pages)
+## Executed Case Studies (All 17 Static Project Pages)
 
+- [Everfresh Dairy Farms Free-Stall Barn (Phase 1) — Sahiwal, Punjab](https://aitmaadengineering.com/projects/everfresh-dairy-free-stall-barn-sahiwal.html): 95,000 sq. ft., 42 m clear span, 8.5 m eave height, 380 tons (2026).
 - [Falcon High-Bay Logistics & Distribution Park — M-3 Industrial City, Faisalabad](https://aitmaadengineering.com/projects/falcon-high-bay-logistics-faisalabad.html): 160,000 sq. ft., 64 m clear span, 14.5 m eave height, 620 tons ASTM A572 Gr. 50 steel (2025).
-- [Comet Sports Clear-Span Production Facility — Sialkot, Punjab](https://aitmaadengineering.com/projects/comet-sports-manufacturing-sialkot.html): 155,000 sq. ft., 135 ft (41.1 m) clear span, 12.0 m eave height, 100 metric tons (2024).
 - [Crescent Textile High-Speed Weaving Complex — Sheikhupura, Punjab](https://aitmaadengineering.com/projects/crescent-textile-weaving-sheikhupura.html): 220,000 sq. ft., 48 m multi-span, 9.5 m eave height, 850 tons housing 260 air-jet looms (2025).
-- [Kohinoor Textile Spinning Mill Expansion — Rawat Industrial Zone, Islamabad](https://aitmaadengineering.com/projects/kohinoor-spinning-mill-rawat-islamabad.html): 140,000 sq. ft., 45 m span, 8.5 m eave height, 510 tons erected with zero downtime (2023).
+- [Simson Dairies Modern Milking Parlor & Cow Shed — Kasur District, Punjab](https://aitmaadengineering.com/projects/simson-dairies-milking-parlor-kasur.html): 85,000 sq. ft., 36 m clear span, 8.0 m eave height, 310 tons (2025).
+- [Simson Dairies Heavy Structural Steel Barn & Feed Facility — Kasur District, Punjab](https://aitmaadengineering.com/projects/simson-dairies-steel-barn-kasur.html): 135,000 sq. ft., 32 m heavy span, 12.0 m eave height, 580 tons (2024).
+- [Everfresh Dairy Farms High-Ventilation Shed — Sahiwal, Punjab](https://aitmaadengineering.com/projects/everfresh-dairy-high-ventilation-shed-sahiwal.html): 110,000 sq. ft., 40 m clear span, 10.0 m eave height, 420 tons (2024).
+- [Nishat Corrugated Packaging & Paper Shed — Chunian Industrial Park](https://aitmaadengineering.com/projects/nishat-corrugated-packaging-chunian.html): 175,000 sq. ft., 52 m clear span, 10.0 m eave height, 640 tons (2024).
 - [Engro Chemical Fertilizer Bulk Storage Terminal — Daharki, Sindh](https://aitmaadengineering.com/projects/engro-chemical-bulk-storage-daharki.html): 190,000 sq. ft., 58 m clear span, 12.5 m eave height, 790 tons with 280-micron DFT coating (2024).
+- [Comet Sports Clear-Span Production Facility — Sialkot, Punjab](https://aitmaadengineering.com/projects/comet-sports-manufacturing-sialkot.html): 155,000 sq. ft., 135 ft (41.1 m) clear span, 12.0 m eave height, 100 metric tons (2024).
 - [Auto Parts Precision Die-Casting Foundry Shed — Kot Lakhpat, Lahore](https://aitmaadengineering.com/projects/kot-lakhpat-die-casting-foundry-lahore.html): 68,000 sq. ft., 30 m span, 11.0 m eave height, 290 tons with 15-ton crane runway (2023).
-- [Pakistan Railways Locomotive Maintenance Depot — Mughalpura, Lahore](https://aitmaadengineering.com/projects/pakistan-railways-maintenance-depot-lahore.html): 88,000 sq. ft., 34 m span, 14.0 m eave height, 480 tons with 20-ton heavy crane rail (2022).
+- [National Grain Silo Headhouse & Distribution Shed — Khanewal, Punjab](https://aitmaadengineering.com/projects/central-grain-silo-khanewal.html): 82,000 sq. ft., 38 m span, 15.0 m eave height, 420 tons rated for 160 km/h wind (2023).
+- [Kohinoor Textile Spinning Mill Expansion — Rawat Industrial Zone, Islamabad](https://aitmaadengineering.com/projects/kohinoor-spinning-mill-rawat-islamabad.html): 140,000 sq. ft., 45 m span, 8.5 m eave height, 510 tons erected with zero downtime (2023).
 - [Commercial Wholesale Steel Hypermarket & Terminal — Ring Road, Lahore](https://aitmaadengineering.com/projects/ring-road-steel-hypermarket-lahore.html): 98,000 sq. ft., 48 m clear span, 10.5 m eave height, 370 tons (2023).
+- [Comet Sports Export Logistics & Storage Hub — Sialkot, Punjab](https://aitmaadengineering.com/projects/comet-sports-export-warehouse-sialkot.html): 92,000 sq. ft., 42 m clear span, 11.0 m eave height, 380 tons (2023).
+- [Comet Sports Clear-Span Assembly Complex — Sialkot, Punjab](https://aitmaadengineering.com/projects/comet-sports-clear-span-arena-sialkot.html): 115,000 sq. ft., 50 m clear span, 11.5 m eave height, 470 tons (2023).
+- [Punjab Dairies Modern Milking Parlor & Cow Barn — Kasur District, Punjab](https://aitmaadengineering.com/projects/punjab-dairies-milking-parlor-kasur.html): 125,000 sq. ft., 44 m clear span, 7.5 m eave height, 460 tons with hot-dip galvanized columns (2022).
+- [Pakistan Railways Locomotive Maintenance Depot — Mughalpura, Lahore](https://aitmaadengineering.com/projects/pakistan-railways-maintenance-depot-lahore.html): 88,000 sq. ft., 34 m span, 14.0 m eave height, 480 tons with 20-ton heavy crane rail (2022).
 
 ## Optional
 
 - [XML Sitemap](https://aitmaadengineering.com/sitemap.xml): Machine-readable index of site pages.
-- [Comprehensive Technical Fact Sheet (llms-full.txt)](https://aitmaadengineering.com/llms-full.txt): Complete engineering specifications, service tables, regional/SEZ hubs, technical guides, and 17-project portfolio details.
+- [Comprehensive Technical Fact Sheet (llms-full.txt)](https://aitmaadengineering.com/llms-full.txt): Complete engineering specifications, service tables, industry verticals, regional/SEZ hubs, buyer guides, and 17-project portfolio details.
