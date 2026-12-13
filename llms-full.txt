@@ -118,7 +118,7 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
 
 ---
 
-## 5. Industry Verticals (6 Dedicated Sector Pages in `industries/*.html`)
+## 5. Industry Verticals (9 Dedicated Sector Pages in `industries/*.html`)
 
 1. **Dairy Farm & Livestock Steel Sheds:** https://aitmaadengineering.com/industries/dairy-livestock-cattle-sheds.html
    - Engineered open-sided free-stall cow barns, rotary and herringbone milking parlors, aerodynamic -6°C natural ridge cooling monitors for extreme Pakistani summer heat, and 2.5 m hot-dip galvanized lower columns with stainless steel hardware to resist organic slurry and ammonia corrosion (proven across 5 major dairy complexes in Sahiwal and Kasur for Everfresh Farms, Samson's Group, and Punjab Dairies).
@@ -126,16 +126,22 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
    - Pillarless 30 m–60 m clear-span structural steel wedding marquees and banquet halls in Lahore, Islamabad, Rawalpindi, Gujranwala, Sialkot, Faisalabad, and Multan—engineered with chandelier and HVAC collateral load allowances, acoustic PU/EPS roof insulation, glass curtain wall subframes, and 45–75 day rapid site erection.
 3. **Textile & Garment Factory PEB Construction:** https://aitmaadengineering.com/industries/textile-garment-factories.html
    - Turnkey textile weaving, spinning, and garment stitching PEB factories engineered for air-jet loom vibration damping, high-capacity humidification and HVAC duct suspension, and 40% daytime lighting power savings across QABP Sheikhupura, FIEDMC M-3 Faisalabad, Sundar Lahore, and Rawat Islamabad.
-4. **High-Bay Logistics & E-Commerce Warehouses:** https://aitmaadengineering.com/industries/logistics-ecommerce-warehouses.html
+4. **Food & Beverage Processing Plant PEB Construction:** https://aitmaadengineering.com/industries/food-beverage-processing-plants.html
+   - Hygienic food & beverage processing PEB plants in Pakistan engineered with wash-down bays, food-grade PIR sandwich panels, epoxy/stainless steel interfaces, ambient-to-chilled zoning, and condensate-free roofs across QABP Sheikhupura and Sundar.
+5. **Heavy Engineering & EOT Crane Hall PEB Construction:** https://aitmaadengineering.com/industries/heavy-engineering-crane-halls.html
+   - 5–50 Ton EOT crane industrial halls and heavy engineering PEB sheds featuring stepped built-up columns, CMAA Class C–E runway girders, AWS D1.1 UT/MPI fatigue welds, and machine vibration isolation slabs (proven at Pakistan Railways Mughalpura & Kot Lakhpat).
+6. **Steel Commercial Showrooms & Aircraft Hangars:** https://aitmaadengineering.com/industries/commercial-showrooms-hangars.html
+   - Architectural clear-span automobile showrooms, wholesale hypermarkets, and 50–90 m aircraft hangars in Pakistan engineered with slotted seismic drift-clip glass curtain-wall subframes and ACP/architectural cladding (proven at Ring Road Steel Hypermarket Lahore).
+7. **High-Bay Logistics & E-Commerce Warehouses:** https://aitmaadengineering.com/industries/logistics-ecommerce-warehouses.html
    - 30–64 m clear-span column-free distribution hubs with 12–15 m eave heights for VNA automated racking, TR34 FM2 laser-screed floors, sunken 50-ft trailer dock pits, and FM 4471 Class 1 wind uplift compliance.
-5. **Cold Storage & Pharma PEB Facilities:** https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html
+8. **Cold Storage & Pharma PEB Facilities:** https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html
    - Chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C / down to -40°C blast freezer) cold storage and pharmaceutical cleanroom PEB facilities built with 75–200 mm PU/PIR cam-lock panels, continuous vapor barriers, and composite thermal-break baseplates.
-6. **Controlled-Environment Poultry & Grain Silo Steel Sheds:** https://aitmaadengineering.com/industries/poultry-agricultural-grain-sheds.html
+9. **Controlled-Environment Poultry & Grain Silo Steel Sheds:** https://aitmaadengineering.com/industries/poultry-agricultural-grain-sheds.html
    - Controlled-environment (EC) poultry sheds, evaporative cooling pad framing, grain silo intake headhouses and conveyor galleries, and 160 km/h wind-rated agricultural steel storage across Punjab and Sindh.
 
 ---
 
-## 6. City Hubs (7 Regional Pages in `locations/*.html`)
+## 6. City Hubs (9 Regional Pages in `locations/*.html`)
 
 1. **Lahore — PEB & Steel Structures:** https://aitmaadengineering.com/locations/lahore-peb-steel-buildings.html
    - Turnkey PEB, factory sheds, crane bays, and high-bay warehouses in Lahore; engineered at Bahria Town HQ and fabricated at our 120,000 sq. ft. Sundar Industrial Estate plant (1,200 MT/month).
@@ -147,9 +153,13 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
    - Serving FIEDMC M-3 Industrial City, Allama Iqbal Industrial City SEZ, and Khurrianwala; executed 64 m clear-span Falcon High-Bay Logistics Terminal.
 5. **Sialkot & Gujranwala — Export Factory Sheds & Warehouses:** https://aitmaadengineering.com/locations/sialkot-gujranwala-factory-sheds.html
    - Export factories, surgical/sports complexes, ceramics, and crane bays; executed 362,000+ sq. ft. across 3 Comet Sports Sialkot facilities.
-6. **Multan & South Punjab — PEB Warehouses, Cold Storage & Agro Sheds:** https://aitmaadengineering.com/locations/multan-warehouses-peb.html
+6. **Gujranwala — Wedding Marquees & Industrial PEB Sheds:** https://aitmaadengineering.com/locations/gujranwala-wedding-marquees-sheds.html
+   - PEC Category C1 PEB contractor for Gujranwala GT Road & SIE 1 & 2: 25–55 m pillarless steel wedding marquees and banquet halls plus light-engineering, ceramics, plastics, and crane-bay factory sheds.
+7. **Sahiwal, Kasur & Okara — Dairy, Agro & PEB Steel Sheds:** https://aitmaadengineering.com/locations/sahiwal-kasur-okara-dairy-sheds.html
+   - Serving Sahiwal, Kasur & Okara's Dairy & Agro Belt with 550,000+ sq. ft. executed for Everfresh Farms, Simson Dairies, and Punjab Dairies—free-stall barns, milking parlors, and agro sheds.
+8. **Multan & South Punjab — PEB Warehouses, Cold Storage & Agro Sheds:** https://aitmaadengineering.com/locations/multan-warehouses-peb.html
    - Serving Multan Industrial Estate (MIE), M-5 Motorway warehouses, mango/citrus cold stores, and cotton/grain/dairy sheds.
-7. **Karachi & Port Qasim — Marine-Grade PEB & Steel Structures:** https://aitmaadengineering.com/locations/karachi-port-qasim-steel-structures.html
+9. **Karachi & Port Qasim — Marine-Grade PEB & Steel Structures:** https://aitmaadengineering.com/locations/karachi-port-qasim-steel-structures.html
    - Coastal marine-grade PEB and structural steel for Port Qasim, Bin Qasim Industrial Park (BQIP), SITE, and Korangi featuring Sa 2.5 shot-blasting, 280+ micron DFT epoxy/PU coatings, SS316 fasteners, and coastal wind design.
 
 ---
@@ -177,7 +187,7 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
 
 ---
 
-## 8. Engineering Guides & PEB Cost Calculator (9 AEO Resources in `guides/*.html`)
+## 8. Engineering Guides & PEB Cost Calculator (11 AEO Resources in `guides/*.html`)
 
 1. **PEB Cost Per Sq Ft in Pakistan (2026) & Interactive Calculator:** https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html
    - 2026 PEB cost per sq. ft. in Pakistan with interactive steel tonnage & PKR cost calculator comparing open sheds, standard warehouses, wide-span PEBs, crane sheds, cold storage, and BOQ inclusions vs exclusions.
@@ -185,18 +195,22 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
    - Indicative 2026 foundation-to-finish turnkey PEB cost tiers: Tier 1 Open Agro Sheds (PKR 2,200–3,200/sq. ft.), Tier 2 Enclosed Warehouses (PKR 3,000–4,500/sq. ft.), and Tier 3 Insulated/Crane Plants (PKR 4,500–7,500+/sq. ft.).
 3. **In-House PEB Manufacturer vs Steel Broker Pakistan:** https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html
    - Procurement audit guide comparing in-house PEB manufacturers vs steel brokers in Pakistan: Sundar plant capacity (1,200 MT/month), Tekla LOD 400 drawings, ASTM A572 Grade 50 MTCs, AWS D1.1 NDT testing, and itemized BOQs.
-4. **Wedding Marquee & Banquet Hall Steel Structure Cost Pakistan:** https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html
+4. **Dairy Farm Shed Cost Per Sq Ft in Pakistan (2026):** https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html
+   - 2026 cost and engineering guide for PEB dairy farm sheds in Pakistan: PKR/sq. ft. and per-cow-stall sizing for open-sided free-stall barns, milking parlors, -6°C ridge vents, and 2.5 m HDG columns.
+5. **Control Poultry Shed Steel Structure Cost Pakistan:** https://aitmaadengineering.com/guides/poultry-control-shed-steel-cost-pakistan.html
+   - 2026 cost and structural engineering guide for EC controlled-environment poultry sheds in Pakistan: 12–16 m spans, pad-cooling and exhaust fan endwall framing, condensation-proof sealed roofs, and frame vs turnkey rates.
+6. **Wedding Marquee & Banquet Hall Steel Structure Cost Pakistan:** https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html
    - 2026 engineering and PKR cost guide for pillarless steel wedding marquees and banquet halls in Lahore, Islamabad, Rawalpindi, Gujranwala, Sialkot, and Faisalabad: 25–55 m clear spans, chandelier collateral loads, PU/PIR acoustic roofs, glass curtain walls, and 45–75 day delivery.
-5. **PEB vs RCC Construction in Pakistan: Cost, Time & ROI:** https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html
+7. **PEB vs RCC Construction in Pakistan: Cost, Time & ROI:** https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html
    - Engineering comparison covering 60–90 day timelines, 20–35% cost savings, 90 m clear spans, BCP seismic ductility, and residual steel value.
-6. **Cold Storage Construction & PU/PIR Panel Guide Pakistan:** https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html
+8. **Cold Storage Construction & PU/PIR Panel Guide Pakistan:** https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html
    - Engineering guide to chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C) facilities: PKR cost per sq. ft., 75 mm / 100 mm / 150 mm PU vs PIR panels, vapor barriers, cam-lock joints, and high-bay PEB spans.
-7. **EOT Crane Industrial Shed Design & PEB Specs Pakistan:** https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html
+9. **EOT Crane Industrial Shed Design & PEB Specs Pakistan:** https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html
    - Engineering guide for 5-Ton to 50-Ton EOT overhead crane industrial sheds: stepped vs independent crane columns, CMAA duty classes, runway girder deflection limits, and dynamic impact factors.
-8. **Sandwich Panel vs Single-Skin GI & Standing Seam Roof:** https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
-   - Industrial roofing comparison for Pakistan's 45°C+ summer heat and monsoons: Single-Skin GI/PPGI vs Glasswool Double-Skin vs EPS vs PU/PIR Sandwich Panels vs 360° Standing Seam (Seam-Lock) roofing.
-9. **Steel Mezzanine Floor Cost & Design Lahore:** https://aitmaadengineering.com/guides/steel-mezzanine-floor-cost-lahore.html
-   - 2026 steel mezzanine floor cost per sq. ft. & design for Kot Lakhpat (QIE), Sundar, and Islamabad I-9/I-10 facilities: composite steel decking, Nelson shear studs, live load ratings, and retrofit bolting.
+10. **Sandwich Panel vs Single-Skin GI & Standing Seam Roof:** https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
+    - Industrial roofing comparison for Pakistan's 45°C+ summer heat and monsoons: Single-Skin GI/PPGI vs Glasswool Double-Skin vs EPS vs PU/PIR Sandwich Panels vs 360° Standing Seam (Seam-Lock) roofing.
+11. **Steel Mezzanine Floor Cost & Design Lahore:** https://aitmaadengineering.com/guides/steel-mezzanine-floor-cost-lahore.html
+    - 2026 steel mezzanine floor cost per sq. ft. & design for Kot Lakhpat (QIE), Sundar, and Islamabad I-9/I-10 facilities: composite steel decking, Nelson shear studs, live load ratings, and retrofit bolting.
 
 ---
 
@@ -254,7 +268,7 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
 
 ---
 
-## 11. Canonical Site Index (All 62 Public HTML Pages + Feeds)
+## 11. Canonical Site Index (All 69 Public HTML Pages + Feeds)
 
 - Home: https://aitmaadengineering.com/
 - About: https://aitmaadengineering.com/pages/about.html
