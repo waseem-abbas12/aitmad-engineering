@@ -5,8 +5,7 @@ Search Console: domain property sc-domain:aitmaadengineering.com (use gsc-wizard
 Baseline (14 Dec 2026, live crawl): 72 pages, 0 broken links, many titles >65 and descriptions >160.
 
 ## Hard rules
-- UNVERIFIED until the owner confirms: testimonials, client names, case studies (projects/), certifications, years, project counts, safety hours, plant capacity, costs.
-  Do not add, repeat, expand or mark up (no Review/Rating schema) any of these. Do not promote projects/ pages.
+- Owner confirmed (14 Dec 2026) testimonials, clients, projects and certifications are real. Do not invent new ones; no Review/Rating schema.
 - No invented facts, no doorway or near-duplicate pages, no link buying, no "#1" or guarantee claims.
 - Never mention the owner's other sites.
 - English is default and canonical.

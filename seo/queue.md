@@ -1,5 +1,8 @@
 # Queue (top first)
-- [ ] Trim titles to <=65 and meta descriptions to <=160 chars, 8 pages per day: guides/, then locations/, industries/, industrial-zones/, pages/
+- [x] Titles <=65, descriptions <=160, image sizes (14 Dec)
+- [ ] Indexing: most URLs unknown to Google (14 Dec); watch with gsc-wizard
+- [ ] Off-page: Google Business Profile, directory listings, social profiles with same NAP
+- [ ] Verify project title vs client name mismatches (Engro, Nishat) with owner
 - [ ] guides/: question heading + 2-sentence direct answer first (AEO), only general engineering facts
 - [ ] Internal links from guides to matching service and location pages
 - [ ] Image alt text and width/height, 8 pages per day
