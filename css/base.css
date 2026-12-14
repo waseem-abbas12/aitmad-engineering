@@ -609,3 +609,6 @@ html[dir="rtl"] .corner-frame::after {
     animation: none !important;
   }
 }
+
+/* width/height attributes reserve space; keep aspect ratio */
+:where(img){height:auto}
