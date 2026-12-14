@@ -69,14 +69,14 @@
 - [Hattar SEZ & Industrial Estate, Haripur KP](https://aitmaadengineering.com/industrial-zones/hattar-sez-factory-construction.html): Terraced Potohar-Hazara stepped column foundations, 160 km/h wind & Seismic Zone 2B/3 bracing, and 5–20T EOT crane bays.
 - [Rashakai Special Economic Zone (M-1 CPEC), KP](https://aitmaadengineering.com/industrial-zones/rashakai-sez-peb-buildings.html): Fast-track 60–90 day PEB assembly halls and bonded export warehouses with Tekla LOD 400 BIM detailing.
 
-## Engineering Guides & PEB Calculator (11 AEO Resources)
+## Engineering Guides
 
-- [PEB Cost Per Sq Ft in Pakistan (2026) & Interactive Calculator](https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html): 2026 PKR cost benchmarks, interactive steel tonnage & PKR estimator, and BOQ inclusions vs exclusions.
-- [Turnkey PEB Construction Cost Tiers Pakistan (2026)](https://aitmaadengineering.com/guides/turnkey-peb-construction-tiers-pakistan.html): Indicative foundation-to-finish cost tiers: Tier 1 Open Agro Sheds (PKR 2,200–3,200/sq. ft.), Tier 2 Enclosed Warehouses (PKR 3,000–4,500/sq. ft.), and Tier 3 Insulated/Crane Plants (PKR 4,500–7,500+/sq. ft.).
+- [PEB Cost Factors in Pakistan and BOQ Guide](https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html): what decides a PEB price, steel tonnage and BOQ inclusions.
+- [Turnkey PEB Construction Cost Tiers Pakistan (2026)](https://aitmaadengineering.com/guides/turnkey-peb-construction-tiers-pakistan.html)
 - [In-House PEB Manufacturer vs Steel Broker Pakistan](https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html): Procurement audit guide comparing Sundar plant manufacturing (1,200 MT/month), Tekla LOD 400 drawings, ASTM A572 Grade 50 MTCs, and AWS D1.1 NDT testing against unverified brokers.
-- [Dairy Farm Shed Cost Per Sq Ft in Pakistan (2026)](https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html): 2026 PKR/sq. ft. & per-cow-stall sizing guide for open-sided free-stall barns, rotary/herringbone milking parlors, -6°C ridge cooling monitors, and 2.5 m HDG columns.
+- [Dairy Farm Shed Cost Per Sq Ft in Pakistan (2026)](https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html)
 - [Control Poultry Shed Steel Structure Cost Pakistan](https://aitmaadengineering.com/guides/poultry-control-shed-steel-cost-pakistan.html): 2026 engineering & cost guide for EC controlled-environment poultry sheds: 12–16 m spans, pad-cooling & exhaust fan endwall framing, condensation-proof roofs, and frame vs turnkey rates.
-- [Wedding Marquee & Banquet Hall Steel Structure Cost Pakistan](https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html): 2026 PKR cost guide for 25–55 m clear-span pillarless wedding marquees, chandelier collateral loads, PU/PIR acoustic roofs, glass curtain walls, and 45–75 day delivery.
+- [Wedding Marquee & Banquet Hall Steel Structure Cost Pakistan](https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html)
 - [PEB vs RCC Construction in Pakistan: Cost, Time & ROI](https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html): Engineering comparison covering 60–90 day timelines, 20–35% cost savings, 90 m clear spans, and seismic ductility.
 - [Cold Storage Construction & PU/PIR Panel Guide Pakistan](https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html): Chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C) specs, 75–150 mm PU vs PIR panels, vapor barriers, and cam-lock joints.
 - [EOT Crane Industrial Shed Design & PEB Specs Pakistan](https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html): 5-ton to 50-ton EOT overhead crane engineering, stepped vs independent crane columns, CMAA duty classes, and deflection limits.
