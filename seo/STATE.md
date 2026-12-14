@@ -1,7 +1,7 @@
 # Aitmaad Engineering SEO state (read this first; keep it short)
 Site: https://aitmaadengineering.com (non-www). Static HTML on Vercel. Sitemap: /sitemap.xml. IndexNow key file: /8f4c2e9a1b7d40639e5a2c8f1d4b7a0e.txt
 Code map: index.html, pages/, locations/, industries/, industrial-zones/, guides/, projects/, data/, llms.txt, llms-full.txt, sitemap.xml
-Search Console: not connected in CrakSEO (14 Dec 2026). Bing: verified.
+Search Console: domain property sc-domain:aitmaadengineering.com (use gsc-wizard; not in CrakSEO). Bing: verified.
 Baseline (14 Dec 2026, live crawl): 72 pages, 0 broken links, many titles >65 and descriptions >160.
 
 ## Hard rules
