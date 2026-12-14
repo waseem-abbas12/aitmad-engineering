@@ -1,6 +1,7 @@
 {
   "version": 2,
   "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
     {
       "source": "/pages/why-aitmad.html",
       "destination": "/pages/why-aitmaad.html",
