@@ -298,7 +298,7 @@ export class ProjectsManager {
       <section class="page-banner bg-blueprint">
         <div class="container">
           <div class="breadcrumbs">
-            <a href="../index.html">Home</a>
+            <a href="/">Home</a>
             <span>/</span>
             <a href="projects.html">Projects</a>
             <span>/</span>
