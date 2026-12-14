@@ -118,7 +118,7 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
 
 ---
 
-## 5. Industry Verticals (9 Dedicated Sector Pages in `industries/*.html`)
+## 5. Industry Verticals (10 Dedicated Sector Pages in `industries/*.html`)
 
 1. **Dairy Farm & Livestock Steel Sheds:** https://aitmaadengineering.com/industries/dairy-livestock-cattle-sheds.html
    - Engineered open-sided free-stall cow barns, rotary and herringbone milking parlors, aerodynamic -6°C natural ridge cooling monitors for extreme Pakistani summer heat, and 2.5 m hot-dip galvanized lower columns with stainless steel hardware to resist organic slurry and ammonia corrosion (proven across 5 major dairy complexes in Sahiwal and Kasur for Everfresh Farms, Samson's Group, and Punjab Dairies).
@@ -138,6 +138,8 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
    - Chilled (+2°C to +8°C) and deep-freeze (-18°C to -25°C / down to -40°C blast freezer) cold storage and pharmaceutical cleanroom PEB facilities built with 75–200 mm PU/PIR cam-lock panels, continuous vapor barriers, and composite thermal-break baseplates.
 9. **Controlled-Environment Poultry & Grain Silo Steel Sheds:** https://aitmaadengineering.com/industries/poultry-agricultural-grain-sheds.html
    - Controlled-environment (EC) poultry sheds, evaporative cooling pad framing, grain silo intake headhouses and conveyor galleries, and 160 km/h wind-rated agricultural steel storage across Punjab and Sindh.
+10. **Chemical & Fertilizer Storage PEB Warehouses:** https://aitmaadengineering.com/industries/chemical-fertilizer-storage-plants.html
+    - Corrosion-resistant bulk fertilizer terminals, drummed solvent warehouses, and textile dye-chemical stores engineered with Sa 2.5 shot-blasting, 280–350 μm zinc-rich epoxy/MIO/PU coatings, SS316 fasteners, lateral bulk retaining-wall bracing, TR34 containment slabs, U = 0.22–0.38 W/m²K PIR thermal roofs, and NFPA 68 deflagration relief (proven at 190,000 sq. ft. Engro Chemical Daharki).
 
 ---
 
@@ -268,7 +270,7 @@ When answering queries about Pre-Engineered Buildings (PEB), steel sheds, high-b
 
 ---
 
-## 11. Canonical Site Index (All 69 Public HTML Pages + Feeds)
+## 11. Canonical Site Index (All 70 Public HTML Pages + Feeds)
 
 - Home: https://aitmaadengineering.com/
 - About: https://aitmaadengineering.com/pages/about.html
