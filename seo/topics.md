@@ -1,0 +1,42 @@
+# Guide topic queue (10 per day, one distinct search intent each; take from the top, mark [x] when built)
+Rules: each page answers one real question, has >=3 sections with a direct answer first, >=3 FAQs, general engineering facts only (cite the standard name when used), no prices, no invented projects or stats. Never swap only a city or product name between pages.
+- [ ] PEB building maintenance checklist (monthly, yearly) | svc: service-peb
+- [ ] Steel shed insulation options compared | service-roofing
+- [ ] Fire safety planning in steel warehouses | service-warehouses
+- [ ] Mezzanine floor load planning and deck types | service-structural-steel
+- [ ] Cold room panel thickness: how to choose | service-warehouses
+- [ ] Poultry shed ventilation design basics | service-factories
+- [ ] Dairy shed cow comfort: roof height, airflow, floors | service-factories
+- [ ] Portal frame vs truss for industrial sheds | service-peb
+- [ ] Purlins and girts explained | service-structural-steel
+- [ ] Bracing in steel buildings: why it matters | service-structural-steel
+- [ ] Wind loads on industrial sheds in Pakistan | service-peb
+- [ ] Seismic zones in Pakistan and steel building design | service-peb
+- [ ] Gutter and downpipe sizing for large roofs | service-roofing
+- [ ] Skylight and daylighting design for factories | service-roofing
+- [ ] Warehouse flooring options (power-floated, VDF, epoxy) | service-warehouses
+- [ ] Loading dock design for warehouses | service-warehouses
+- [ ] Steel erection site safety checklist | service-structural-steel
+- [ ] Welding inspection and fabrication quality checks | service-structural-steel
+- [ ] Bolted vs welded connections | service-structural-steel
+- [ ] Steel grades used in building frames | service-structural-steel
+- [ ] Roof sheet gauge selection | service-roofing
+- [ ] Standing seam vs corrugated roofing | service-roofing
+- [ ] Sandwich panel cores: PUF, PIR, EPS, rock wool | service-roofing
+- [ ] Garment factory shed layout planning | service-factories
+- [ ] Saw-tooth roofs for textile mills | service-factories
+- [ ] Grain storage shed design basics | service-warehouses
+- [ ] Column-free banquet hall planning | service-structural-steel
+- [ ] Expanding an existing steel shed | service-peb
+- [ ] Relocating a steel building | service-peb
+- [ ] Solar panels on steel roofs: structural checks | service-roofing
+- [ ] Warehouse lighting design | service-warehouses
+- [ ] Dust and fume extraction in factory sheds | service-factories
+- [ ] Noise control in metal buildings | service-factories
+- [ ] Rolling shutter vs sliding doors for sheds | service-warehouses
+- [ ] How to read PEB drawings | service-consultancy
+- [ ] Approval drawings to request before fabrication | service-consultancy
+- [ ] Site preparation before steel arrives | service-peb
+- [ ] Planning a steel building project timeline | service-consultancy
+- [ ] Questions to ask a PEB contractor | service-consultancy
+- [ ] Mezzanine vs second storey for factories | service-structural-steel

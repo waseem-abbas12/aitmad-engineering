@@ -1,0 +1,9 @@
+# Daily backlink pipeline (earn links, never buy or swap). Goal: 5 new real targets and ready-to-send drafts per day; the owner's team sends them.
+Allowed: business directories with editorial review, chambers and industry bodies, supplier/manufacturer "projects" or "partners" pages, clients who can credit a completed project, engineering/construction news and blogs accepting expert contributions, resource lists, local business listings (Google Business Profile, Bing Places, Apple Business Connect, LinkedIn, Facebook, YouTube) with identical NAP.
+Forbidden: paid links, link exchanges, link farms, PBNs, comment or forum spam, fake reviews, fake guest identities, auto-submitting forms for the owner.
+1. Read seo/STATE.md and seo/backlinks.md (do not repeat targets).
+2. Free WebSearch for Pakistan steel, PEB, warehouse, construction and manufacturing directories, chambers (Lahore, Sialkot, Faisalabad, Karachi, Rawalpindi/Islamabad), supplier pages and construction blogs. Open each candidate (WebFetch) and keep it only if it is live, relevant, editorial or free, and not spammy.
+3. Add 5 rows to seo/backlinks.md: date | type | name | URL | what link (home, guide, project credit) | status=idea.
+4. Write seo/outreach/YYYY-MM-DD.md: for each target a short, polite, honest message or form text using only facts in seo/STATE.md (company name, Lahore office, phone and email from the site). Suggest a genuinely useful page of ours to link (a guide, a project page the client approved).
+5. Check for new mentions: WebSearch "aitmaadengineering.com" and the company name; log any new linking page in seo/backlinks.md with status=live.
+6. Commit seo/ files directly to main (no site files), push. Send PushNotification on Mondays only, with the count of drafts waiting and the file name; otherwise stay silent.
