@@ -3,6 +3,6 @@
 - [ ] Indexing: most URLs unknown to Google (14 Dec); watch with gsc-wizard
 - [ ] Off-page: Google Business Profile, directory listings, social profiles with same NAP
 - [ ] Verify project title vs client name mismatches (Engro, Nishat) with owner
-- [ ] guides/: question heading + 2-sentence direct answer first (AEO), only general engineering facts
-- [ ] Internal links from guides to matching service and location pages
-- [ ] Image alt text and width/height, 8 pages per day
+- [x] guides/: question heading + 2-sentence direct answer first (AEO), only general engineering facts
+- [x] Internal links from guides to matching service and location pages
+- [x] Image alt text and width/height (all public pages done)
