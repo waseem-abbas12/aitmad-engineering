@@ -1,0 +1,90 @@
+{
+ "slug": "peb-building-maintenance-checklist",
+ "crumb": "PEB Maintenance Checklist",
+ "title": "PEB Building Maintenance Checklist: Monthly and Yearly Checks",
+ "desc": "A practical maintenance checklist for pre-engineered steel buildings: roof, bolts, coating, gutters, doors, foundations and after-storm inspections.",
+ "intro": "What to inspect, how often, and what to record so a steel building stays safe and dry.",
+ "svc": "service-peb",
+ "sections": [
+  {
+   "h": "How often should a PEB building be inspected?",
+   "answer": "Do a quick visual check every month and a full inspection once a year, plus an extra check after heavy rain, a storm or an earthquake.",
+   "body": [
+    "A steel building is low-maintenance, not no-maintenance. Most problems start small: a loose fastener, a blocked gutter or a scratched coating, and cost little to fix early.",
+    "Keep a simple log with the date, what was checked, what was found and who fixed it. The record helps with warranty discussions and with planning repairs."
+   ]
+  },
+  {
+   "h": "What should the monthly check cover?",
+   "answer": "Walk the roof edges, gutters, downpipes and wall bases looking for water, debris, visible damage and anything that has moved.",
+   "body": [
+    [
+     "Gutters and downpipes free of leaves, dust and bird nests",
+     "Roof sheets, ridge caps and flashings: no lifted edges or missing fasteners",
+     "Skylights and ventilators intact and sealed",
+     "Doors, shutters and tracks moving freely",
+     "Damp patches or drips inside after rain",
+     "Any new cracks in floor slabs or around column bases"
+    ]
+   ]
+  },
+  {
+   "h": "What belongs in the yearly inspection?",
+   "answer": "The yearly inspection adds the structure itself: bolted connections, coating condition, bracing, column bases and the drainage around the building.",
+   "body": [
+    [
+     "Check that bracing rods and cables are still tight and undamaged",
+     "Look at bolted joints for loosening, missing nuts or rust staining",
+     "Inspect column bases and anchor bolts for corrosion and cracked grout",
+     "Touch up scratched or rusting areas after cleaning back to sound metal",
+     "Re-seal laps and penetrations where sealant has cracked",
+     "Confirm site drainage carries water away from the foundations"
+    ],
+    "Structural members should never be cut, drilled or loaded for new equipment without checking the design with an engineer."
+   ]
+  },
+  {
+   "h": "When is an extra inspection needed?",
+   "answer": "After a storm, flood, fire, vehicle impact or earthquake, and before adding a crane, mezzanine, solar panels or heavy hanging loads.",
+   "body": [
+    "Any change in use can change the loads the frame was designed for. Ask the original designer or a qualified structural engineer to confirm the building can carry the new load before work begins."
+   ]
+  },
+  {
+   "h": "What are the most common maintenance mistakes?",
+   "answer": "The most common mistakes are ignoring small leaks, walking on roof sheets without proper access, cutting framing for new equipment and skipping records.",
+   "body": [
+    "Roof sheets can be slippery and can be damaged by foot traffic away from the supported lines, so use walkways, ladders and fall protection.",
+    "Water that is left to stand, whether in a gutter, on a floor or at a column base, is the quiet cause of most rust. Fix the source of the water first, then repair the damage.",
+    [
+     "Do not hang loads from purlins without checking them",
+     "Do not drill or weld on primary members without approval",
+     "Replace missing fasteners with the same type and finish",
+     "Keep spare sheets, sealant and fasteners that match the original"
+    ]
+   ]
+  },
+  {
+   "h": "How do you plan repairs and budget for maintenance?",
+   "answer": "Group the findings from each inspection into urgent, soon and routine items, and give each an owner and a date.",
+   "body": [
+    "Urgent items are safety or water-ingress problems. Soon items, such as repainting a patch of surface rust, should be done before the next rainy season. Routine items can be scheduled with other work.",
+    "Keeping a short yearly maintenance budget avoids the larger cost of repairing damage that has been left to grow. An inspection report with photographs also helps when you discuss repairs with a contractor."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can maintenance be done by the factory staff?",
+   "Routine cleaning and visual checks can. Repairs to structure, roof sheeting at height and anything involving cutting or welding should be done by trained people with fall protection."
+  ],
+  [
+   "Does maintenance affect the warranty?",
+   "Many suppliers expect regular maintenance and will ask for records. Check what your contract requires."
+  ],
+  [
+   "What is the most common maintenance problem?",
+   "Blocked gutters and failed sealant at roof laps and penetrations, which cause leaks and corrosion if ignored."
+  ]
+ ]
+}
