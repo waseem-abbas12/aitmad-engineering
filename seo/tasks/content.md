@@ -1,5 +1,9 @@
-# Daily content run (SEO, AEO, GEO)
-1. Read seo/STATE.md (rules are binding) and the first 10 lines of seo/queue.md.
-2. Do the top open item (one unit). Keep one H1, valid JSON-LD, canonical unchanged.
-3. Update lastmod in sitemap.xml for changed URLs only.
-4. Tick the queue item if finished; append to seo/log.md: "YYYY-MM-DD | work | full https URLs".
+# Daily content run (SEO, AEO, GEO, AIO). Goal: 10 new useful pages + 5 improved pages per day, all live and submitted.
+Rules are binding: seo/STATE.md. Quality over count: if fewer than 10 topics can be written to the standard, publish fewer and say so. Never thin, templated, doorway or price pages.
+1. Read seo/STATE.md, seo/topics.md (take the first 10 open topics) and seo/queue.md.
+2. For each topic: search the web (free WebSearch) for what top results cover and which standard names apply; write seo/new/<slug>.json (format in seo/tools/make_guides.py header). Answer-first (2 direct sentences in each answer box), >=3 sections, >=3 FAQs whose text appears on the page, >=450 words, real engineering facts only, name the standard when you use one, no prices, no invented projects, clients or statistics. Unverifiable fact = leave it out.
+3. Build: python3 seo/tools/make_guides.py seo/new/*.json (it refuses weak pages; fix the JSON, never weaken the gates). It adds sitemap, llms.txt, log and rebuilds guides/index.html.
+4. Improve 5 existing pages (oldest dateModified first, rotate): add or sharpen the answer-first box, add 2-3 contextual links to related guides and service pages, make FAQ text match visible content, add alt text, update lastmod in sitemap.xml and dateModified. Do not change titles or H1 of pages that are already indexed unless the title is over 65 chars.
+5. Checks before merge: sitemap.xml parses; no duplicate titles or descriptions; one H1 per page; no PKR/Rs figures (grep); every new URL returns 200 in a local static check; internal links resolve.
+6. Tick topics in seo/topics.md, add new topic ideas at the bottom (distinct intent each, from People Also Ask and competitor gaps), commit on branch daily/YYYY-MM-DD, open a PR, wait for the Vercel status to be success, squash merge (standing approval), then verify 3 new URLs are live.
+7. IndexNow: submit every new and changed URL with the CrakSEO free tool submit_urls_to_indexnow (free tools only). Google Search Console requests are done by the separate 13:09 indexing task; it takes URLs changed in the last 7 days first.
