@@ -1,0 +1,83 @@
+{
+ "slug": "steel-shed-insulation-options-compared",
+ "crumb": "Steel Shed Insulation Options",
+ "title": "Steel Shed Insulation Options Compared: Panels, Wool, Foam, Foil",
+ "desc": "Compare insulated sandwich panels, glass wool, mineral wool, spray foam and reflective foil for steel sheds, with fire, moisture and maintenance points.",
+ "intro": "How to choose roof and wall insulation for a factory or warehouse in a hot climate.",
+ "svc": "service-roofing",
+ "sections": [
+  {
+   "h": "What insulation options exist for a steel shed?",
+   "answer": "The main choices are factory-made insulated sandwich panels, blanket insulation under the sheet, spray-applied foam and reflective foil. Each trades cost, fire behaviour, moisture control and neatness differently.",
+   "body": [
+    [
+     "Sandwich panels: metal skins around a PUF, PIR, EPS or mineral wool core, installed as one product",
+     "Glass wool or mineral wool blanket with a vapour barrier, laid under single-skin sheets",
+     "Spray polyurethane foam applied to the underside of the sheet",
+     "Reflective foil or radiant barrier that mainly cuts radiant heat"
+    ]
+   ]
+  },
+  {
+   "h": "How do the materials compare on heat and fire?",
+   "answer": "Lower thermal conductivity means better insulation for the same thickness, and the core material decides how the panel behaves in a fire.",
+   "body": [
+    "As a rough guide, PUR and PIR foams have the lowest conductivity, EPS and mineral or glass wool sit higher, so a thicker layer is needed for the same effect. Mineral wool is non-combustible, which is why it is often chosen where fire rating matters. Ask the supplier for the test certificate and fire classification of the exact product, not a general brochure."
+   ]
+  },
+  {
+   "h": "Why does moisture control matter?",
+   "answer": "Warm humid air that reaches a cold metal surface condenses, wets the insulation and corrodes the steel, so the insulation needs a continuous vapour barrier and sealed joints.",
+   "body": [
+    "Wet insulation loses much of its effect. Under-sheet blankets need carefully sealed laps and a facing that tolerates damp, and the roof needs ventilation. Factory-made panels avoid many of these site errors because the skins and core are bonded together."
+   ]
+  },
+  {
+   "h": "How should you decide?",
+   "answer": "Start with the use of the building: temperature needs, fire requirements, how clean the interior must look and how long the roof must last.",
+   "body": [
+    [
+     "Cold storage and food areas usually need panels with sealed joints",
+     "Hot factories may only need a roof layer and good ventilation",
+     "Check the roof frame can carry the extra weight",
+     "Ask how damaged or wet insulation will be found and replaced"
+    ]
+   ]
+  },
+  {
+   "h": "What are the practical installation points?",
+   "answer": "Good insulation fails mostly because of poor installation, so joints, fixings and penetrations deserve as much care as the product.",
+   "body": [
+    "Panels should be fixed with the screws, washers and sealant that the maker specifies, and the joints should be sealed along their full length. Blankets should be continuous with no gaps at the purlins and with the facing taped at every lap.",
+    [
+     "Seal around skylights, vents, pipes and cable entries",
+     "Fit closures at ridge and eaves so birds and dust cannot enter",
+     "Protect insulation from rain during storage and installation",
+     "Leave a ventilation path so moisture can escape"
+    ]
+   ]
+  },
+  {
+   "h": "How do you compare quotations for insulation?",
+   "answer": "Compare thickness, core type, thermal data, fire classification, joint type and sheet thickness, not only the total.",
+   "body": [
+    "Ask each supplier for the declared thermal conductivity, the fire test report, the density of the core and the warranty terms. A thicker or denser product from one supplier may not be directly comparable with another product with a different core.",
+    "Also ask who installs it, how roof penetrations are sealed and what happens if a panel is damaged. These details decide how the roof performs after ten years, not on the day it is handed over."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Does a white or light-coloured roof help?",
+   "Yes. A light, reflective finish lowers the surface temperature, and it works best together with insulation."
+  ],
+  [
+   "Can an existing shed be insulated later?",
+   "Often yes, with under-roof insulation or an overlay panel, after the frame is checked for the extra load."
+  ],
+  [
+   "Is thicker always better?",
+   "Not always. Beyond a point the gain is small. The right thickness depends on the temperature difference and use."
+  ]
+ ]
+}

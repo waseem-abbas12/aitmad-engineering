@@ -1,0 +1,78 @@
+{
+ "slug": "cold-room-panel-thickness-selection",
+ "crumb": "Cold Room Panel Thickness",
+ "title": "Cold Room Panel Thickness: How to Choose by Temperature",
+ "desc": "How to choose insulated panel thickness for cold rooms and freezers: temperature, heat load, core, floor, door gaps and typical thickness ranges.",
+ "intro": "Panel thickness follows the temperature you must hold and how much heat gets in.",
+ "svc": "service-warehouses",
+ "sections": [
+  {
+   "h": "How thick should cold room panels be?",
+   "answer": "Thickness depends on the inside temperature, the outside conditions and the heat load, so colder rooms need thicker panels.",
+   "body": [
+    "As a common starting range, chill rooms are often built with panels around 80 to 100 mm, while freezers often use about 100 to 150 mm or more, and deep or blast freezers thicker still. These are typical figures only; the refrigeration designer calculates the heat load for your room and product."
+   ]
+  },
+  {
+   "h": "What else decides the thickness?",
+   "answer": "Climate, door traffic, product load, panel core and the floor insulation all change how much insulation is economical.",
+   "body": [
+    [
+     "Outside temperature and sun exposure of the walls and roof",
+     "How often doors open and how much product enters",
+     "Core material and its declared thermal conductivity",
+     "Floor insulation, which is often forgotten in freezers",
+     "Energy cost over the life of the room"
+    ]
+   ]
+  },
+  {
+   "h": "Why is the panel joint as important as the thickness?",
+   "answer": "Air and moisture leaking through joints raise energy use and cause ice, mould and damaged insulation.",
+   "body": [
+    "Use panels with tight tongue-and-groove or cam-lock joints, sealed at every junction, with a vapour barrier on the warm side. Corners, door frames and pipe penetrations deserve the most attention."
+   ]
+  },
+  {
+   "h": "How do you avoid freezer floor heave?",
+   "answer": "A freezer floor needs insulation and a heating or ventilation system under it, so the ground does not freeze and lift the slab.",
+   "body": [
+    "Ask the designer how the floor will be protected, and check the details of the door, threshold and drainage before ordering."
+   ]
+  },
+  {
+   "h": "What should be installed with the panels?",
+   "answer": "Panels are only part of a cold room. The door, floor, refrigeration unit, drainage and controls decide how it works day to day.",
+   "body": [
+    "Doors should seal well and, for frequent traffic, use strip curtains or air curtains. Evaporator coils need drain lines that do not freeze. Pressure relief ports prevent panels being damaged when temperature changes.",
+    [
+     "Alarm and temperature recording for stored product",
+     "Door heaters on freezer doors to prevent ice",
+     "Good lighting that suits cold conditions",
+     "Enough electrical capacity for defrost cycles"
+    ]
+   ]
+  },
+  {
+   "h": "How do you compare cold room offers?",
+   "answer": "Compare the panel core and thickness, joint design, door and floor details, refrigeration capacity and what is included.",
+   "body": [
+    "Ask for the heat-load calculation behind the refrigeration size. Ask for evidence of the panel density and fire classification. A low quotation may omit floor insulation, vapour barriers or drainage, which will cause expensive problems later."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Do all cold rooms use the same panel core?",
+   "No. PUF, PIR and others are used. Choose by temperature, fire requirement and the supplier test data."
+  ],
+  [
+   "Is thicker panel always better?",
+   "Thicker panel saves energy but costs more and takes floor area. The designer balances the two."
+  ],
+  [
+   "Can a cold room be installed inside a steel shed?",
+   "Yes, and it is a common arrangement. The shed protects the panels from sun and rain."
+  ]
+ ]
+}

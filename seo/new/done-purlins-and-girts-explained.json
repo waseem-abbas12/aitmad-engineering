@@ -1,0 +1,77 @@
+{
+ "slug": "purlins-and-girts-explained",
+ "crumb": "Purlins and Girts Explained",
+ "title": "Purlins and Girts Explained: What They Do in Steel Buildings",
+ "desc": "Learn what purlins, girts and eave struts do, how Z and C sections are used, typical spacing, sag rods and why they matter for roofs and walls.",
+ "intro": "The secondary framing that carries the sheeting and ties the main frames together.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "What are purlins and girts?",
+   "answer": "Purlins are the horizontal members across the roof and girts are the horizontal members across the walls, and they carry the sheeting and pass its loads to the main frames.",
+   "body": [
+    "They are usually cold-formed steel sections, commonly in Z or C shape, made from thin high-strength steel that is formed rather than rolled hot."
+   ]
+  },
+  {
+   "h": "How are they arranged?",
+   "answer": "Purlins span between rafters and girts span between columns, and they are normally fixed with bolts to clips or cleats on the main frame.",
+   "body": [
+    [
+     "Z sections can be lapped over the frames to act as continuous members",
+     "C sections are often used as girts or in shorter spans",
+     "Spacing, commonly about 1.2 to 1.8 metres, depends on the sheeting and the loads",
+     "An eave strut joins the top of the wall to the roof edge"
+    ]
+   ]
+  },
+  {
+   "h": "What are sag rods and bracing for?",
+   "answer": "Thin purlins can twist or sag sideways, so rods or struts hold them in line and connect them to the roof bracing.",
+   "body": [
+    "Without them the sheeting can lose its support, and the purlins can buckle under wind uplift. They should never be removed or left loose."
+   ]
+  },
+  {
+   "h": "What should an owner check?",
+   "answer": "Check that purlins are straight, correctly lapped and fully bolted, that sag rods are tight, and that any added load, such as solar panels, has been designed for.",
+   "body": [
+    "The roof sheet fixings also need to be placed and spaced correctly, because they hold the roof against wind uplift."
+   ]
+  },
+  {
+   "h": "How are purlins designed?",
+   "answer": "Purlins are designed for gravity loads, wind uplift and the support given by the sheeting, using the manufacturer load tables or calculations to a cold-formed steel standard.",
+   "body": [
+    "Cold-formed sections can twist or buckle in ways that hot-rolled beams do not, which is why design follows standards such as the AISI S100 specification or Eurocode 3 part 1-3. The designer picks the section, thickness and spacing to suit the building.",
+    [
+     "Wind uplift near the eaves and ridge is often the governing load",
+     "Lap lengths and bolt details affect continuity",
+     "Roof slope changes the loads",
+     "Added loads such as solar panels must be checked"
+    ]
+   ]
+  },
+  {
+   "h": "What problems do owners see?",
+   "answer": "Typical problems are sagging or twisted purlins, loose bolts, corrosion where water collects and dents from damage during installation.",
+   "body": [
+    "If a purlin is bent, do not simply straighten it and hope. Ask an engineer to check it, because the steel may be permanently damaged. Keep water and condensation away from the section ends and laps, where corrosion usually starts."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I hang equipment from a purlin?",
+   "Only if the load has been checked by the designer. Purlins are designed for roof loads, not heavy point loads."
+  ],
+  [
+   "Why are Z sections popular?",
+   "They can be lapped to form continuous members, which uses steel efficiently over several frames."
+  ],
+  [
+   "Do girts carry wind?",
+   "Yes. Wind pushes and pulls on the walls, and the girts carry it to the columns."
+  ]
+ ]
+}

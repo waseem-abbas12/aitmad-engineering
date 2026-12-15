@@ -1,0 +1,78 @@
+{
+ "slug": "fire-safety-planning-steel-warehouses",
+ "crumb": "Fire Safety in Steel Warehouses",
+ "title": "Fire Safety Planning for Steel Warehouses: Basics for Owners",
+ "desc": "How steel behaves in a fire and what to plan in a warehouse: compartments, sprinklers, smoke venting, exits, panel cores and fire-service access.",
+ "intro": "The main fire-safety decisions to settle at design stage, before the building is ordered.",
+ "svc": "service-warehouses",
+ "sections": [
+  {
+   "h": "How does steel behave in a fire?",
+   "answer": "Unprotected structural steel loses a large part of its strength at around 500 to 600 degrees Celsius, so a fire that burns long enough can cause collapse.",
+   "body": [
+    "The aim of fire design is to stop a fire growing, to give people time to leave and to give firefighters safe access. Which of these a project needs depends on what is stored, how much, and the local fire rules. Ask your designer which fire-safety code applies to your site and have the plan reviewed by the authority that approves it."
+   ]
+  },
+  {
+   "h": "What should be planned in the layout?",
+   "answer": "Divide large buildings into compartments, separate high-risk areas, keep exits clear and make sure fire vehicles can reach the building.",
+   "body": [
+    [
+     "Fire walls or separation between storage zones and between warehouse and offices",
+     "Enough exits, marked and unobstructed, with travel distances that meet the applicable code",
+     "Smoke and heat vents, or ventilators that open automatically",
+     "Hydrants, water supply and a clear approach road",
+     "Storage height and rack layout that sprinklers can protect"
+    ]
+   ]
+  },
+  {
+   "h": "What do sprinklers and detection do?",
+   "answer": "Detection warns people early and sprinklers control or suppress a fire while it is small, which is often the most effective protection for a storage building.",
+   "body": [
+    "Sprinkler design depends on the goods stored and the rack height. Standards such as NFPA 13 set out how systems are designed, and a qualified fire engineer should size the pumps, tank and pipes."
+   ]
+  },
+  {
+   "h": "How do panel cores affect fire risk?",
+   "answer": "Insulated panels with combustible foam cores burn differently from mineral wool cores, so the choice matters in food, cold-storage and high-value storage buildings.",
+   "body": [
+    "Request the fire test classification for the specific panel and ask your insurer whether they have requirements. Good housekeeping, hot-work permits, electrical maintenance and staff drills prevent more fires than any product."
+   ]
+  },
+  {
+   "h": "What should be checked during operation?",
+   "answer": "Fire safety continues after handover, so storage layout, housekeeping and equipment checks must be routine.",
+   "body": [
+    "Keep stock clear of sprinkler heads and below the design storage height. Keep aisles and exits clear. Test alarms, emergency lights and pumps on a regular schedule and record the results.",
+    [
+     "Control hot work such as welding and cutting with permits",
+     "Inspect electrical panels and forklift charging areas",
+     "Store flammable liquids in approved areas",
+     "Hold evacuation drills and train staff to use extinguishers"
+    ]
+   ]
+  },
+  {
+   "h": "How do insurers and authorities fit in?",
+   "answer": "Your insurer and the local authority can set requirements, so ask them early and keep their approval in writing.",
+   "body": [
+    "Insurers often have their own standards for sprinklers, storage height and separation, and may reduce risk by requiring them. Authorities approve the layout and exits. Getting both involved at design stage avoids expensive changes after construction, and a written record protects you if there is a claim."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Does every steel warehouse need sprinklers?",
+   "Not always. It depends on the stored goods, the building size, the local rules and the insurer. Your fire engineer should decide."
+  ],
+  [
+   "Can steel be fire-protected?",
+   "Yes, with intumescent paint, board or spray protection, used where the design requires a fire rating."
+  ],
+  [
+   "Who approves the fire plan?",
+   "The local building or fire authority, as applicable to your site. Ask the designer early so changes are cheap."
+  ]
+ ]
+}

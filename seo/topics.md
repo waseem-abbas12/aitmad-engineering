@@ -1,15 +1,15 @@
 # Guide topic queue (10 per day, one distinct search intent each; take from the top, mark [x] when built)
 Rules: each page answers one real question, has >=3 sections with a direct answer first, >=3 FAQs, general engineering facts only (cite the standard name when used), no prices, no invented projects or stats. Never swap only a city or product name between pages.
-- [ ] PEB building maintenance checklist (monthly, yearly) | svc: service-peb
-- [ ] Steel shed insulation options compared | service-roofing
-- [ ] Fire safety planning in steel warehouses | service-warehouses
-- [ ] Mezzanine floor load planning and deck types | service-structural-steel
-- [ ] Cold room panel thickness: how to choose | service-warehouses
-- [ ] Poultry shed ventilation design basics | service-factories
-- [ ] Dairy shed cow comfort: roof height, airflow, floors | service-factories
-- [ ] Portal frame vs truss for industrial sheds | service-peb
-- [ ] Purlins and girts explained | service-structural-steel
-- [ ] Bracing in steel buildings: why it matters | service-structural-steel
+- [x] PEB building maintenance checklist (monthly, yearly) | svc: service-peb
+- [x] Steel shed insulation options compared | service-roofing
+- [x] Fire safety planning in steel warehouses | service-warehouses
+- [x] Mezzanine floor load planning and deck types | service-structural-steel
+- [x] Cold room panel thickness: how to choose | service-warehouses
+- [x] Poultry shed ventilation design basics | service-factories
+- [x] Dairy shed cow comfort: roof height, airflow, floors | service-factories
+- [x] Portal frame vs truss for industrial sheds | service-peb
+- [x] Purlins and girts explained | service-structural-steel
+- [x] Bracing in steel buildings: why it matters | service-structural-steel
 - [ ] Wind loads on industrial sheds in Pakistan | service-peb
 - [ ] Seismic zones in Pakistan and steel building design | service-peb
 - [ ] Gutter and downpipe sizing for large roofs | service-roofing

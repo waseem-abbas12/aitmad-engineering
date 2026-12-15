@@ -1,0 +1,83 @@
+{
+ "slug": "mezzanine-floor-load-planning-deck-types",
+ "crumb": "Mezzanine Load Planning",
+ "title": "Mezzanine Floor Load Planning and Deck Types for Factories",
+ "desc": "How to plan a steel mezzanine: live load by use, deck options, deflection, columns and slab checks, stairs, guardrails and openings.",
+ "intro": "Decide the loads, deck and access first, because they set the size of every beam and column.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "How is the load on a mezzanine decided?",
+   "answer": "The designer uses a live load that matches how the floor will be used, such as offices, light storage or heavy storage, then adds the weight of the structure and finishes.",
+   "body": [
+    "Storage loads are much higher than office loads. For example, ASCE 7 lists far higher minimum live loads for storage areas than for offices, and many designs follow it or a similar code. Always give the designer the real heaviest case: pallet weight, rack type, forklift use and any machines."
+   ]
+  },
+  {
+   "h": "Which deck types are common?",
+   "answer": "The usual choices are steel deck with a concrete topping, chequered plate, bar grating and board flooring on joists.",
+   "body": [
+    [
+     "Composite steel deck with concrete: stiff, quiet and good for heavy loads",
+     "Chequered plate: simple and robust for light industrial use",
+     "Grating: lets light, air and sprinkler water through",
+     "Board or plywood on joists: light, for storage and offices"
+    ]
+   ]
+  },
+  {
+   "h": "What else affects the design?",
+   "answer": "The existing floor slab, the column positions, deflection limits, vibration and fire requirements all affect the size and cost of the mezzanine.",
+   "body": [
+    [
+     "Check the slab under every new column and its bearing capacity",
+     "Limit deflection so floors do not feel bouncy or crack finishes",
+     "Plan stairs, a lift or ramp, and guardrails of about one metre height",
+     "Keep openings, forklift gates and loading points in the design",
+     "Ask whether a fire rating or sprinkler cover is needed"
+    ]
+   ]
+  },
+  {
+   "h": "Can a mezzanine be added to an existing PEB building?",
+   "answer": "Usually yes, as a free-standing structure with its own columns, but the main frame should not be connected to it without engineering checks.",
+   "body": [
+    "Free-standing mezzanines avoid putting new loads on the building frame and are easier to remove or extend later. Always confirm the foundations and slab, and mark the safe load on a plate at the stairs."
+   ]
+  },
+  {
+   "h": "What are common mezzanine mistakes?",
+   "answer": "Common mistakes include using an office load for a storage floor, ignoring the slab under the columns and forgetting stairs, gates and guardrails.",
+   "body": [
+    "A floor that was designed for light storage will deflect or fail if pallets of heavy goods are placed on it. A load plate at the entrance and a simple rule for staff prevent overloading.",
+    [
+     "Check forklift access if loads are placed by machine",
+     "Plan safe loading gates, not open edges",
+     "Include the weight of racking and machines in the load",
+     "Allow for fire exits from the upper level"
+    ]
+   ]
+  },
+  {
+   "h": "What should you ask for before ordering?",
+   "answer": "Ask for design calculations or a load statement, a layout drawing, the deck type, the stair design and the fire and safety measures.",
+   "body": [
+    "A clear scope should say who supplies the deck, stairs, guardrails and gates, who checks the slab and who handles approvals. Keeping this in writing avoids disputes and helps you compare offers from different suppliers."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What information does the designer need?",
+   "Floor area, height, use, heaviest load, forklift use, access points and a plan of columns or equipment below."
+  ],
+  [
+   "Is a concrete deck always necessary?",
+   "No. Lighter decks suit light loads, but heavy storage and machinery usually need a stronger deck."
+  ],
+  [
+   "Can the load limit be shown on site?",
+   "Yes. A permanent sign with the permitted load per square metre should be fixed at the entrance."
+  ]
+ ]
+}

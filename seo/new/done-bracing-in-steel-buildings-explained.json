@@ -1,0 +1,90 @@
+{
+ "slug": "bracing-in-steel-buildings-explained",
+ "crumb": "Bracing in Steel Buildings",
+ "title": "Bracing in Steel Buildings Explained: Why It Matters",
+ "desc": "Why steel buildings need bracing: roof and wall bracing, portal bracing, wind and earthquake loads, and what must never be removed.",
+ "intro": "Bracing is the hidden part of the frame that keeps a building stable.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "What does bracing do?",
+   "answer": "Bracing carries wind and earthquake forces along the building and stops the frame from racking or twisting.",
+   "body": [
+    "The main frames carry load across the width, but they need bracing in the other direction. The roof and walls act like a stiff box when properly braced."
+   ]
+  },
+  {
+   "h": "What types are used?",
+   "answer": "Common types are roof X-bracing, wall X-bracing, portal bracing and flange braces, using rods, angles, cables or pipes.",
+   "body": [
+    [
+     "Roof bracing across rafters in selected bays",
+     "Wall bracing between columns in selected bays",
+     "Portal bracing in a wall where X-bracing would block openings",
+     "Flange braces that stop beams from buckling sideways"
+    ]
+   ]
+  },
+  {
+   "h": "Why must bracing never be removed?",
+   "answer": "Cutting or removing bracing to fit a door, machine or pipe can leave the building without its lateral stability and risk collapse in high wind.",
+   "body": [
+    "If an opening is needed, ask the designer to move the bracing or provide an alternative. Do this before the work, not after."
+   ]
+  },
+  {
+   "h": "How should bracing be maintained?",
+   "answer": "Check that rods are tight, connections are bolted and the steel is protected from rust.",
+   "body": [
+    "After storms or impact, look for bent members and loose clips. Report anything damaged to a qualified engineer."
+   ]
+  },
+  {
+   "h": "How does bracing work in wind and earthquakes?",
+   "answer": "Wind and earthquake forces push the building sideways, and the bracing creates a load path that carries those forces down to the foundations.",
+   "body": [
+    "Each frame is tied by roof and wall bracing, so forces from one area are shared with the braced bays. Foundations at braced columns must resist the extra uplift and shear.",
+    [
+     "Wind acts on the walls and roof and pushes along the building length",
+     "Earthquake force depends on the weight of the building",
+     "Braced bays are placed so the load path is clear",
+     "Connections between bracing and frame are critical"
+    ]
+   ]
+  },
+  {
+   "h": "What should you do when changing a building?",
+   "answer": "Before adding openings, doors or equipment, ask the designer how the changes affect the bracing.",
+   "body": [
+    "A new roller shutter or a cut-through for a conveyor can interrupt a braced bay. If so, the designer can move or add bracing before work starts. Make this a rule in your maintenance procedure so no one cuts steel without approval."
+   ]
+  },
+  {
+   "h": "What do rod and cable bracing need on site?",
+   "answer": "Rod and cable bracing must be snug but not over-tight, with the correct washers, nuts and turnbuckles, and no slack or damage.",
+   "body": [
+    "During erection the frames are aligned first and the bracing is tightened last, so the building is straight when it takes load. Bent rods, kinked cables and missing locknuts are common installation defects.",
+    [
+     "Check rods are straight, with threads fully engaged",
+     "Replace any damaged cable or turnbuckle",
+     "Look for rust at ends and clevis pins",
+     "Do not use bracing as a tie-off point for equipment or rigging"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "How many braced bays are needed?",
+   "The number and position come from the design for wind and seismic loads, not a fixed rule."
+  ],
+  [
+   "Can tension rods be tightened by anyone?",
+   "Only following the designer instructions. Over-tightening can distort the frame."
+  ],
+  [
+   "Does bracing matter for earthquakes?",
+   "Yes. In seismic areas bracing and connections are a key part of the building response."
+  ]
+ ]
+}

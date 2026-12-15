@@ -1,0 +1,83 @@
+{
+ "slug": "poultry-shed-ventilation-design-basics",
+ "crumb": "Poultry Shed Ventilation",
+ "title": "Poultry Shed Ventilation Design Basics: Tunnel and Natural",
+ "desc": "How ventilation works in poultry sheds: natural and tunnel systems, temperature targets, air speed, ammonia control, roof insulation and building width.",
+ "intro": "Ventilation controls heat, moisture and ammonia, and it starts with the building shape.",
+ "svc": "service-factories",
+ "sections": [
+  {
+   "h": "Why is ventilation critical in a poultry shed?",
+   "answer": "Birds make heat, moisture and ammonia, and poor ventilation raises mortality, slows growth and wets the litter.",
+   "body": [
+    "Good ventilation removes moisture and gases and, in hot weather, cools the birds by moving air over them."
+   ]
+  },
+  {
+   "h": "What is the difference between natural and tunnel ventilation?",
+   "answer": "Natural ventilation relies on wind and rising warm air through openings, while tunnel ventilation uses fans at one end to pull air along the length of a closed house.",
+   "body": [
+    [
+     "Natural: lower running cost, suits narrower houses, weaker in still, hot weather",
+     "Tunnel: fans and cooling pads give control and high air speed in hot weather",
+     "Tunnel houses need reliable power and a generator or backup plan",
+     "Both need good roof insulation and light-proofing where required"
+    ]
+   ]
+  },
+  {
+   "h": "What temperatures and air quality targets are used?",
+   "answer": "Young chicks need a warm start, commonly around 32 to 34 degrees Celsius, lowered gradually week by week to a cooler finishing temperature, and ammonia is usually kept below about 25 parts per million.",
+   "body": [
+    "Follow the guidance for your breed and the integrator or supplier. In summer, fast air movement over the birds gives a wind-chill effect that helps more than lowering air temperature alone."
+   ]
+  },
+  {
+   "h": "How does the building design help?",
+   "answer": "Orient the long side for wind and shade, keep the width appropriate for the ventilation method and insulate the roof.",
+   "body": [
+    [
+     "Open houses are often about 10 to 14 metres wide",
+     "Overhangs reduce sun on the walls",
+     "Ridge openings let hot air escape",
+     "Sealed doors and curtains prevent unwanted draughts in tunnel houses",
+     "Drainage keeps water away from the shed walls"
+    ]
+   ]
+  },
+  {
+   "h": "What equipment and controls are needed?",
+   "answer": "A modern house uses fans, inlets, cooling pads or foggers, sensors and a controller, backed by a generator.",
+   "body": [
+    "Inlets should bring air in evenly, and fans should be sized for the number of birds and the heat load. Sensors for temperature and humidity let a controller change fan stages automatically.",
+    [
+     "Spare fan motors, belts and sensors",
+     "Alarm for power or temperature failure",
+     "Water quality for pads and foggers",
+     "Regular cleaning of fan blades and shutters"
+    ]
+   ]
+  },
+  {
+   "h": "What are common ventilation problems?",
+   "answer": "Wet litter, strong ammonia smell, uneven temperature along the shed and birds panting or crowding are warning signs.",
+   "body": [
+    "Check for leaks in the roof and the water lines. Look for blocked inlets and dirty fans. Compare readings at several points in the house, not only at the controller. Fixing small air leaks in a tunnel house often improves performance more than adding fans."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Should a poultry shed roof be insulated?",
+   "Yes. Insulation or a reflective layer lowers the heat load and reduces condensation."
+  ],
+  [
+   "Which is better for Pakistan summers?",
+   "Tunnel ventilation with cooling pads performs better in hot weather, but it needs power and good maintenance."
+  ],
+  [
+   "Can an existing shed be converted?",
+   "Often, if it can be sealed and the structure allows fans and pads. A designer should check it."
+  ]
+ ]
+}
