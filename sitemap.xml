@@ -209,19 +209,19 @@
   <!-- Industrial Zone & SEZ Pages -->
   <url>
     <loc>https://aitmaadengineering.com/industrial-zones/sundar-industrial-estate-lahore.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/industrial-zones/kot-lakhpat-qie-lahore.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/industrial-zones/kala-shah-kaku-m2-warehouses.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -439,7 +439,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/steel-shed-quotation-checklist.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/steel-structure-corrosion-protection-painting.html</loc>
@@ -544,5 +544,11 @@
   <url>
     <loc>https://aitmaadengineering.com/guides/wind-loads-industrial-sheds-pakistan.html</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
