@@ -11,3 +11,4 @@
 | 2026-12-16 | chamber directory | RCCI Trade Directory (Sep 2025 PDF); eligibility for a Lahore company and whether websites are printed or linked not stated | https://rcci.org.pk/membership/ | Home, if a non-member or out-of-city listing exists | idea |
 | 2026-12-16 | dairy info site, accepts articles | Pak Dairy Info (invites articles by email; last update date not shown) | https://www.pakdairyinfo.com/articles.htm | /guides/dairy-shed-cow-comfort-design.html | idea |
 | 2026-12-16 | agriculture publication, guest article | Agrieconomist (2026 posts; "Submit your article" label; guidelines, fees, link policy not stated) | https://www.agrieconomist.com | /guides/poultry-shed-ventilation-design-basics.html | idea |
+| 2026-12-16 | P1-P4 batch | 3 client credits, 8 suppliers, 18 free listings, 9 editorial/institution targets with contacts and drafts | seo/outreach/2026-12-16-priority.md | see file | idea |
