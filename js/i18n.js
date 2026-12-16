@@ -18,7 +18,7 @@ export const translations = {
 
     // Hero
     hero_eyebrow: "Steel Building Specialists",
-    hero_live_badge: "Pakistan's #1 Certified PEB & Structural Steel Specialists",
+    hero_live_badge: "PEB & Structural Steel Specialists in Pakistan",
     hero_title_lead: "Turnkey Pre‑Engineered Steel Buildings & ",
     hero_title_accent: "High‑Bay Warehouses",
     hero_sub: "From Tekla LOD 400 engineering to certified fabrication and rapid nationwide site erection — 100+ delivered facilities across Pakistan.",
@@ -170,7 +170,7 @@ export const translations = {
 
     // Hero
     hero_eyebrow: "اسٹیل بلڈنگ کے ماہرین",
-    hero_live_badge: "پاکستان میں PEB اور اسٹرکچرل اسٹیل کی نمبر 1 مصدقہ کمپنی",
+    hero_live_badge: "پاکستان میں PEB اور اسٹرکچرل اسٹیل کے ماہرین",
     hero_title_lead: "پاکستان میں پری انجینئرڈ اسٹیل بلڈنگز اور ",
     hero_title_accent: "صنعتی گودام",
     hero_sub: "ٹیکلا LOD 400 انجینئرنگ، معیاری اسٹیل فیبریکیشن اور ملک بھر میں تیز رفتار تنصیب — 100 سے زائد مکمل منصوبے۔",

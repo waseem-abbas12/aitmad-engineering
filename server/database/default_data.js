@@ -14,7 +14,7 @@ export const defaultCMSData = {
   },
   "heroContent": {
     "eyebrow": "Steel Building Specialists",
-    "liveBadge": "Pakistan's #1 Certified PEB & Structural Steel Specialists",
+    "liveBadge": "PEB & Structural Steel Specialists in Pakistan",
     "titleLead": "Turnkey Pre-Engineered Steel Buildings & ",
     "titleAccent": "High-Bay Warehouses",
     "sub": "From Tekla LOD 400 engineering to certified fabrication and rapid nationwide site erection — 100+ delivered facilities across Pakistan.",
