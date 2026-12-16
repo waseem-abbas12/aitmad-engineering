@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>Steel Shed Quote Comparison Tool: Compare 3 PEB Quotes</title>
+  <meta name="description" content="Free tool to compare up to three steel shed or PEB quotations on scope, see what each one leaves out, and print the result. Nothing is uploaded.">
+  <link rel="canonical" href="https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html">
+  <link rel="stylesheet" href="../css/tokens.css?v=4">
+  <link rel="stylesheet" href="../css/base.css?v=8">
+  <link rel="stylesheet" href="../css/components.css?v=8">
+  <link rel="stylesheet" href="../css/pages.css?v=9">
+  <link rel="stylesheet" href="../css/polish.css?v=2">
+  <link rel="stylesheet" href="../css/aura.css?v=8">
+
+  <!-- GSAP 3.12.5 & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aitmaad Engineering">
+  <meta property="og:title" content="Steel Shed Quote Comparison Tool: Compare 3 PEB Quotes">
+  <meta property="og:description" content="Free tool to compare up to three steel shed or PEB quotations on scope, see what each one leaves out, and print the result. Nothing is uploaded.">
+  <meta property="og:url" content="https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html">
+  <meta property="og:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+  <meta property="og:locale" content="en_PK">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Steel Shed Quote Comparison Tool: Compare 3 PEB Quotes">
+  <meta name="twitter:description" content="Free tool to compare up to three steel shed or PEB quotations on scope, see what each one leaves out, and print the result. Nothing is uploaded.">
+  <meta name="twitter:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html#webpage",
+      "url": "https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html",
+      "name": "Steel Shed Quote Comparison Tool: Compare 3 PEB Quotes",
+      "description": "Free tool to compare up to three steel shed or PEB quotations on scope, see what each one leaves out, and print the result. Nothing is uploaded.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aitmaadengineering.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://aitmaadengineering.com/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Steel Shed Quote Comparison Tool",
+          "item": "https://aitmaadengineering.com/guides/steel-shed-quote-comparison-tool.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <style>
+    .qc-tool fieldset{border:1px solid #d9d4c7;border-radius:8px;background:#fff;padding:12px;margin:0 0 12px;min-width:0}
+    .qc-tool legend{font-weight:600;padding:0 6px;max-width:100%}
+    .qc-hint{font-size:.9rem;margin:0 0 10px}
+    .qc-grid{display:grid;grid-template-columns:repeat(var(--qc-n,3),minmax(0,1fr));gap:8px}
+    .qc-tick{display:flex;align-items:center;gap:8px;min-height:44px;min-width:0;padding:6px 8px;border:1px solid #d9d4c7;border-radius:6px;cursor:pointer;font-size:.9rem}
+    .qc-tick span{min-width:0;overflow-wrap:anywhere}
+    .qc-tick input{width:20px;height:20px;flex:none;margin:0;accent-color:#8a4f24}
+    .qc-tick:has(input:checked){background:#f3ece0;border-color:#8a4f24}
+    .qc-tool [hidden]{display:none !important}
+    .qc-setup{display:grid;gap:12px;margin-bottom:24px}
+    .qc-setup label{display:block;font-weight:600;margin-bottom:6px}
+    .qc-setup input,.qc-setup select{box-sizing:border-box;width:100%;min-height:44px;padding:8px 10px;border:1px solid #b9b2a2;border-radius:6px;background:#fff;color:inherit;font-size:16px}
+    .qc-summary{margin-top:28px;padding:18px;background:#fff;border:1px solid #d9d4c7;border-radius:8px;overflow-wrap:anywhere}
+    .qc-summary h3{margin:18px 0 6px;font-size:1.05rem}
+    .qc-summary h3:first-child{margin-top:0}
+    .qc-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    @media (max-width:560px){.qc-grid{grid-template-columns:minmax(0,1fr)}}
+    @media print{
+      .site-header,.mobile-menu,.mobile-bottom-bar,.floating-whatsapp,.back-to-top,.site-footer,.scroll-progress-bar,.cursor-dot,.cursor-ring,.page-banner .breadcrumbs,.qc-noprint{display:none !important}
+      .page-banner{background:#fff !important;padding:0 !important}
+      .page-banner *{color:#000 !important}
+      .section{padding:12px 0 !important}
+      main *{opacity:1 !important;transform:none !important}
+      .qc-grid{grid-template-columns:repeat(var(--qc-n,3),minmax(0,1fr)) !important}
+      .qc-tool fieldset{break-inside:avoid;padding:6px;margin-bottom:6px}
+      .qc-tick{min-height:0;padding:3px 6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled" role="banner">
+    <div class="container header-container">
+      <a href="/" class="site-logo" aria-label="Aitmaad Engineering Home">
+        <img src="../assets/logo.svg" alt="Aitmaad Engineering" class="site-logo-img" width="170" height="57" decoding="async">
+      </a>
+
+      <nav class="main-nav" role="navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li class="nav-item">
+            <a href="../pages/services.html" class="nav-link">Services</a>
+            <ul class="nav-dropdown">
+              <li><a href="../pages/service-peb.html" class="dropdown-link">Pre-Engineered Buildings (PEB)</a></li>
+              <li><a href="../pages/service-structural-steel.html" class="dropdown-link">Structural Steel Fabrication</a></li>
+              <li><a href="../pages/service-warehouses.html" class="dropdown-link">Warehouses &amp; Cold Storage</a></li>
+              <li><a href="../pages/service-factories.html" class="dropdown-link">Factories &amp; Industrial Sheds</a></li>
+              <li><a href="../pages/service-roofing.html" class="dropdown-link">Roofing, Cladding &amp; Insulation</a></li>
+              <li><a href="../pages/service-consultancy.html" class="dropdown-link">Design &amp; BIM Consultancy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../pages/projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="../pages/process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="../pages/why-aitmaad.html" class="nav-link">Why Aitmaad</a></li>
+          <li class="nav-item"><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle-btn" aria-label="Toggle language between English and Urdu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>اردو</span>
+        </button>
+        <a href="../pages/contact.html" class="btn btn-primary btn-sm"><span>Request a Quote</span></a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" aria-label="Mobile Navigation">
+    <ul class="mobile-menu-links">
+      <li><a href="/" class="mobile-menu-link" data-i18n="nav_home">Home</a></li>
+      <li><a href="../pages/about.html" class="mobile-menu-link" data-i18n="nav_about">About Us</a></li>
+      <li>
+        <a href="../pages/services.html" class="mobile-menu-link" data-i18n="nav_services">Our Services</a>
+        <ul class="mobile-menu-sublinks">
+          <li><a href="../pages/service-peb.html">Pre-Engineered Buildings</a></li>
+          <li><a href="../pages/service-structural-steel.html">Structural Steel Fabrication</a></li>
+          <li><a href="../pages/service-warehouses.html">Warehouses &amp; Cold Storage</a></li>
+          <li><a href="../pages/service-factories.html">Factories &amp; Industrial Sheds</a></li>
+          <li><a href="../pages/service-roofing.html">Roofing &amp; Insulation</a></li>
+          <li><a href="../pages/service-consultancy.html">Design &amp; BIM Consultancy</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/projects.html" class="mobile-menu-link" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="../pages/process.html" class="mobile-menu-link" data-i18n="nav_process">Process</a></li>
+      <li><a href="../pages/why-aitmaad.html" class="mobile-menu-link" data-i18n="nav_why_aitmaad">Why Aitmaad</a></li>
+      <li><a href="../pages/contact.html" class="mobile-menu-link" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="mobile-menu-footer">
+      <a href="tel:+923004589192" style="color: var(--copper-300); font-size: 1.1rem; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+        +92 300 4589192
+      </a>
+      <a href="../pages/contact.html" class="btn btn-primary" style="width: 100%;">
+        <span data-i18n="nav_quote_btn">Request a Quote</span>
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner bg-blueprint">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="/">Home</a>
+          <span>/</span>
+          <a href="index.html">Guides</a>
+          <span>/</span>
+          <span class="text-copper-300">Steel Shed Quote Comparison Tool</span>
+        </div>
+        <span class="eyebrow" style="color: var(--copper-300);">Free Tool</span>
+        <h1 class="text-ivory" style="margin-bottom: 16px;">Steel Shed and PEB Quote Comparison Tool</h1>
+        <p class="text-steel-light" style="max-width: 720px; font-size: 1.12rem;">Put up to three quotations side by side, tick what each one covers and see what is missing before you compare totals.</p>
+      </div>
+    </section>
+
+    <section class="section bg-ivory">
+      <div class="container" style="max-width: 960px;">
+        <article style="margin-bottom: 40px;">
+          <h2>How to use it</h2>
+          <ol>
+            <li>Choose how many quotations you have and name each one.</li>
+            <li>Go line by line and tick an item only if that quotation states it in writing.</li>
+            <li>Read the missing-items summary and send each contractor their list to clarify.</li>
+            <li>Print the page, or save it as a PDF, for your files or your next meeting.</li>
+          </ol>
+          <p>A tick means the item is covered on paper. It does not judge whether the specification suits your building; have a qualified structural engineer check that. Everything stays in your browser: nothing is sent or saved, so print before you close the page.</p>
+        </article>
+        <div class="qc-tool" id="qc-tool" style="--qc-n:3">
+          <noscript><p>This tool needs JavaScript to build the missing-items summary.</p></noscript>
+          <div class="qc-setup">
+            <div class="qc-noprint"><label for="qc-count">Number of quotations</label>
+              <select id="qc-count"><option>2</option><option selected>3</option></select></div>
+<div data-q="0"><label for="qc-name-0">Name of quote A (optional)</label><input id="qc-name-0" type="text" maxlength="60" placeholder="Quote A" autocomplete="off"></div><div data-q="1"><label for="qc-name-1">Name of quote B (optional)</label><input id="qc-name-1" type="text" maxlength="60" placeholder="Quote B" autocomplete="off"></div><div data-q="2"><label for="qc-name-2">Name of quote C (optional)</label><input id="qc-name-2" type="text" maxlength="60" placeholder="Quote C" autocomplete="off"></div>
+          </div>
+<fieldset data-label="Steel grade"><legend>Steel grade</legend><p class="qc-hint">Grade of the frame steel is named in the quote</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="0" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="0" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="0" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Sheet thickness"><legend>Sheet thickness</legend><p class="qc-hint">Roof and wall sheet thickness is stated</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="1" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="1" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="1" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Coating and paint"><legend>Coating and paint</legend><p class="qc-hint">Sheet coating and the steel surface preparation and paint system are specified</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="2" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="2" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="2" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Foundations included"><legend>Foundations included</legend><p class="qc-hint">Foundations and anchor bolts are in the scope</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="3" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="3" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="3" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Erection included"><legend>Erection included</legend><p class="qc-hint">Erection on site is in the scope</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="4" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="4" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="4" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Insulation included"><legend>Insulation included</legend><p class="qc-hint">Roof and wall insulation, if your building needs it</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="5" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="5" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="5" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Gutters and downpipes"><legend>Gutters and downpipes</legend><p class="qc-hint">Gutters and rainwater downpipes are in the scope</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="6" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="6" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="6" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Drawings included"><legend>Drawings included</legend><p class="qc-hint">Design calculations and approval drawings will be given to you before fabrication</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="7" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="7" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="7" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Exclusions listed"><legend>Exclusions listed</legend><p class="qc-hint">The quote lists in writing what is not included (for example flooring, drainage, electrical work, taxes)</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="8" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="8" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="8" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Schedule stated"><legend>Schedule stated</legend><p class="qc-hint">Fabrication, delivery and erection periods are written down</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="9" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="9" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="9" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+<fieldset data-label="Warranty terms stated"><legend>Warranty terms stated</legend><p class="qc-hint">What is covered, for how long and on what conditions is written down</p><div class="qc-grid"><label class="qc-tick" data-q="0"><input type="checkbox" data-item="10" data-quote="0"><span><span class="qc-name">Quote A</span></span></label><label class="qc-tick" data-q="1"><input type="checkbox" data-item="10" data-quote="1"><span><span class="qc-name">Quote B</span></span></label><label class="qc-tick" data-q="2"><input type="checkbox" data-item="10" data-quote="2"><span><span class="qc-name">Quote C</span></span></label></div></fieldset>
+          <div class="qc-summary">
+            <h2 style="font-size:1.35rem;margin-top:0;">What is missing</h2>
+            <div id="qc-summary" aria-live="polite"></div>
+          </div>
+          <div class="qc-actions qc-noprint">
+            <button type="button" class="btn btn-primary" id="qc-print"><span>Print or save as PDF</span></button>
+            <button type="button" class="btn btn-primary" id="qc-clear"><span>Clear all</span></button>
+          </div>
+        </div>
+        <p class="qc-noprint" style="margin-top: 40px;">Related: <a style="text-decoration: underline;" href="steel-shed-quotation-checklist.html">steel shed quotation checklist</a>, <a style="text-decoration: underline;" href="../pages/service-peb.html">pre-engineered building service</a> and <a style="text-decoration: underline;" href="../locations/lahore-peb-steel-buildings.html">PEB steel buildings in Lahore</a>.</p>
+      </div>
+    </section>
+
+    <section class="section bg-blueprint qc-noprint" style="text-align: center;">
+      <div class="container" style="max-width: 700px;">
+        <h2 class="text-ivory" style="margin-bottom: 16px;">Get a Quotation for Your Building</h2>
+        <p class="text-steel-light" style="margin-bottom: 32px;">Share your building length, clear span, eave height and crane requirements to request a quotation.</p>
+        <a href="../pages/contact.html" class="btn btn-primary"><span>Request Engineering Estimate</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-blueprint" role="contentinfo">
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>© 2026 Aitmaad Engineering (Pvt.) Ltd. All Rights Reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="/">Home</a>
+          <a href="../pages/projects.html">Projects</a>
+          <a href="../pages/contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick Action Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Bottom Quick Actions">
+    <a href="tel:+923004589192" class="mobile-bar-btn" aria-label="Call Aitmaad Engineering">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/923004589192?text=Hello%20Aitmaad%20Engineering,%20I%20would%20like%20to%20discuss%20a%20steel%20shed%20quotation." class="mobile-bar-btn" target="_blank" rel="noopener" aria-label="WhatsApp Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="../pages/projects.html" class="mobile-bar-btn" aria-label="View Projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="../pages/contact.html" class="mobile-bar-btn quote-btn" aria-label="Request a Quote">
+      <span>Get Quote</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </nav>
+
+  <a href="https://wa.me/923004589192" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.983.541 1.968.828 2.796.828 3.182 0 5.769-2.587 5.769-5.766.001-3.182-2.585-5.781-5.769-5.781zm3.385 8.163c-.145.411-.836.784-1.184.832-.349.05-.79.071-2.285-.547-1.782-.738-2.92-2.56-3.009-2.678-.089-.118-.718-.956-.718-1.82 0-.865.452-1.291.613-1.467.161-.176.353-.22.47-.22.119 0 .237.001.341.006.111.005.259-.042.404.307.149.359.509 1.242.553 1.332.045.09.074.195.015.313-.059.12-.089.194-.176.297-.089.103-.187.23-.267.31-.089.088-.182.184-.078.362.103.178.461.761.99 1.232.68.607 1.254.795 1.432.884.179.088.283.074.388-.045.105-.118.452-.526.572-.705.12-.18.239-.15.401-.09.162.059 1.026.484 1.203.573.177.089.295.133.339.208.045.074.045.43-.1 1.002z"/></svg></a>
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script type="module" src="../js/main.js?v=11"></script>
+<script>
+  (function () {
+    var tool = document.getElementById('qc-tool'), count = document.getElementById('qc-count'), out = document.getElementById('qc-summary');
+    var letters = ['A', 'B', 'C'];
+    function el(tag, text) { var e = document.createElement(tag); e.textContent = text; return e; }
+    function render() {
+      var n = +count.value;
+      tool.style.setProperty('--qc-n', n);
+      tool.querySelectorAll('[data-q]').forEach(function (e) { e.hidden = +e.dataset.q >= n; });
+      out.textContent = '';
+      for (var q = 0; q < n; q++) {
+        var name = document.getElementById('qc-name-' + q).value.trim() || 'Quote ' + letters[q];
+        var missing = [], total = 0;
+        tool.querySelectorAll('input[data-quote="' + q + '"]').forEach(function (c) {
+          var f = c.closest('fieldset');
+          c.parentNode.querySelector('.qc-name').textContent = name;
+          c.setAttribute('aria-label', f.dataset.label + ': ' + name);
+          total++;
+          if (!c.checked) missing.push(f.dataset.label);
+        });
+        out.appendChild(el('h3', name + ': ' + (total - missing.length) + ' of ' + total + ' ticked'));
+        if (missing.length) {
+          out.appendChild(el('p', 'Not ticked, ask this contractor about:'));
+          var ul = document.createElement('ul');
+          missing.forEach(function (m) { ul.appendChild(el('li', m)); });
+          out.appendChild(ul);
+        } else out.appendChild(el('p', 'Every item on this list is ticked.'));
+      }
+    }
+    tool.addEventListener('input', render);
+    tool.addEventListener('change', render);
+    document.getElementById('qc-print').addEventListener('click', function () { window.print(); });
+    document.getElementById('qc-clear').addEventListener('click', function () {
+      if (!window.confirm('Clear all names and ticks?')) return;
+      tool.querySelectorAll('input').forEach(function (i) { i.checked = false; if (i.type === 'text') i.value = ''; });
+      render();
+    });
+    render();
+  })();
+  </script>
+</body>
+</html>
