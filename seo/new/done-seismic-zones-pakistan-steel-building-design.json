@@ -1,0 +1,72 @@
+{
+ "slug": "seismic-zones-pakistan-steel-building-design",
+ "crumb": "Seismic zones and steel design",
+ "title": "Seismic Zones in Pakistan and Steel Building Design",
+ "desc": "What the seismic zones in the Building Code of Pakistan mean for a steel building, and the design, soil and detailing points owners should check.",
+ "svc": "service-peb",
+ "rel": [
+  "bracing-in-steel-buildings-explained",
+  "wind-loads-industrial-sheds-pakistan",
+  "portal-frame-vs-truss-industrial-sheds"
+ ],
+ "intro": "Pakistan spans areas of very different earthquake hazard. A steel building design that is reasonable in one city may need different framing and detailing in another.",
+ "sections": [
+  {
+   "h": "What are the seismic zones in Pakistan?",
+   "answer": "The Building Code of Pakistan (Seismic Provisions) 2007 divides the country into Zones 1, 2A, 2B, 3 and 4, with hazard increasing from 1 to 4. Each zone is tied to a range of expected peak horizontal ground acceleration.",
+   "body": [
+    "The 2007 provisions were prepared after the October 2005 Kashmir earthquake and drew on the 1997 Uniform Building Code and related American standards. Confirm with the designer and the local authority which edition and amendments apply to your project, because codes are revised.",
+    "Check the zone from the official map or table for the actual site. Do not infer it from a neighbouring city or an old drawing."
+   ]
+  },
+  {
+   "h": "How does the zone change a steel building design?",
+   "answer": "A higher zone increases the lateral force used in design and tightens the requirements for ductile detailing and connections. The structural system, bracing layout and foundation ties may all change.",
+   "body": [
+    "Earthquake force is related to the mass that is shaken. A light single-storey PEB with metal cladding attracts less force than a heavy building of the same size, so in many sheds wind still governs parts of the design. That changes quickly when heavy items are added.",
+    [
+     "Masonry infill or block walls attached to the frame",
+     "Mezzanines carrying stored goods",
+     "Cranes and suspended equipment",
+     "Water tanks, silos or plant on the structure",
+     "Heavy racking connected to the building"
+    ]
+   ]
+  },
+  {
+   "h": "Why does soil matter as much as the zone?",
+   "answer": "Soft or loose soils can amplify ground shaking, and saturated sands may liquefy. The code therefore classifies the site soil profile, and that classification should come from a geotechnical investigation.",
+   "body": [
+    "A borehole report also gives bearing capacity, groundwater level and settlement guidance, all of which affect the footings. Assuming a soil class to save time moves an unknown risk into the finished building."
+   ]
+  },
+  {
+   "h": "What should an owner verify before construction?",
+   "answer": "Ask for calculations that state the zone, soil profile, structural system and code, signed by a qualified structural engineer. Then make sure what is built matches the drawings, especially bracing and connections.",
+   "body": [
+    "Seismic performance depends on a continuous load path from the roof to the ground. A single missing brace or a substituted bolt can interrupt it.",
+    [
+     "Bracing rods or members installed in every designed bay and properly tightened",
+     "Bolt grades and quantities as specified",
+     "Masonry walls separated from or designed with the frame as the engineer directs",
+     "Anchor bolts and base plates matching the approved detail",
+     "No bracing removed later to make room for doors or machines"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Are steel buildings earthquake proof?",
+   "No building should be called earthquake proof. A properly designed and built steel structure can perform well because steel is light for its strength and ductile, but the result depends on design, detailing and workmanship."
+  ],
+  [
+   "Can I add a mezzanine to an existing shed in a high zone?",
+   "Only after a structural review. A loaded mezzanine adds mass and lateral force, and the existing frame, bracing and footings may need strengthening."
+  ],
+  [
+   "Do masonry walls make a steel shed stronger in an earthquake?",
+   "Not automatically. Infill walls add mass and can attract force or create short-column effects unless the engineer has allowed for them."
+  ]
+ ]
+}

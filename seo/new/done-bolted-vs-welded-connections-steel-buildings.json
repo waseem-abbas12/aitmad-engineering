@@ -1,0 +1,80 @@
+{
+ "slug": "bolted-vs-welded-connections-steel-buildings",
+ "crumb": "Bolted vs welded connections",
+ "title": "Bolted vs Welded Connections in Steel Buildings",
+ "desc": "When steel building connections are bolted and when they are welded, how each fails, and what to check on site for PEB frames and sheds.",
+ "svc": "service-structural-steel",
+ "rel": [
+  "welding-inspection-fabrication-quality-checks",
+  "steel-erection-site-safety-checklist",
+  "portal-frame-vs-truss-industrial-sheds"
+ ],
+ "intro": "Every steel frame is a set of members joined at connections. Most modern steel buildings use both methods: welding in the workshop and bolting on site.",
+ "sections": [
+  {
+   "h": "Which is better, bolted or welded?",
+   "answer": "Neither is better in general: a correctly designed and executed connection of either type can carry the required load. The usual split is shop welding for built-up members and end plates, and site bolting for assembling those members.",
+   "body": [
+    "A workshop offers flat positioning, shelter and supervision, which favour welding. A site offers wind, dust, height and variable power, which favour bolting. PEB systems are built around this split."
+   ]
+  },
+  {
+   "h": "How do bolted connections work?",
+   "answer": "Bolts carry load by shear and bearing, by tension, or by friction between clamped plates in a slip-critical joint. Which mechanism the designer relies on determines how the bolts must be installed and inspected.",
+   "body": [
+    "ASTM F3125 covers common high-strength structural bolts, and ISO 898-1 defines property classes such as 8.8 and 10.9 for metric bolts. The RCSC specification gives rules for structural joints using high-strength bolts.",
+    [
+     "Bolt grade, diameter and count as drawn",
+     "Washers and nuts matching the bolt assembly",
+     "Holes not enlarged on site without approval",
+     "Plates in proper contact",
+     "Pretension applied by the specified method where required",
+     "Faying surface condition as specified for slip-critical joints"
+    ]
+   ]
+  },
+  {
+   "h": "How do welded connections work?",
+   "answer": "A weld fuses the parts so load passes through deposited weld metal, typically as a fillet weld or a groove weld. Its strength depends on size, length, fusion and compatibility with the base steel.",
+   "body": [
+    "Welding needs qualified procedures and welders, commonly to AWS D1.1. Heat causes shrinkage and distortion, and damages nearby paint or galvanizing, which then needs repair.",
+    "Site welding is sometimes necessary for modifications or unusual details. It should be designed, include fire precautions and be inspected to the same standard as shop work."
+   ]
+  },
+  {
+   "h": "How do the two compare for speed, inspection and future changes?",
+   "answer": "Bolting is generally faster to erect and easier to dismantle, while welding can give compact, continuous joints with fewer loose parts. Inspection of bolts is largely about assembly and tightening, and inspection of welds is about procedure and soundness.",
+   "body": [
+    [
+     "Site speed: bolting is usually faster",
+     "Weather sensitivity: welding is more sensitive",
+     "Relocation or extension: bolted frames are easier to take apart",
+     "Appearance: welded joints can look cleaner",
+     "Coating continuity: site welds damage coatings locally",
+     "Fatigue-prone areas such as crane girders: detailing of either type needs specific design"
+    ]
+   ]
+  },
+  {
+   "h": "What should never be changed on site without the engineer?",
+   "answer": "Do not substitute bolt grades, omit bolts, slot or torch-cut holes, or replace a bolted joint with a weld without written engineering approval. Each of these can change how the joint carries load.",
+   "body": [
+    "If parts do not fit, the right response is a non-conformance report and an approved fix. Photographs of the problem and of the completed repair are worth keeping with the handover file."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I weld a bolted joint to make it stronger?",
+   "Not without design. Bolts and welds do not necessarily share load as assumed, and welding can affect the steel and the bolts."
+  ],
+  [
+   "Do bolts loosen over time?",
+   "They can, especially under vibration or if they were not properly tightened. Periodic inspection is sensible in crane buildings and around vibrating machinery."
+  ],
+  [
+   "Is torch cutting a misaligned hole acceptable?",
+   "It should not be done without the engineer’s approval. It can damage the steel and leave a hole that no longer performs as designed."
+  ]
+ ]
+}

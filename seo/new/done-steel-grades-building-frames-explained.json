@@ -1,0 +1,78 @@
+{
+ "slug": "steel-grades-building-frames-explained",
+ "crumb": "Steel grades for building frames",
+ "title": "Steel Grades Used in Building Frames, Explained",
+ "desc": "What grades like ASTM A36, A572 Grade 50, S275 and S355 mean, how yield strength affects a steel frame, and how to verify material on delivery.",
+ "svc": "service-structural-steel",
+ "rel": [
+  "welding-inspection-fabrication-quality-checks",
+  "bolted-vs-welded-connections-steel-buildings",
+  "steel-structure-corrosion-protection-painting"
+ ],
+ "intro": "Quotations for steel buildings often mention a grade without explaining it. Knowing what the label promises helps a buyer compare offers and check what is delivered.",
+ "sections": [
+  {
+   "h": "What does a steel grade tell you?",
+   "answer": "A grade identifies a set of requirements for chemistry and mechanical properties, especially yield strength, tensile strength and ductility, under a named standard. The grade has meaning only together with its standard.",
+   "body": [
+    "Yield strength is the stress at which steel begins to deform permanently, and it is the headline number in most frame design. Toughness and weldability also matter and may be controlled by additional requirements or sub-grades."
+   ]
+  },
+  {
+   "h": "Which grades are common in building frames?",
+   "answer": "Common references are ASTM A36 and ASTM A572 Grade 50 from the American system, and S275 and S355 from EN 10025. The approximate minimum yield strengths are 250, 345, 275 and 355 MPa respectively, with EN values reducing as thickness increases.",
+   "body": [
+    "Built-up PEB members are fabricated from plate or coil, and many are designed around a yield strength of about 345 MPa. Purlins and girts are cold-formed from thinner strip, often galvanized and produced to standards such as ASTM A653 or EN 10346.",
+    [
+     "ASTM A36: about 250 MPa minimum yield, general structural steel",
+     "ASTM A572 Grade 50: 345 MPa minimum yield, high-strength low-alloy",
+     "EN 10025 S275: 275 MPa nominal yield for thinner sections",
+     "EN 10025 S355: 355 MPa nominal yield for thinner sections"
+    ]
+   ]
+  },
+  {
+   "h": "Is a higher grade always better?",
+   "answer": "No. Higher yield strength can reduce weight where strength governs, but it does not increase stiffness, because the elastic modulus of structural steel is about 200 GPa across these grades.",
+   "body": [
+    "That matters for long spans, where deflection, sway or buckling may govern the size. Changing to a stronger grade will not fix a member that is too flexible.",
+    "Availability is also practical. A design built around a plate grade or thickness that is hard to source invites substitution later, so the designer and fabricator should agree on obtainable material."
+   ]
+  },
+  {
+   "h": "How do you verify the grade that arrives?",
+   "answer": "Request mill test certificates and check that heat numbers on them can be traced to the material used. EN 10204 defines types of inspection documents, and a Type 3.1 certificate is commonly specified for structural steel.",
+   "body": [
+    "Where documents are missing or doubtful, samples can be tested in an independent laboratory for tensile properties and chemistry. Do this before fabrication, when rejection is still practical.",
+    [
+     "Grade and standard written in the purchase order",
+     "Plate thicknesses measured, not assumed",
+     "Heat numbers recorded at cutting",
+     "Certificates matched to delivered material",
+     "Any substitution approved in writing by the designer"
+    ]
+   ]
+  },
+  {
+   "h": "What should a quotation state about steel?",
+   "answer": "It should state the grade and standard for primary frames, secondary members, bolts and anchor rods, plus thicknesses and the coating system. Two offers with the same tonnage can describe different buildings.",
+   "body": [
+    "Ask that the design calculations use the same grades as the offer. A mismatch between the calculated yield strength and the purchased material is a structural problem, however good the workmanship is."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is Grade 50 the same as S355?",
+   "They are broadly comparable in yield strength, but they belong to different standards with different requirements. Substituting one for the other needs the designer’s approval."
+  ],
+  [
+   "Does a stronger grade rust less?",
+   "Not for these ordinary structural grades. Corrosion protection comes from the coating system, detailing and maintenance."
+  ],
+  [
+   "What is a mill test certificate?",
+   "It is a document from the producer reporting the chemistry and test results for a batch or heat of steel. It lets the buyer check the material against the specified grade."
+  ]
+ ]
+}

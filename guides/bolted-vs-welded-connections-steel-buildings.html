@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>Bolted vs Welded Connections in Steel Buildings</title>
+  <meta name="description" content="When steel building connections are bolted and when they are welded, how each fails, and what to check on site for PEB frames and sheds.">
+  <link rel="canonical" href="https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html">
+  <link rel="stylesheet" href="../css/tokens.css?v=4">
+  <link rel="stylesheet" href="../css/base.css?v=8">
+  <link rel="stylesheet" href="../css/components.css?v=8">
+  <link rel="stylesheet" href="../css/pages.css?v=9">
+  <link rel="stylesheet" href="../css/polish.css?v=2">
+  <link rel="stylesheet" href="../css/aura.css?v=8">
+
+  <!-- GSAP 3.12.5 & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Aitmaad Engineering">
+  <meta property="og:title" content="Bolted vs Welded Connections in Steel Buildings">
+  <meta property="og:description" content="When steel building connections are bolted and when they are welded, how each fails, and what to check on site for PEB frames and sheds.">
+  <meta property="og:url" content="https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html">
+  <meta property="og:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+  <meta property="og:locale" content="en_PK">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bolted vs Welded Connections in Steel Buildings">
+  <meta name="twitter:description" content="When steel building connections are bolted and when they are welded, how each fails, and what to check on site for PEB frames and sheds.">
+  <meta name="twitter:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "GeneralContractor",
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://aitmaadengineering.com/#business",
+      "name": "Aitmaad Engineering (Pvt.) Ltd.",
+      "alternateName": "اعتماد انجینئرنگ",
+      "url": "https://aitmaadengineering.com",
+      "logo": "https://aitmaadengineering.com/assets/logo.svg",
+      "image": "https://aitmaadengineering.com/assets/projects/project-1.webp",
+      "telephone": "+92-300-4589192",
+      "email": "aitmaadengineering@gmail.com",
+      "foundingDate": "2014",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "First Floor, 102 Park View, Quaid Commercial, Opposite Eiffel Tower, Bahria Town",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "53720",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.3684,
+        "longitude": 74.2122
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html#article",
+      "mainEntityOfPage": "https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html",
+      "headline": "Bolted vs Welded Connections in Steel Buildings",
+      "description": "When steel building connections are bolted and when they are welded, how each fails, and what to check on site for PEB frames and sheds.",
+      "author": {
+        "@id": "https://aitmaadengineering.com/#business"
+      },
+      "publisher": {
+        "@id": "https://aitmaadengineering.com/#business"
+      },
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "image": "https://aitmaadengineering.com/assets/projects/project-1.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aitmaadengineering.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://aitmaadengineering.com/guides/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bolted vs welded connections",
+          "item": "https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I weld a bolted joint to make it stronger?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not without design. Bolts and welds do not necessarily share load as assumed, and welding can affect the steel and the bolts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do bolts loosen over time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They can, especially under vibration or if they were not properly tightened. Periodic inspection is sensible in crane buildings and around vibrating machinery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is torch cutting a misaligned hole acceptable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It should not be done without the engineer’s approval. It can damage the steel and leave a hole that no longer performs as designed."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled" role="banner">
+    <div class="container header-container">
+      <a href="/" class="site-logo" aria-label="Aitmaad Engineering Home">
+        <img src="../assets/logo.svg" alt="Aitmaad Engineering" class="site-logo-img" width="170" height="57" decoding="async">
+      </a>
+
+      <nav class="main-nav" role="navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li class="nav-item">
+            <a href="../pages/services.html" class="nav-link">Services</a>
+            <ul class="nav-dropdown">
+              <li><a href="../pages/service-peb.html" class="dropdown-link">Pre-Engineered Buildings (PEB)</a></li>
+              <li><a href="../pages/service-structural-steel.html" class="dropdown-link">Structural Steel Fabrication</a></li>
+              <li><a href="../pages/service-warehouses.html" class="dropdown-link">Warehouses &amp; Cold Storage</a></li>
+              <li><a href="../pages/service-factories.html" class="dropdown-link">Factories &amp; Industrial Sheds</a></li>
+              <li><a href="../pages/service-roofing.html" class="dropdown-link">Roofing, Cladding &amp; Insulation</a></li>
+              <li><a href="../pages/service-consultancy.html" class="dropdown-link">Design &amp; BIM Consultancy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../pages/projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="../pages/process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="../pages/why-aitmaad.html" class="nav-link">Why Aitmaad</a></li>
+          <li class="nav-item"><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle-btn" aria-label="Toggle language between English and Urdu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>اردو</span>
+        </button>
+        <a href="../pages/contact.html" class="btn btn-primary btn-sm"><span>Request a Quote</span></a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" aria-label="Mobile Navigation">
+    <ul class="mobile-menu-links">
+      <li><a href="/" class="mobile-menu-link" data-i18n="nav_home">Home</a></li>
+      <li><a href="../pages/about.html" class="mobile-menu-link" data-i18n="nav_about">About Us</a></li>
+      <li>
+        <a href="../pages/services.html" class="mobile-menu-link" data-i18n="nav_services">Our Services</a>
+        <ul class="mobile-menu-sublinks">
+          <li><a href="../pages/service-peb.html">Pre-Engineered Buildings</a></li>
+          <li><a href="../pages/service-structural-steel.html">Structural Steel Fabrication</a></li>
+          <li><a href="../pages/service-warehouses.html">Warehouses &amp; Cold Storage</a></li>
+          <li><a href="../pages/service-factories.html">Factories &amp; Industrial Sheds</a></li>
+          <li><a href="../pages/service-roofing.html">Roofing &amp; Insulation</a></li>
+          <li><a href="../pages/service-consultancy.html">Design &amp; BIM Consultancy</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/projects.html" class="mobile-menu-link" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="../pages/process.html" class="mobile-menu-link" data-i18n="nav_process">Process</a></li>
+      <li><a href="../pages/why-aitmaad.html" class="mobile-menu-link" data-i18n="nav_why_aitmaad">Why Aitmaad</a></li>
+      <li><a href="../pages/contact.html" class="mobile-menu-link" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="mobile-menu-footer">
+      <a href="tel:+923004589192" style="color: var(--copper-300); font-size: 1.1rem; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+        +92 300 4589192
+      </a>
+      <a href="../pages/contact.html" class="btn btn-primary" style="width: 100%;">
+        <span data-i18n="nav_quote_btn">Request a Quote</span>
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner bg-blueprint">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="/">Home</a>
+          <span>/</span>
+          <a href="../pages/services.html">Services</a>
+          <span>/</span>
+          <span class="text-copper-300">Bolted vs welded connections</span>
+        </div>
+        <span class="eyebrow" style="color: var(--copper-300);">Engineering Guide</span>
+        <h1 class="text-ivory" style="margin-bottom: 16px;">Bolted vs Welded Connections in Steel Buildings</h1>
+        <p class="text-steel-light" style="max-width: 720px; font-size: 1.12rem;">Every steel frame is a set of members joined at connections. Most modern steel buildings use both methods: welding in the workshop and bolting on site.</p>
+      </div>
+    </section>
+
+    <section class="section bg-ivory">
+      <div class="container" style="max-width: 960px;">
+        <article style="margin-bottom: 56px;">
+          <h2>Which is better, bolted or welded?</h2>
+          <div class="aeo-answer-box">
+            <p>Neither is better in general: a correctly designed and executed connection of either type can carry the required load. The usual split is shop welding for built-up members and end plates, and site bolting for assembling those members.</p>
+          </div>
+          <p>A workshop offers flat positioning, shelter and supervision, which favour welding. A site offers wind, dust, height and variable power, which favour bolting. PEB systems are built around this split.</p>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>How do bolted connections work?</h2>
+          <div class="aeo-answer-box">
+            <p>Bolts carry load by shear and bearing, by tension, or by friction between clamped plates in a slip-critical joint. Which mechanism the designer relies on determines how the bolts must be installed and inspected.</p>
+          </div>
+          <p>ASTM F3125 covers common high-strength structural bolts, and ISO 898-1 defines property classes such as 8.8 and 10.9 for metric bolts. The RCSC specification gives rules for structural joints using high-strength bolts.</p>
+          <ul>
+            <li>Bolt grade, diameter and count as drawn</li>
+            <li>Washers and nuts matching the bolt assembly</li>
+            <li>Holes not enlarged on site without approval</li>
+            <li>Plates in proper contact</li>
+            <li>Pretension applied by the specified method where required</li>
+            <li>Faying surface condition as specified for slip-critical joints</li>
+          </ul>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>How do welded connections work?</h2>
+          <div class="aeo-answer-box">
+            <p>A weld fuses the parts so load passes through deposited weld metal, typically as a fillet weld or a groove weld. Its strength depends on size, length, fusion and compatibility with the base steel.</p>
+          </div>
+          <p>Welding needs qualified procedures and welders, commonly to AWS D1.1. Heat causes shrinkage and distortion, and damages nearby paint or galvanizing, which then needs repair.</p>
+          <p>Site welding is sometimes necessary for modifications or unusual details. It should be designed, include fire precautions and be inspected to the same standard as shop work.</p>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>How do the two compare for speed, inspection and future changes?</h2>
+          <div class="aeo-answer-box">
+            <p>Bolting is generally faster to erect and easier to dismantle, while welding can give compact, continuous joints with fewer loose parts. Inspection of bolts is largely about assembly and tightening, and inspection of welds is about procedure and soundness.</p>
+          </div>
+          <ul>
+            <li>Site speed: bolting is usually faster</li>
+            <li>Weather sensitivity: welding is more sensitive</li>
+            <li>Relocation or extension: bolted frames are easier to take apart</li>
+            <li>Appearance: welded joints can look cleaner</li>
+            <li>Coating continuity: site welds damage coatings locally</li>
+            <li>Fatigue-prone areas such as crane girders: detailing of either type needs specific design</li>
+          </ul>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>What should never be changed on site without the engineer?</h2>
+          <div class="aeo-answer-box">
+            <p>Do not substitute bolt grades, omit bolts, slot or torch-cut holes, or replace a bolted joint with a weld without written engineering approval. Each of these can change how the joint carries load.</p>
+          </div>
+          <p>If parts do not fit, the right response is a non-conformance report and an approved fix. Photographs of the problem and of the completed repair are worth keeping with the handover file.</p>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>Frequently Asked Questions</h2>
+          <h3>Can I weld a bolted joint to make it stronger?</h3>
+          <p>Not without design. Bolts and welds do not necessarily share load as assumed, and welding can affect the steel and the bolts.</p>
+          <h3>Do bolts loosen over time?</h3>
+          <p>They can, especially under vibration or if they were not properly tightened. Periodic inspection is sensible in crane buildings and around vibrating machinery.</p>
+          <h3>Is torch cutting a misaligned hole acceptable?</h3>
+          <p>It should not be done without the engineer’s approval. It can damage the steel and leave a hole that no longer performs as designed.</p>
+          <p>Related guides: <a href="welding-inspection-fabrication-quality-checks.html">Welding Inspection and Steel Fabrication Quality Checks</a>, <a href="steel-erection-site-safety-checklist.html">Steel Erection Site Safety Checklist for PEB Projects</a>, <a href="portal-frame-vs-truss-industrial-sheds.html">Portal Frame vs Truss for Industrial Sheds: How to Choose</a>.</p>
+          <p>Related: <a href="../pages/service-structural-steel.html">our service page</a>, <a href="index.html">all engineering guides</a> and <a href="../pages/contact.html">request a quotation</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section bg-blueprint" style="text-align: center;">
+      <div class="container" style="max-width: 700px;">
+        <h2 class="text-ivory" style="margin-bottom: 16px;">Get a Quotation for Your Building</h2>
+        <p class="text-steel-light" style="margin-bottom: 32px;">Share your building length, clear span, eave height and crane requirements to request a quotation.</p>
+        <a href="../pages/contact.html" class="btn btn-primary"><span>Request Engineering Estimate</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-blueprint" role="contentinfo">
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>© 2026 Aitmaad Engineering (Pvt.) Ltd. All Rights Reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="/">Home</a>
+          <a href="../pages/projects.html">Projects</a>
+          <a href="../pages/contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick Action Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Bottom Quick Actions">
+    <a href="tel:+923004589192" class="mobile-bar-btn" aria-label="Call Aitmaad Engineering">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/923004589192?text=Hello%20Aitmaad%20Engineering,%20I%20would%20like%20to%20discuss%20a%20PEB%20vs%20RCC%20project." class="mobile-bar-btn" target="_blank" rel="noopener" aria-label="WhatsApp Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="../pages/projects.html" class="mobile-bar-btn" aria-label="View Projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="../pages/contact.html" class="mobile-bar-btn quote-btn" aria-label="Request a Quote">
+      <span>Get Quote</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </nav>
+
+  <a href="https://wa.me/923004589192" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.983.541 1.968.828 2.796.828 3.182 0 5.769-2.587 5.769-5.766.001-3.182-2.585-5.781-5.769-5.781zm3.385 8.163c-.145.411-.836.784-1.184.832-.349.05-.79.071-2.285-.547-1.782-.738-2.92-2.56-3.009-2.678-.089-.118-.718-.956-.718-1.82 0-.865.452-1.291.613-1.467.161-.176.353-.22.47-.22.119 0 .237.001.341.006.111.005.259-.042.404.307.149.359.509 1.242.553 1.332.045.09.074.195.015.313-.059.12-.089.194-.176.297-.089.103-.187.23-.267.31-.089.088-.182.184-.078.362.103.178.461.761.99 1.232.68.607 1.254.795 1.432.884.179.088.283.074.388-.045.105-.118.452-.526.572-.705.12-.18.239-.15.401-.09.162.059 1.026.484 1.203.573.177.089.295.133.339.208.045.074.045.43-.1 1.002z"/></svg></a>
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script type="module" src="../js/main.js?v=11"></script>
+</body>
+</html>

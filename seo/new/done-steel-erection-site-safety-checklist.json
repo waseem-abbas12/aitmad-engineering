@@ -1,0 +1,86 @@
+{
+ "slug": "steel-erection-site-safety-checklist",
+ "crumb": "Steel erection safety checklist",
+ "title": "Steel Erection Site Safety Checklist for PEB Projects",
+ "desc": "A practical safety checklist for erecting steel buildings: pre-erection checks, lifting, temporary bracing, work at height and daily controls.",
+ "svc": "service-structural-steel",
+ "rel": [
+  "bracing-in-steel-buildings-explained",
+  "anchor-bolts-foundations-steel-sheds",
+  "wind-loads-industrial-sheds-pakistan"
+ ],
+ "intro": "Erection is the stage when a steel building is least stable and workers are most exposed. This checklist helps owners and site managers ask the right questions, and does not replace a competent person, training or the law that applies on site.",
+ "sections": [
+  {
+   "h": "What must be ready before the first column is lifted?",
+   "answer": "Foundations and anchor bolts must be surveyed and released for loading, access for cranes and trucks must be firm, and an erection plan must exist in writing. Nobody should start by improvising the sequence.",
+   "body": [
+    "OSHA 29 CFR 1926 Subpart R is a United States regulation, but it is a well-known reference for steel erection controls. Among other things it addresses written notice that concrete is strong enough to receive steel and a minimum of four anchor rods per column, with limited exceptions.",
+    [
+     "Approved erection drawings on site",
+     "Anchor bolt positions, levels and projections checked",
+     "Method statement with sequence and temporary bracing",
+     "Overhead power lines and underground services identified",
+     "Emergency plan and nearest hospital route known"
+    ]
+   ]
+  },
+  {
+   "h": "How is lifting controlled?",
+   "answer": "Every lift needs a suitable crane on firm ground, inspected rigging, a known load weight and one person giving signals. No one should stand or walk under a suspended load.",
+   "body": [
+    "Long rafters can buckle or twist while being lifted, so lifting points and any spreader beam should follow the designer’s or fabricator’s instructions. Stop lifting when wind exceeds the crane or method-statement limit.",
+    [
+     "Crane and operator documents checked",
+     "Slings and shackles inspected and rated",
+     "Outriggers fully set on adequate mats",
+     "Tag lines on long members",
+     "Exclusion zone barricaded"
+    ]
+   ]
+  },
+  {
+   "h": "Why is temporary bracing critical?",
+   "answer": "A partly erected frame does not have the stability of the finished building and can collapse progressively. Temporary guys and braces must stay until the engineer or erection plan permits their removal.",
+   "body": [
+    "A common approach is to erect and fully brace a first stable bay, then work outward from it. Frames should never be left standing overnight or through a storm in a condition the plan does not allow.",
+    "Bundles of purlins or sheets placed on an incomplete frame add load where it may not be expected. Landing points for materials should be planned."
+   ]
+  },
+  {
+   "h": "What controls protect people at height?",
+   "answer": "Fall prevention comes first, using platforms, scaffolds, lifts and guardrails, with personal fall arrest where exposure remains. Workers need training, and a rescue plan for anyone left hanging in a harness.",
+   "body": [
+    "Roof sheeting brings its own hazards: unfixed sheets, sharp edges, wind catching a sheet and fragile rooflights. Treat rooflights as openings until proven otherwise.",
+    [
+     "Full-body harness inspected and anchored to a suitable point",
+     "Helmets, gloves, eye protection and safety footwear worn",
+     "Tools tethered and area below controlled",
+     "Hot work permitted only with fire precautions",
+     "Electrical tools on protected, undamaged leads"
+    ]
+   ]
+  },
+  {
+   "h": "What should be checked every day?",
+   "answer": "Hold a short briefing on that day’s lifts and hazards, inspect equipment and confirm that yesterday’s structure is as it was left. Record the checks and who made them.",
+   "body": [
+    "Anyone on site should have the authority to stop unsafe work without penalty. An owner can reinforce this by writing safety requirements into the contract and attending site walks."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Who is responsible for safety during erection?",
+   "Responsibility is shared under the contract and applicable law, typically across the erector, main contractor and owner. Name the competent person on site in writing before work starts."
+  ],
+  [
+   "Can erection continue in rain or high wind?",
+   "Lifting and work at height should stop in conditions outside the limits of the method statement, crane chart or a risk assessment. Wet steel and lightning are additional reasons to stop."
+  ],
+  [
+   "When can temporary bracing be removed?",
+   "Only when the permanent stability system is complete to the extent the engineer or erection plan requires. Removing it early is a known cause of collapse."
+  ]
+ ]
+}
