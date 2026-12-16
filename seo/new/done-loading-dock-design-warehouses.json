@@ -1,0 +1,73 @@
+{
+ "slug": "loading-dock-design-warehouses",
+ "crumb": "Loading dock design",
+ "title": "Loading Dock Design for Warehouses: Planning Guide",
+ "desc": "Plan warehouse loading docks: dock height, levellers, number of doors, truck turning space, canopies, drainage and pedestrian safety.",
+ "svc": "service-warehouses",
+ "rel": [
+  "warehouse-clear-span-bay-spacing-eave-height",
+  "gutter-downpipe-sizing-large-roofs",
+  "fire-safety-planning-steel-warehouses"
+ ],
+ "intro": "A warehouse can have ample storage and still work badly because trucks queue at the door. Dock decisions affect floor level, the steel frame and the whole yard, so they belong in the first layout.",
+ "sections": [
+  {
+   "h": "Raised dock or ground-level loading?",
+   "answer": "A raised dock suits frequent loading of trucks with a bed height above ground, while ground-level access suits small vehicles, drive-in loading and low volumes. Many sites use both.",
+   "body": [
+    "Set dock height from measurements of the vehicles that will actually come, loaded and empty. Container trailers, local trucks and delivery vans differ considerably, and a height that suits one can be unusable for another.",
+    [
+     "Raised floor with flush docks",
+     "Ground-level floor with a depressed truck bay",
+     "Ground-level doors with a mobile yard ramp",
+     "Side loading under a canopy"
+    ]
+   ]
+  },
+  {
+   "h": "What equipment bridges the gap to the truck?",
+   "answer": "Dock levellers, dock plates or mobile ramps bridge the difference between warehouse floor and truck bed. The choice depends on height range, axle loads of the handling equipment and frequency of use.",
+   "body": [
+    "EN 1398 is the European safety standard for dock levellers and is a useful reference when reading supplier specifications. The rated capacity must cover the forklift plus its load, not the pallet alone.",
+    "Built-in levellers need a pit formed in the slab, so they must be decided before concrete is poured. Add wheel chocks or vehicle restraints, bumpers and edge protection."
+   ]
+  },
+  {
+   "h": "How many doors and how much yard space?",
+   "answer": "Door count follows from trucks per peak hour and the time each truck occupies a door. Yard depth follows from the turning path of the longest vehicle, which should be drawn to scale on the site plan.",
+   "body": [
+    "Measure or estimate loading time honestly, including paperwork and checking. Leave staging space inside, behind each door, for goods that are picked but not yet loaded.",
+    "On the building side, wide doors interrupt wall bracing and girts. Tell the steel designer door sizes and positions early, because the bracing may have to move and the wind design may change with large openings."
+   ]
+  },
+  {
+   "h": "What makes a dock safe and dry?",
+   "answer": "Separate people from vehicles, light the dock well, guard open edges and keep water flowing away from the building. These measures cost little at design stage and are hard to retrofit.",
+   "body": [
+    "Depressed truck bays collect rain and need trench drains with a reliable outfall. A canopy helps with rain but must be high enough for the tallest vehicle and designed for wind uplift.",
+    [
+     "Marked pedestrian route and a separate personnel door",
+     "Guardrails or gates at open dock edges",
+     "Vehicle restraints or chocks in use before loading",
+     "Bollards protecting columns and door frames",
+     "Ventilation so exhaust does not collect in enclosed bays",
+     "A clear traffic pattern that minimises reversing"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What is the standard loading dock height?",
+   "There is no single height that suits every site. Survey the bed heights of the vehicles you expect and select the dock height and leveller range from them."
+  ],
+  [
+   "Can a dock be added to an existing steel warehouse?",
+   "Often yes, subject to checks on floor level, foundations, wall bracing and yard space. New door openings in a braced wall need engineering review."
+  ],
+  [
+   "Should the dock face a particular direction?",
+   "Where the site allows, avoid facing doors into prevailing driving rain and consider afternoon sun on workers. Truck access usually constrains the choice first."
+  ]
+ ]
+}

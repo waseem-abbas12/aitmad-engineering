@@ -10,16 +10,16 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Portal frame vs truss for industrial sheds | service-peb
 - [x] Purlins and girts explained | service-structural-steel
 - [x] Bracing in steel buildings: why it matters | service-structural-steel
-- [ ] Wind loads on industrial sheds in Pakistan | service-peb
-- [ ] Seismic zones in Pakistan and steel building design | service-peb
-- [ ] Gutter and downpipe sizing for large roofs | service-roofing
-- [ ] Skylight and daylighting design for factories | service-roofing
-- [ ] Warehouse flooring options (power-floated, VDF, epoxy) | service-warehouses
-- [ ] Loading dock design for warehouses | service-warehouses
-- [ ] Steel erection site safety checklist | service-structural-steel
-- [ ] Welding inspection and fabrication quality checks | service-structural-steel
-- [ ] Bolted vs welded connections | service-structural-steel
-- [ ] Steel grades used in building frames | service-structural-steel
+- [x] Wind loads on industrial sheds in Pakistan | service-peb
+- [x] Seismic zones in Pakistan and steel building design | service-peb
+- [x] Gutter and downpipe sizing for large roofs | service-roofing
+- [x] Skylight and daylighting design for factories | service-roofing
+- [x] Warehouse flooring options (power-floated, VDF, epoxy) | service-warehouses
+- [x] Loading dock design for warehouses | service-warehouses
+- [x] Steel erection site safety checklist | service-structural-steel
+- [x] Welding inspection and fabrication quality checks | service-structural-steel
+- [x] Bolted vs welded connections | service-structural-steel
+- [x] Steel grades used in building frames | service-structural-steel
 - [ ] Roof sheet gauge selection | service-roofing
 - [ ] Standing seam vs corrugated roofing | service-roofing
 - [ ] Sandwich panel cores: PUF, PIR, EPS, rock wool | service-roofing
@@ -40,3 +40,8 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Planning a steel building project timeline | service-consultancy
 - [ ] Questions to ask a PEB contractor | service-consultancy
 - [ ] Mezzanine vs second storey for factories | service-structural-steel
+- [ ] Anchor bolt misalignment: what to do before erection | service-structural-steel
+- [ ] Condensation under steel roofs: causes and fixes | service-roofing
+- [ ] Deflection and drift limits in steel sheds explained | service-peb
+- [ ] Geotechnical report: what a shed owner should ask for | service-consultancy
+- [ ] Handover documents for a completed steel building | service-consultancy

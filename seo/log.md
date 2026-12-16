@@ -12,3 +12,18 @@
 2026-12-15 | new guide | https://aitmaadengineering.com/guides/poultry-shed-ventilation-design-basics.html
 2026-12-15 | new guide | https://aitmaadengineering.com/guides/purlins-and-girts-explained.html
 2026-12-15 | new guide | https://aitmaadengineering.com/guides/steel-shed-insulation-options-compared.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/gutter-downpipe-sizing-large-roofs.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/loading-dock-design-warehouses.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/seismic-zones-pakistan-steel-building-design.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/skylight-daylighting-design-factories.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/steel-erection-site-safety-checklist.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/steel-grades-building-frames-explained.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/warehouse-flooring-options-power-float-vdf-epoxy.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/welding-inspection-fabrication-quality-checks.html
+2026-12-16 | new guide | https://aitmaadengineering.com/guides/wind-loads-industrial-sheds-pakistan.html
+2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html
+2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html
+2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
+2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/industries/chemical-fertilizer-storage-plants.html
+2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html
