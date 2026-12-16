@@ -107,22 +107,43 @@ export class QuoteFormHandler {
       projectType: formData.get('project_type') || formData.get('contact_project_type') || 'Industrial PEB',
       dimensions: formData.get('area') || formData.get('contact_area') || '',
       location: formData.get('location') || formData.get('contact_location') || '',
-      message: formData.get('message') || formData.get('contact_message') || ''
+      message: [
+        formData.get('message') || '',
+        formData.get('company') ? `Company: ${formData.get('company')}` : '',
+        formData.get('timeline') ? `Timeline: ${formData.get('timeline')}` : ''
+      ].filter(Boolean).join('\n')
     };
 
     fetch('/api/inquiries', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
+    }).then(res => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      this.showSuccess();
     }).catch(err => {
-      console.warn('Inquiry API notice:', err);
+      console.warn('Inquiry API error:', err);
+      this.showError(payload);
     }).finally(() => {
       submitBtn.disabled = false;
       submitBtn.innerHTML = originalText;
-
-      // 5. Show Success Panel
-      this.showSuccess();
     });
+  }
+
+  showError(payload) {
+    let box = this.form.querySelector('.form-send-error');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'form-send-error';
+      box.setAttribute('role', 'alert');
+      box.style.cssText = 'margin-top:16px;padding:14px 16px;border:1px solid #DC2626;border-radius:12px;color:#991B1B;background:#FEF2F2;font-size:0.95rem;line-height:1.6;';
+      this.form.appendChild(box);
+    }
+    const text = encodeURIComponent(
+      ['Hello Aitmaad Engineering, I need a quote.', `Name: ${payload.name}`, `Phone: ${payload.phone}`,
+       `Type: ${payload.projectType}`, `Size: ${payload.dimensions}`, `Location: ${payload.location}`, payload.message].join('\n')
+    );
+    box.innerHTML = `Your request could not be sent. Please send it on <a href="https://wa.me/923004589192?text=${text}" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline;">WhatsApp</a> or call <a href="tel:+923004589192" style="font-weight:700;text-decoration:underline;">0300-4589192</a>.`;
   }
 
   showSuccess() {
