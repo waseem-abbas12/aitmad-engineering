@@ -1,0 +1,79 @@
+{
+ "slug": "welding-inspection-fabrication-quality-checks",
+ "crumb": "Welding and fabrication checks",
+ "title": "Welding Inspection and Steel Fabrication Quality Checks",
+ "desc": "What to inspect before, during and after welding structural steel, which NDT methods exist, and the records to request from a fabricator.",
+ "svc": "service-structural-steel",
+ "rel": [
+  "steel-structure-corrosion-protection-painting",
+  "bracing-in-steel-buildings-explained",
+  "steel-shed-quotation-checklist"
+ ],
+ "intro": "Most of a steel building is made in a workshop before it reaches the site. Inspection there is cheaper and more effective than discovering a defect after the frame is standing.",
+ "sections": [
+  {
+   "h": "What is checked before welding starts?",
+   "answer": "Material, procedures and people are checked first: plate grades against mill test certificates, a qualified welding procedure, and welders qualified for the process and position. Fit-up is then checked before the arc is struck.",
+   "body": [
+    "AWS D1.1 is the Structural Welding Code for steel and is widely specified. It covers procedure and personnel qualification, fabrication and inspection. The project specification states which code and edition govern.",
+    [
+     "Mill test certificates traceable to the material",
+     "Approved shop drawings and weld symbols",
+     "Welding procedure specification available to the welder",
+     "Welder qualification records",
+     "Dry, properly stored electrodes and consumables",
+     "Edge preparation, root gap and alignment"
+    ]
+   ]
+  },
+  {
+   "h": "What does visual inspection look for?",
+   "answer": "Visual inspection looks at weld size, length, profile and location, and for surface defects such as cracks, undercut, overlap and porosity. It should cover the welds broadly and is the foundation for any further testing.",
+   "body": [
+    "ISO 17637 is an international standard for visual testing of fusion-welded joints. Inspectors use weld gauges and good lighting, and inspect before paint hides the surface.",
+    "A weld that looks large is not automatically good. Oversized, irregular welds can add distortion, and lack of fusion can hide under a neat cap."
+   ]
+  },
+  {
+   "h": "When is non-destructive testing needed?",
+   "answer": "NDT is used where the specification or code calls for it, commonly on critical full-penetration welds, crane girders and highly stressed connections. The method is chosen for the defect being looked for.",
+   "body": [
+    "The extent of testing and the acceptance criteria should be agreed in the contract, before fabrication. ISO 17640, for example, is a standard for ultrasonic testing of welded joints.",
+    [
+     "Dye penetrant (PT): defects open to the surface",
+     "Magnetic particle (MT): surface and slightly subsurface defects in ferromagnetic steel",
+     "Ultrasonic (UT): internal defects, depending on joint and thickness",
+     "Radiographic (RT): internal volumetric defects, with radiation safety controls"
+    ]
+   ]
+  },
+  {
+   "h": "Which fabrication checks come beyond welding?",
+   "answer": "Dimensions, hole positions, straightness, trial fit where specified, piece marking and coating all need checking. A perfectly welded rafter with holes in the wrong place still stops the erection crew.",
+   "body": [
+    "For painted steel, check surface preparation before priming and dry film thickness after it. For galvanized items, check coating condition and that venting and drainage holes were provided as detailed."
+   ]
+  },
+  {
+   "h": "What records should the owner receive?",
+   "answer": "Ask for material certificates, inspection and test reports, coating records and a list of any repairs with their re-inspection results. Agree the list in the purchase order so it is not a negotiation at delivery.",
+   "body": [
+    "Consider hold points, which are stages where work may not proceed until the owner’s representative has inspected it. First-piece inspection of a main frame is a particularly useful one, because it catches systematic errors early."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is visual inspection enough for a factory shed?",
+   "It may be enough for many secondary welds, but the code and specification decide. Critical joints and crane-related steel commonly need NDT."
+  ],
+  [
+   "Can a defective weld be repaired?",
+   "Often yes, by removing the defect and rewelding to an approved procedure, followed by re-inspection. Cracks in particular need the cause understood before repair."
+  ],
+  [
+   "Should inspection be independent of the fabricator?",
+   "Internal quality control is necessary, and third-party inspection adds an independent check. For larger or higher-risk projects, owners frequently specify both."
+  ]
+ ]
+}

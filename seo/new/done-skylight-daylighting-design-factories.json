@@ -1,0 +1,73 @@
+{
+ "slug": "skylight-daylighting-design-factories",
+ "crumb": "Skylights and daylighting",
+ "title": "Skylight and Daylighting Design for Factory Sheds",
+ "desc": "How to plan skylights in a steel factory roof: placement, heat and glare, leak-free detailing and the serious fall risk of fragile rooflights.",
+ "svc": "service-roofing",
+ "rel": [
+  "factory-shed-heat-ventilation-insulation",
+  "steel-roof-leakage-causes-repair",
+  "steel-shed-insulation-options-compared"
+ ],
+ "intro": "Daylight from the roof can cut the need for electric light during working hours. Placed badly, the same skylights bring heat, glare, leaks and a serious fall hazard.",
+ "sections": [
+  {
+   "h": "What are the main daylighting options?",
+   "answer": "The usual options for a steel shed are in-plane translucent rooflight sheets, raised dome or curb-mounted skylights, ridge lights, and vertical glazing high in the walls or in roof monitors. Each trades cost of detailing against heat and light quality.",
+   "body": [
+    "In-plane sheets of polycarbonate or glass-reinforced polyester follow the roof profile and are simple to install. Vertical glazing facing north gives more even light with less direct sun in Pakistan for much of the year.",
+    [
+     "In-plane sheets: simple, but take strong direct sun",
+     "Curb-mounted units: better weathering upstand, more flashing work",
+     "Ridge lights: central light along the building",
+     "Clerestory or monitor glazing: good light control, more structure",
+     "High wall glazing: useful for narrow buildings only"
+    ]
+   ]
+  },
+  {
+   "h": "How much skylight area is appropriate?",
+   "answer": "There is no single correct percentage, because it depends on the task, roof height, glazing transmittance, climate and obstructions. Start from the lighting level the work needs and have the layout checked with a daylight calculation.",
+   "body": [
+    "EN 12464-1 gives recommended illuminance for indoor workplaces and is a useful reference for setting targets. Electric lighting must still cover night shifts, overcast days and fine tasks.",
+    "Spread smaller areas of glazing evenly instead of concentrating them in one place. Check the position of racking, cranes and ducts, which can block light from reaching the work plane."
+   ]
+  },
+  {
+   "h": "How are heat, glare and leaks controlled?",
+   "answer": "Heat and glare are reduced with diffusing or solar-control glazing, orientation and shading, while leaks are controlled by proper profiles, end laps, sealants and flashings. These decisions should be made with the roof supplier, not added on site.",
+   "body": [
+    "Plastic sheets expand and contract more than steel, so fixing holes and laps must allow for movement as the manufacturer directs. UV protection on the weather face matters in strong sun.",
+    "Where the roof is insulated, a single-skin rooflight is a thermal weak spot. Multi-wall or double-skin units reduce heat flow and the risk of condensation."
+   ]
+  },
+  {
+   "h": "Why are rooflights a safety issue?",
+   "answer": "Many rooflights will not support a person, and falls through them have killed maintenance workers. They should be treated as fragile unless there is documented evidence otherwise, and protected or guarded.",
+   "body": [
+    "Sheets lose strength with age and UV exposure, and dust can make them look identical to the steel around them. Fire classification of the glazing material should also be checked for the building use.",
+    [
+     "Plan permanent walkways and anchor points away from rooflights",
+     "Fit mesh or guarding where access is foreseeable",
+     "Mark fragile areas and control roof access with a permit",
+     "Never step or lean on a rooflight during cleaning or solar work",
+     "Inspect for cracking, yellowing and loose fixings"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Do skylights make a factory hotter?",
+   "They can. Direct sun through clear glazing adds heat, so diffusing or solar-control materials, limited area and ventilation are normally considered together."
+  ],
+  [
+   "Can skylights be added to an existing roof?",
+   "Often yes, but purlin layout, sheet profile, waterproofing and fall protection must be checked. Cutting structural members for an opening requires engineering design."
+  ],
+  [
+   "Is it safe to walk on polycarbonate roof sheets?",
+   "No. Assume they are fragile. Work near them should use walkways, guarding and fall protection."
+  ]
+ ]
+}

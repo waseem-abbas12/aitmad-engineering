@@ -1,0 +1,73 @@
+{
+ "slug": "gutter-downpipe-sizing-large-roofs",
+ "crumb": "Gutter and downpipe sizing",
+ "title": "Gutter and Downpipe Sizing for Large Steel Roofs",
+ "desc": "How gutters and downpipes for large factory and warehouse roofs are sized: catchment, rainfall intensity, outlets, overflow and monsoon maintenance.",
+ "svc": "service-roofing",
+ "rel": [
+  "steel-roof-leakage-causes-repair",
+  "peb-building-maintenance-checklist",
+  "warehouse-clear-span-bay-spacing-eave-height"
+ ],
+ "intro": "A large roof collects a great deal of water in a short monsoon burst. Gutters chosen by habit and not by calculation are a common reason for water inside an otherwise good building.",
+ "sections": [
+  {
+   "h": "How is the flow from a roof calculated?",
+   "answer": "Design flow is the effective catchment area multiplied by the design rainfall intensity and any factors required by the standard used. As a unit check, 1 mm of rain on 1 square metre is 1 litre of water.",
+   "body": [
+    "So a 1,000 square metre catchment under rain falling at 100 mm per hour receives about 100,000 litres an hour, or roughly 28 litres per second. This is an arithmetic illustration only; the intensity for a real project must come from local rainfall data and the required return period.",
+    "BS EN 12056-3 is a widely used standard for the layout and calculation of roof drainage. Walls that shed driven rain onto a lower roof, and upper roofs discharging onto lower ones, add to the catchment."
+   ]
+  },
+  {
+   "h": "What decides gutter size?",
+   "answer": "Gutter capacity depends on its cross-section, its length between outlets, its fall and how freely water can leave at the outlet. A large gutter with a choked outlet performs like a small one.",
+   "body": [
+    "Internal valley gutters between two spans are the highest-risk location, because an overflow there goes into the building. They usually deserve a more conservative design, access for cleaning and robust joints.",
+    [
+     "Catchment from each roof slope listed separately",
+     "Spacing of outlets along the gutter",
+     "Freeboard between design water level and the gutter edge",
+     "Expansion joints in long runs",
+     "Material and coating compatible with the roof sheet"
+    ]
+   ]
+  },
+  {
+   "h": "How many downpipes does a large roof need?",
+   "answer": "Enough that each outlet and pipe carries its share of the flow with margin, and that losing one to blockage does not flood the building. The count follows from calculation and from the column grid available for pipe routes.",
+   "body": [
+    "Conventional gravity downpipes run partly full with air. Siphonic systems use special outlets to run full bore and can serve big roofs with fewer, smaller pipes, but they need specialist design and are sensitive to changes on site.",
+    "Keep pipes clear of forklift routes or protect them with guards, and take the discharge to a drain that can accept it. A perfect roof system connected to an undersized yard drain still floods."
+   ]
+  },
+  {
+   "h": "What about overflow and maintenance?",
+   "answer": "Provide a safe overflow path that activates before water reaches the inside of the building, because every primary system can block. Clean gutters and outlets before the monsoon and inspect them again after major storms.",
+   "body": [
+    "Overflows should discharge where someone will notice them, as running water from an overflow is a warning that something is wrong.",
+    [
+     "Remove leaves, bird nests, polythene and construction debris",
+     "Check leaf guards and outlet gratings",
+     "Look for ponding marks and rust lines in the gutter",
+     "Reseal failed joints with a compatible system",
+     "Test that underground connections are flowing"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I size gutters from roof area alone?",
+   "No. Area is one input. Rainfall intensity, outlet spacing, gutter shape and the downstream drain all affect the answer."
+  ],
+  [
+   "Are internal gutters a bad idea?",
+   "They are sometimes unavoidable on multi-span buildings. They need conservative sizing, overflows and regular cleaning because a failure sends water indoors."
+  ],
+  [
+   "Should solar panels change the gutter design?",
+   "Panels do not remove rain from the roof, but they can redirect flow and trap debris. Review drainage and cleaning access when an array is added."
+  ]
+ ]
+}

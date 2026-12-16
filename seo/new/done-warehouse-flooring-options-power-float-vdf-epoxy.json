@@ -1,0 +1,72 @@
+{
+ "slug": "warehouse-flooring-options-power-float-vdf-epoxy",
+ "crumb": "Warehouse flooring options",
+ "title": "Warehouse Flooring: Power Float, VDF and Epoxy Compared",
+ "desc": "Power-floated concrete, VDF flooring and epoxy compared for warehouses and factories, with slab design inputs, joints and acceptance checks.",
+ "svc": "service-warehouses",
+ "rel": [
+  "fire-safety-planning-steel-warehouses",
+  "mezzanine-floor-load-planning-deck-types",
+  "warehouse-clear-span-bay-spacing-eave-height"
+ ],
+ "intro": "The floor is the part of a warehouse that is used every hour and is the hardest to replace. Choosing it starts with loads and traffic, and the finish comes after.",
+ "sections": [
+  {
+   "h": "What is the difference between power float, VDF and epoxy?",
+   "answer": "Power floating is a finishing method for fresh concrete, VDF (vacuum dewatered flooring) removes excess water from the fresh slab before finishing, and epoxy is a resin coating or topping applied to cured concrete. They are not exclusive, and a VDF slab is usually power finished.",
+   "body": [
+    "A power-floated and trowelled slab suits many general stores. Vacuum dewatering lowers the water content near the surface, which can improve surface strength and abrasion resistance. Epoxy adds a sealed, cleanable surface where hygiene, dust or chemical exposure matters.",
+    [
+     "Power finish: general storage with ordinary traffic",
+     "VDF with power finish: larger floors with forklift traffic",
+     "Surface hardener: heavier abrasion",
+     "Epoxy or other resin: food, pharma or chemical areas, chosen for the specific exposure"
+    ]
+   ]
+  },
+  {
+   "h": "Which loads decide the slab design?",
+   "answer": "Racking leg loads, forklift wheel loads, stacked goods and point loads from machinery decide slab thickness, reinforcement and subgrade requirements. A uniform load figure on its own is often not enough.",
+   "body": [
+    "Give the designer the rack layout, the heaviest truck with its wheel type, and any machine foundations. ACI 360R covers the design of slabs on ground and ACI 302.1R covers floor and slab construction practice.",
+    "Subgrade compaction and uniform support matter as much as the concrete. A strong slab over poorly compacted fill will settle and crack."
+   ]
+  },
+  {
+   "h": "How should joints and flatness be handled?",
+   "answer": "Joints give shrinkage a planned place to happen and must be laid out around columns, racks and traffic routes. Flatness and levelness should be specified as measurable values that suit the equipment and tested after placement.",
+   "body": [
+    "ASTM E1155 is a standard test method for determining FF flatness and FL levelness numbers. Narrow-aisle trucks and high racking need much tighter control than a general store.",
+    [
+     "Saw-cut joints made at the right time after finishing",
+     "Isolation joints at columns and walls",
+     "Load-transfer details where trucks cross joints",
+     "Curing started promptly and continued as specified",
+     "A vapour barrier where moisture or a coating requires it"
+    ]
+   ]
+  },
+  {
+   "h": "When does epoxy fail and how is it avoided?",
+   "answer": "Resin floors commonly fail because of moisture in or below the slab, weak or contaminated surfaces and poor preparation. Test moisture, prepare mechanically and follow the system manufacturer’s curing and recoating limits.",
+   "body": [
+    "Joints that move in the slab will reflect through a rigid coating unless detailed. Ask about slip resistance in wet areas, temperature limits, and compatibility with the cleaning chemicals to be used.",
+    "Record the slab age, moisture readings, batch numbers and coating thickness at handover. Those records make any later warranty discussion much simpler."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is VDF flooring waterproof?",
+   "No. Vacuum dewatering improves the concrete, but it does not make the slab a waterproofing system. Moisture control needs its own design."
+  ],
+  [
+   "Can epoxy go on a new slab immediately?",
+   "Generally no. New concrete must cure and dry to the level the coating manufacturer requires, confirmed by moisture testing."
+  ],
+  [
+   "Do fibres replace reinforcement in a warehouse slab?",
+   "Some fibre systems are designed to replace part or all of the conventional reinforcement, others only control early cracking. The structural engineer must decide based on loads and test data."
+  ]
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "wind-loads-industrial-sheds-pakistan",
+ "crumb": "Wind loads on sheds",
+ "title": "Wind Loads on Industrial Sheds in Pakistan",
+ "desc": "How wind loads an industrial steel shed, why uplift governs roofs, and what to specify and check in a PEB design for sites in Pakistan.",
+ "svc": "service-peb",
+ "rel": [
+  "bracing-in-steel-buildings-explained",
+  "purlins-and-girts-explained",
+  "anchor-bolts-foundations-steel-sheds"
+ ],
+ "intro": "A steel shed is light, so wind often controls its design more than its own weight does. This guide explains where the forces act and what an owner should ask the designer to show.",
+ "sections": [
+  {
+   "h": "How does wind load a steel shed?",
+   "answer": "Wind pushes on the windward wall and creates suction on the leeward wall, the side walls and, on most low-slope roofs, the roof itself. The frame, the secondary members and every fixing must carry these pressures down to the foundations.",
+   "body": [
+    "The roof behaves partly like an aircraft wing: air accelerating over it lowers the pressure above, while wind entering through an opening can raise the pressure below. The two effects add together as net uplift.",
+    "Because a clad steel building weighs little compared with a masonry one, uplift can exceed dead load. Members that are in compression under gravity may then see their other flange in compression, which changes how they must be restrained."
+   ]
+  },
+  {
+   "h": "What inputs decide the design wind pressure?",
+   "answer": "The main inputs are the basic wind speed for the site, terrain exposure, building height, roof shape and pitch, and whether the building is enclosed, partially enclosed or open. A designer should state each of these, plus the code used, on the calculation cover sheet.",
+   "body": [
+    "In Pakistan designers commonly work to the Building Code of Pakistan together with ASCE 7 for wind, and PEB suppliers often follow the MBMA Metal Building Systems Manual for low-rise metal buildings. The approving authority or client specification may add requirements.",
+    [
+     "Basic wind speed and its source, including the averaging period",
+     "Exposure: open country and coast are more severe than dense urban surroundings",
+     "Eave and ridge height",
+     "Enclosure classification, including large doors",
+     "Importance or risk category of the building"
+    ]
+   ]
+  },
+  {
+   "h": "Which parts of the building need the most care?",
+   "answer": "Corners, eaves, ridges and roof edges see higher local suction than the middle of the roof. Sheet fixings, purlin spacing and purlin connections are usually tightened in these zones.",
+   "body": [
+    "A frame can be perfectly adequate while sheets peel off at one corner, so cladding and fastener design deserve their own check. Once an edge sheet lifts, wind gets under the next one and damage spreads.",
+    [
+     "Fastener type, count and spacing in edge and corner zones",
+     "Purlin laps, cleats and bolts under uplift",
+     "Fly bracing or other restraint to rafter inner flanges",
+     "Roof and wall bracing with a continuous path to the ground",
+     "Anchor bolts and footings checked for net uplift and sliding"
+    ]
+   ]
+  },
+  {
+   "h": "Why do doors and open sides change the answer?",
+   "answer": "A large door left open in a storm can reclassify a building as partially enclosed, which raises internal pressure substantially. If the operation requires doors open in bad weather, that case should be designed for.",
+   "body": [
+    "Tell the designer about future openings, open-sided loading bays and canopies at the start. Removing a wall or adding a big door years later is a structural change and needs a re-check.",
+    "Erection is also a vulnerable stage. A half-built frame without its permanent bracing and cladding can fail in ordinary wind, so temporary guying and an erection sequence belong in the method statement."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is one wind speed valid for all of Pakistan?",
+   "No. Basic wind speed varies by location, and coastal and exposed sites are generally more severe. The designer should take the value from the governing code or a documented source for the site."
+  ],
+  [
+   "Does a heavier roof sheet solve uplift?",
+   "Not by itself. Uplift resistance depends on fasteners, purlins, connections, bracing and foundations working together, and the weakest link decides."
+  ],
+  [
+   "What should I ask for in a PEB quotation?",
+   "Ask for the design code, basic wind speed, exposure, enclosure classification and collateral loads in writing, so competing offers are based on the same assumptions."
+  ]
+ ]
+}

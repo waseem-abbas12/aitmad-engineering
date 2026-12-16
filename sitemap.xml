@@ -91,13 +91,13 @@
   <!-- Industries & Sector Solutions -->
   <url>
     <loc>https://aitmaadengineering.com/industries/chemical-fertilizer-storage-plants.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -271,13 +271,13 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -319,7 +319,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -463,7 +463,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/index.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/bracing-in-steel-buildings-explained.html</loc>
@@ -504,5 +504,45 @@
   <url>
     <loc>https://aitmaadengineering.com/guides/steel-shed-insulation-options-compared.html</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/bolted-vs-welded-connections-steel-buildings.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/gutter-downpipe-sizing-large-roofs.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/loading-dock-design-warehouses.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/seismic-zones-pakistan-steel-building-design.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/skylight-daylighting-design-factories.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/steel-erection-site-safety-checklist.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/steel-grades-building-frames-explained.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/warehouse-flooring-options-power-float-vdf-epoxy.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/welding-inspection-fabrication-quality-checks.html</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/wind-loads-industrial-sheds-pakistan.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
