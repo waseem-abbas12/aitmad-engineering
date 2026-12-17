@@ -27,3 +27,12 @@
 2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
 2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/industries/chemical-fertilizer-storage-plants.html
 2026-12-16 | improved (contextual links, lastmod) | https://aitmaadengineering.com/industries/cold-chain-pharma-facilities.html
+2026-12-17 | new guide | https://aitmaadengineering.com/guides/garment-factory-shed-layout-planning.html
+2026-12-17 | new guide | https://aitmaadengineering.com/guides/roof-sheet-gauge-selection.html
+2026-12-17 | new guide | https://aitmaadengineering.com/guides/sandwich-panel-cores-puf-pir-eps-rock-wool.html
+2026-12-17 | new guide | https://aitmaadengineering.com/guides/standing-seam-vs-corrugated-roofing.html
+2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html
+2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/turnkey-peb-construction-tiers-pakistan.html
+2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html
+2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html
+2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/poultry-control-shed-steel-cost-pakistan.html
