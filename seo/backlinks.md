@@ -12,3 +12,14 @@
 | 2026-12-16 | dairy info site, accepts articles | Pak Dairy Info (invites articles by email; last update date not shown) | https://www.pakdairyinfo.com/articles.htm | /guides/dairy-shed-cow-comfort-design.html | idea |
 | 2026-12-16 | agriculture publication, guest article | Agrieconomist (2026 posts; "Submit your article" label; guidelines, fees, link policy not stated) | https://www.agrieconomist.com | /guides/poultry-shed-ventilation-design-basics.html | idea |
 | 2026-12-16 | P1-P4 batch | 3 client credits, 8 suppliers, 18 free listings, 9 editorial/institution targets with contacts and drafts | seo/outreach/2026-12-16-priority.md | see file | idea |
+| 2026-12-17 | P2 university | UMT Lahore, Civil Engineering (acting chair email published) | https://sen.umt.edu.pk/CivilEngineering1/Faculty-and-Staff.aspx | /pages/service-peb.html on a talk or event page | idea |
+| 2026-12-17 | P2 university | UET Taxila, Civil Engineering chairman office | https://web.uettaxila.edu.pk/CED/contact.asp | /pages/service-peb.html on a talk or event page | idea |
+| 2026-12-17 | P2 chamber magazine | Islamabad Chamber (ICCI) quarterly magazine (issues to Dec 2025 posted) | https://icci.com.pk/ | /guides/steel-shed-quote-comparison-tool.html | idea |
+| 2026-12-17 | P2 university | BZU Multan, Agricultural Engineering | https://bzu.edu.pk/view_department.php?deptID=60 | /guides/poultry-shed-ventilation-design-basics.html | idea |
+| 2026-12-17 | P2 chamber | Faisalabad Chamber (FCCI); no company directory seen, ask about a member talk or publication | https://fcci.com.pk/?p=4032 | /pages/service-peb.html | idea |
+| 2026-12-17 | P2 chamber newsletter | Gujranwala Chamber (GCCI), links an e-bulletin | https://gcci.org.pk/ | /guides/steel-shed-quote-comparison-tool.html | idea |
+| 2026-12-17 | P2 university | CUVAS Bahawalpur, via Directorate of Academics (no livestock email published) | https://cuvas.edu.pk/contact | /guides/dairy-shed-cow-comfort-design.html | idea |
+| 2026-12-17 | P3 editorial | Engineering Post, Lahore (has a Submissions page, no written policy; phone first) | https://enggpost.com/submissions/ | /locations/lahore-peb-steel-buildings.html, if allowed | idea |
+| 2026-12-17 | P3 editorial blog | Express Tribune Blogs (600-800 words, no AI-written work) | https://tribune.com.pk/about/submit_blog | author line only if allowed; source link to a guide | idea |
+| 2026-12-17 | P3 editorial | Dawn Prism (pitches accepted; promotion policy not stated) | https://www.dawn.com/news/1454840/how-to-submit | author line only if allowed | idea |
+| 2026-12-17 | P3 science site, contributed articles | Technology Times (900+ words, account needed; newest post we saw Dec 2024, check it is active) | https://technologytimes.pk/prepare-article-submission | /guides/wind-loads-industrial-sheds-pakistan.html | idea |
