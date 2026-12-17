@@ -20,10 +20,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Welding inspection and fabrication quality checks | service-structural-steel
 - [x] Bolted vs welded connections | service-structural-steel
 - [x] Steel grades used in building frames | service-structural-steel
-- [ ] Roof sheet gauge selection | service-roofing
-- [ ] Standing seam vs corrugated roofing | service-roofing
-- [ ] Sandwich panel cores: PUF, PIR, EPS, rock wool | service-roofing
-- [ ] Garment factory shed layout planning | service-factories
+- [x] Roof sheet gauge selection | service-roofing
+- [x] Standing seam vs corrugated roofing | service-roofing
+- [x] Sandwich panel cores: PUF, PIR, EPS, rock wool | service-roofing
+- [x] Garment factory shed layout planning | service-factories
 - [ ] Saw-tooth roofs for textile mills | service-factories
 - [ ] Grain storage shed design basics | service-warehouses
 - [ ] Column-free banquet hall planning | service-structural-steel
@@ -45,3 +45,5 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Deflection and drift limits in steel sheds explained | service-peb
 - [ ] Geotechnical report: what a shed owner should ask for | service-consultancy
 - [ ] Handover documents for a completed steel building | service-consultancy
+- [ ] Roof walkways and fall protection on metal roofs | service-roofing
+- [ ] Changing roof system after steel design: what must be rechecked | service-consultancy
