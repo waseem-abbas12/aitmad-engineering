@@ -36,3 +36,12 @@
 2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/wedding-marquee-steel-structure-cost-pakistan.html
 2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html
 2026-12-17 | improved (answer box/contextual links, lastmod) | https://aitmaadengineering.com/guides/poultry-control-shed-steel-cost-pakistan.html
+2026-12-18 | new guide | https://aitmaadengineering.com/guides/saw-tooth-roofs-textile-mills.html
+2026-12-18 | new guide | https://aitmaadengineering.com/guides/grain-storage-shed-design-basics.html
+2026-12-18 | new guide | https://aitmaadengineering.com/guides/column-free-banquet-hall-planning.html
+2026-12-18 | new guide | https://aitmaadengineering.com/guides/expanding-an-existing-steel-shed.html
+2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/textile-garment-factories.html
+2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/wedding-marquee-banquet-halls.html
+2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/heavy-engineering-crane-halls.html
+2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/food-beverage-processing-plants.html
+2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/commercial-showrooms-hangars.html
