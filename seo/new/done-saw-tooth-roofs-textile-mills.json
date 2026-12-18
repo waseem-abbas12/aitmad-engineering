@@ -1,0 +1,75 @@
+{
+ "slug": "saw-tooth-roofs-textile-mills",
+ "crumb": "Saw-tooth roofs",
+ "title": "Saw-Tooth Roofs for Textile Mills: Design Guide",
+ "desc": "How saw-tooth roofs work in textile mills: north glazing, glare control, gutters, ventilation, structural grid and leak points to plan for.",
+ "svc": "service-factories",
+ "intro": "A saw-tooth roof brings even daylight into a wide single-storey mill. It also adds valleys, glazing and more roof edges, so it needs more care in detail than a plain gable roof.",
+ "sections": [
+  {
+   "h": "What is a saw-tooth roof and why do textile mills use it?",
+   "answer": "A saw-tooth roof is a row of parallel roof ridges, each with one sloping solid face and one near-vertical or steep glazed face. Textile mills use it because the glazed faces bring steady, glare-free daylight onto machines across a wide floor.",
+   "body": [
+    "Spinning, weaving and knitting halls are wide and often run for long hours. Light from the glazed faces reduces the need for electric lighting during the day, and the repeated profile gives a regular rhythm of light across the floor.",
+    "The glazed face is normally turned to face away from the sun's path. In Pakistan, which lies in the northern hemisphere, that means facing north, so direct sun does not fall on looms or inspection tables and heat gain through the glass stays lower."
+   ]
+  },
+  {
+   "h": "Which way should the glazing face, and what about glare and heat?",
+   "answer": "Face the glazing north so that it receives diffuse sky light rather than direct sun. Direct sun through roof glass causes glare on machines and adds heat that the mill's cooling or humidification system then has to remove.",
+   "body": [
+    "Textile processes are sensitive to temperature and humidity, so heat gain matters as much as light. Use glazing that suits the process, and consider whether the solid south-facing slope should carry insulation, because it takes the full sun.",
+    [
+     "Keep the glazed face clear of overhanging equipment or tall neighbouring buildings that would block sky light.",
+     "Choose glazing or translucent sheet with a long-term plan for cleaning, because dust and lint reduce light over time.",
+     "Provide safe access for cleaning and maintenance, with fall protection, rather than relying on ladders alone."
+    ],
+    "Daylight levels should be checked against the lighting needs of the process and the owner's quality standard. For general roof daylighting principles, see [[skylight-daylighting-design-factories|skylight and daylighting design for factories]]."
+   ]
+  },
+  {
+   "h": "How is a saw-tooth roof framed in steel?",
+   "answer": "Each tooth is usually carried on a rafter or truss that spans between columns or lines of columns, with valley beams or valley gutters at the low points. Because the roof is repetitive, a regular column grid keeps both the steel and the machine layout simple.",
+   "body": [
+    "Open-web trusses are common where the span between columns is large, and rolled or built-up sections work for shorter spans. The choice between frames and trusses is explained in [[portal-frame-vs-truss-industrial-sheds|portal frame vs truss for industrial sheds]].",
+    "Columns inside the mill are placed to suit the machine layout, so involve the process engineer before the grid is fixed. Valley beams collect load from two adjacent teeth, so they carry more than a plain rafter and need checking for deflection as well as strength.",
+    "Bracing must be designed for the whole roof as a system. Wind and seismic design should follow the Building Code of Pakistan loading provisions for the site, as outlined in [[wind-loads-industrial-sheds-pakistan|wind loads on industrial sheds in Pakistan]]."
+   ]
+  },
+  {
+   "h": "What are the drainage and leakage risks?",
+   "answer": "The valleys between teeth collect rainwater from two roof faces, so they are the main leak risk and need properly sized gutters, overflow routes and watertight laps. Failure of a valley gutter lets water into the mill directly above production machinery.",
+   "body": [
+    "Size valley gutters from the roof area they drain, not from a rule of thumb, and provide overflow outlets so a blocked downpipe does not flood the building. The sizing method is discussed in [[gutter-downpipe-sizing-large-roofs|gutter and downpipe sizing for large roofs]].",
+    "Check every junction between the glazed face, the solid roof sheet and the gutter. Use flashings that allow for thermal movement, and ask for a written detail for each junction rather than leaving it to the site team.",
+    "Plan regular inspection of valleys before the monsoon, because leaves, dust and lint build up quickly in narrow gutters."
+   ]
+  },
+  {
+   "h": "What should be settled before design starts?",
+   "answer": "Fix the process and machine layout, the ceiling services and the cleaning and maintenance plan first. These decide the column grid, tooth width, height and glazing area, and they are expensive to change after steel is fabricated.",
+   "body": [
+    "Give the designer the machine layout, the humidity and temperature requirements, the position of ducts and lighting, the fire strategy and the roof access plan. Ask for the structural calculations to be based on the actual roof geometry, not a standard gable.",
+    "Compare a saw-tooth roof with a plain roof fitted with roof lights, because for some mills the simpler roof is the better choice. Aitmaad Engineering can review a layout through our [[service-factories|factory building services]] page."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Why do saw-tooth roofs face north?",
+   "In the northern hemisphere a north-facing glazed surface receives soft, indirect sky light and avoids direct sun, which reduces glare on machines and limits heat gain."
+  ],
+  [
+   "Are saw-tooth roofs only for textile mills?",
+   "No. They suit any wide single-storey building that needs even daylight, such as workshops or assembly halls, but they are most common in spinning and weaving mills."
+  ],
+  [
+   "Is a saw-tooth roof more likely to leak?",
+   "It has more valleys and glazing junctions than a plain roof, so it has more places where water can enter. Correct gutter sizing, overflows and flashing details reduce the risk."
+  ],
+  [
+   "Can a saw-tooth roof be built in PEB steel?",
+   "Yes, it can be framed in steel, but the geometry is not a standard PEB gable, so it needs project-specific design and drawings."
+  ]
+ ]
+}

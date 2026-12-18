@@ -1,0 +1,75 @@
+{
+ "slug": "grain-storage-shed-design-basics",
+ "crumb": "Grain storage sheds",
+ "title": "Grain Storage Shed Design Basics for Steel Buildings",
+ "desc": "Plan a steel grain storage shed: moisture control, wall loads from stored grain, ventilation, roofing, floors, pest control and safe access.",
+ "svc": "service-warehouses",
+ "intro": "Stored grain loses quality quickly if it gets wet, hot or infested. A grain shed is therefore designed first to keep the grain dry and cool, and only then for the lowest steel weight.",
+ "sections": [
+  {
+   "h": "What does a grain storage shed need to protect against?",
+   "answer": "A grain shed must keep out rain and ground moisture, limit temperature swings and block pests and rodents. Moisture is the main risk, because damp grain heats up, grows mould and spoils.",
+   "body": [
+    "Safe storage depends on the grain's moisture content when it goes in. The safe level differs by grain and storage period, so ask the buyer or a food-safety adviser for the figure that applies, and design the building to stop moisture getting back in.",
+    "Main protections include a roof with no leaks, a floor that blocks rising damp, sealed wall bases, and vents or doors that can be closed against driving rain."
+   ]
+  },
+  {
+   "h": "What loads does stored grain put on the building?",
+   "answer": "Grain stored against walls pushes sideways, and that pressure must be designed for. In a shed with bulk grain stacked against the walls, the wall columns, girts and foundations carry this lateral load in addition to wind.",
+   "body": [
+    "Grain does not behave like a liquid. Pressure on the wall depends on the grain's weight, its friction against the wall and the depth, and it can rise sharply during filling and emptying. Engineers use recognised methods for this, often based on the Janssen approach, and the grain type and fill height must be known.",
+    "Do not assume that a standard warehouse design can hold bulk grain against its walls. If grain will be piled against walls, tell the designer the maximum depth, the grain type and how it will be loaded and removed. If grain is bagged and stacked, the load is mainly on the floor, as with other warehouse storage; see [[warehouse-flooring-options-power-float-vdf-epoxy|warehouse flooring options]]."
+   ]
+  },
+  {
+   "h": "How should ventilation, aeration and pest control be handled?",
+   "answer": "Give the shed controlled ventilation, not open sides, so it can be closed against rain and humid air and opened when it helps. Plan pest control and any fumigation at design stage, because a leaky shed cannot be fumigated effectively.",
+   "body": [
+    "Ridge vents and wall louvres with closable shutters let the operator manage air. Insulated roof sheets reduce the daytime heat that drives moisture movement inside the pile; see [[steel-shed-insulation-options-compared|steel shed insulation options compared]].",
+    [
+     "Seal gaps at doors, eaves and wall bases to keep out rodents and birds.",
+     "Use a smooth, sealed floor that can be swept clean between stocks.",
+     "Keep drains, stacks of dunnage and vegetation away from the walls.",
+     "If fumigants are used, follow the product label and local regulations, and plan for a sealable store and safe ventilation of the shed afterwards."
+    ],
+    "Fumigation involves toxic gases, so it should only be carried out by trained, licensed operators."
+   ]
+  },
+  {
+   "h": "What roof, floor and door details matter most?",
+   "answer": "A watertight roof with enough slope, a raised damp-proofed floor and wide, closable doors matter most. These details protect the grain and also let trucks and loaders work safely.",
+   "body": [
+    "Roof sheeting is covered in [[roof-sheet-gauge-selection|roof sheet gauge selection]]. Condensation drips onto grain are as damaging as leaks, so ask how the roof will be insulated or ventilated.",
+    "Raise the finished floor above surrounding ground, slope the ground away from the building and use a damp-proof membrane under the slab. Loading and door width should follow the trucks and loaders actually used; see [[loading-dock-design-warehouses|loading dock design for warehouses]].",
+    "Provide separate pedestrian doors and clear safe access. Grain can bury a person quickly, so workers should never walk on or work beneath unstable piles without safety procedures."
+   ]
+  },
+  {
+   "h": "What should a buyer give the designer?",
+   "answer": "Give the grain type, the quantity, whether it is bagged or in bulk, the maximum stack or fill height and the handling method. With those facts, the designer can size the frame, walls and floor to match the actual use.",
+   "body": [
+    "Also say how long the grain will be stored, how the shed will be cleaned and treated, and what truck or conveyor equipment will serve it. A change from bagged to bulk storage later can overload walls that were never designed for it.",
+    "Aitmaad Engineering can discuss requirements for a storage building through the [[service-warehouses|warehouse construction page]]."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I store bulk grain in an ordinary steel warehouse?",
+   "Only if the walls, columns and foundations were designed for the lateral pressure of bulk grain. A shed designed for bagged storage may not carry grain piled against its walls."
+  ],
+  [
+   "Why does grain spoil in steel sheds?",
+   "The usual causes are roof leaks, condensation under uninsulated sheets, rising ground moisture and storing grain that was too damp when it went in."
+  ],
+  [
+   "Should a grain shed have open sides?",
+   "Usually not. Open sides let in rain, humid air, birds and rodents. Closable vents and louvres give more control."
+  ],
+  [
+   "What information does the designer need?",
+   "The grain type, quantity, bagged or bulk storage, maximum height, handling method and storage duration."
+  ]
+ ]
+}

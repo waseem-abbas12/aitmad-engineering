@@ -1,0 +1,73 @@
+{
+ "slug": "column-free-banquet-hall-planning",
+ "crumb": "Column-free banquet halls",
+ "title": "Column-Free Banquet Hall Planning in Steel",
+ "desc": "Plan a column-free steel banquet hall: clear span frames, height, exits, services, acoustics, cooling and what to confirm before drawings.",
+ "svc": "service-structural-steel",
+ "intro": "A banquet hall earns its keep from an open floor where tables, a stage and guest movement can be arranged freely. Steel makes a wide clear span possible, but the span affects height, depth, foundations and cost.",
+ "sections": [
+  {
+   "h": "How can a steel banquet hall be made column-free?",
+   "answer": "A column-free hall uses clear-span steel frames or trusses that run from one outer wall to the other with no columns inside. The frame depth and the foundation size increase with the span, so the width of the hall is the key design decision.",
+   "body": [
+    "Tapered built-up portal frames are common for wide clear spans because they put more steel where the bending is largest. Trusses are another option and can suit very wide halls; the trade-off is explained in [[portal-frame-vs-truss-industrial-sheds|portal frame vs truss for industrial sheds]].",
+    "Wide frames push outwards at the base, so foundations and tie beams must be designed for that thrust and for the soil conditions found by a site investigation."
+   ]
+  },
+  {
+   "h": "What height and shape does a banquet hall need?",
+   "answer": "A banquet hall needs more clear height than its walls alone suggest, because lighting, air conditioning ducts, a stage and decorations all hang from the roof. Decide the usable ceiling height first, then set the eave height and roof pitch from it.",
+   "body": [
+    "A high central ridge improves the feel and the air volume, but also increases the volume to be cooled. Many halls add a false ceiling, which hides services and allows insulation above it.",
+    "Check the hanging loads early. Stage lighting, chandeliers, speakers and decorative ceilings add weight to purlins, so give the designer a realistic figure instead of assuming the roof can carry any fitting. Bay spacing and eave height are discussed in [[warehouse-clear-span-bay-spacing-eave-height|clear span, bay spacing and eave height]]."
+   ]
+  },
+  {
+   "h": "What about exits, crowds and fire safety?",
+   "answer": "A banquet hall is an assembly space, so exits are the first design priority: several exits, wide enough and far apart, opening outward and leading to a safe place outside. Crowd safety rules are stricter than for a factory or warehouse.",
+   "body": [
+    "Exit number, width and travel distance must be calculated from the number of people the hall is allowed to hold, using the Building Code of Pakistan fire safety provisions and the local authority's rules. Many designers also use NFPA 101, the Life Safety Code, as a reference for assembly occupancies.",
+    [
+     "Do not block exit doors with decoration, catering stations or stage equipment.",
+     "Provide emergency lighting and clear exit signs.",
+     "Keep kitchens separated from the hall with suitable fire construction."
+    ],
+    "General principles for steel buildings are in [[fire-safety-planning-steel-warehouses|fire safety planning for steel warehouses]]."
+   ]
+  },
+  {
+   "h": "How do you control heat, sound and comfort?",
+   "answer": "Insulate the roof and walls, plan air conditioning from the start and treat the interior for sound. Bare metal roofs are hot in summer and noisy in rain, and a hall full of people produces heat and echo.",
+   "body": [
+    "Sandwich panels give insulation and a finished surface in one layer; options are compared in [[sandwich-panel-cores-puf-pir-eps-rock-wool|sandwich panel cores]]. Air conditioning load depends on the volume, glazing and number of guests, so ask a mechanical designer to size it.",
+    "Sound is controlled with absorbent ceiling or wall linings, and by separating the music area from nearby buildings. Check local noise rules before choosing the site."
+   ]
+  },
+  {
+   "h": "What should be confirmed before drawings start?",
+   "answer": "Confirm the guest capacity, plot size, stage and kitchen layout, parking and local approval requirements. These facts fix the span, the exits and the services, so changing them later is expensive.",
+   "body": [
+    "Ask for the load assumptions in writing, including hanging loads and wind and seismic design, as covered in [[seismic-zones-pakistan-steel-building-design|seismic zones and steel building design]]. Compare quotations on the same scope, as explained in the [[steel-shed-quotation-checklist|steel shed quotation checklist]].",
+    "For design support, see [[service-structural-steel|structural steel services]]."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "How wide can a column-free steel hall be?",
+   "It depends on the frame type, the loads and the budget. Very wide halls are possible with deep frames or trusses, but each increase in span raises steel weight and foundation size."
+  ],
+  [
+   "Why are exits so important in a banquet hall?",
+   "It is a crowded assembly space where people may need to leave quickly, so exit number, width and travel distance are calculated from the permitted occupancy."
+  ],
+  [
+   "Should a banquet hall have a false ceiling?",
+   "Often yes. It hides services, helps insulation and lighting, and can improve sound, but its weight must be included in the design."
+  ],
+  [
+   "Do I need a soil report for a wide hall?",
+   "Yes. Wide frames create large foundation forces, so the footing design should be based on a site investigation."
+  ]
+ ]
+}

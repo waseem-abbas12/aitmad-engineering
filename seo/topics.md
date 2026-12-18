@@ -24,10 +24,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Standing seam vs corrugated roofing | service-roofing
 - [x] Sandwich panel cores: PUF, PIR, EPS, rock wool | service-roofing
 - [x] Garment factory shed layout planning | service-factories
-- [ ] Saw-tooth roofs for textile mills | service-factories
-- [ ] Grain storage shed design basics | service-warehouses
-- [ ] Column-free banquet hall planning | service-structural-steel
-- [ ] Expanding an existing steel shed | service-peb
+- [x] Saw-tooth roofs for textile mills | service-factories
+- [x] Grain storage shed design basics | service-warehouses
+- [x] Column-free banquet hall planning | service-structural-steel
+- [x] Expanding an existing steel shed | service-peb
 - [ ] Relocating a steel building | service-peb
 - [ ] Solar panels on steel roofs: structural checks | service-roofing
 - [ ] Warehouse lighting design | service-warehouses
@@ -47,3 +47,6 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Handover documents for a completed steel building | service-consultancy
 - [ ] Roof walkways and fall protection on metal roofs | service-roofing
 - [ ] Changing roof system after steel design: what must be rechecked | service-consultancy
+- [ ] Roof sheet fastener types and spacing: what to ask for | service-roofing
+- [ ] Crane runway beam deflection and alignment basics | service-structural-steel
+- [ ] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel

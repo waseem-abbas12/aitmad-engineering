@@ -1,0 +1,74 @@
+{
+ "slug": "expanding-an-existing-steel-shed",
+ "crumb": "Expanding a steel shed",
+ "title": "Expanding an Existing Steel Shed: What to Check First",
+ "desc": "Before extending a steel shed or PEB: original drawings, end-wall frames, foundations, bracing, roof drainage, approvals and sequence of work.",
+ "svc": "service-peb",
+ "intro": "Extending a shed looks simple: add more bays. In practice the existing frame, foundations and roof were designed for a particular size, so an extension has to be checked as part of the whole building.",
+ "sections": [
+  {
+   "h": "Can an existing steel shed be extended?",
+   "answer": "Yes, many steel sheds can be extended, usually by adding bays at the end or a lean-to at the side. The first step is to find out how the existing building was designed and whether its frames, foundations and bracing can accept the change.",
+   "body": [
+    "End extensions are easiest when the building was planned for future growth. If the end wall has special end-wall columns and lighter frames, those parts may need to be replaced by full frames when a new bay is added.",
+    "Side extensions change the building's width, wind exposure and drainage, so they are more involved than lengthening it. A lean-to attaches to the existing wall columns and adds load to them."
+   ]
+  },
+  {
+   "h": "What documents should you collect first?",
+   "answer": "Collect the original drawings, design loads, foundation details and material grades, and ask the original designer or a qualified engineer to review them. Without them, the engineer must survey and test the building, which takes longer.",
+   "body": [
+    "Useful documents include the general arrangement drawing, anchor bolt plan, frame and bracing drawings, foundation drawings and the design basis, for example wind and seismic assumptions. See [[steel-grades-building-frames-explained|steel grades used in building frames]] for why material grade matters.",
+    "If the drawings are missing, an engineer can measure the members and connections, check the foundations by trial pits, and test the steel where needed. The result is only as good as the information found, so allow for surprises."
+   ]
+  },
+  {
+   "h": "What must an engineer check on the existing structure?",
+   "answer": "The engineer checks that the existing frames, columns, foundations and bracing can carry the new loads, and that the new part works with the old. Extra length, a crane, a mezzanine or new roof equipment can overload parts of the old building.",
+   "body": [
+    [
+     "The end frame, which may not be designed to carry roof load from a new bay.",
+     "Foundations, especially if the new part changes wind uplift or lateral load.",
+     "Longitudinal bracing, which should be continuous through the old and new parts.",
+     "Roof purlins and sheeting laps, so the new sheets match the old profile and fall.",
+     "Corrosion of the existing steel, since weak members should be repaired before connecting new ones."
+    ],
+    "Corrosion is covered in [[steel-structure-corrosion-protection-painting|steel structure corrosion protection and painting]]. Bracing is explained in [[bracing-in-steel-buildings-explained|bracing in steel buildings]]."
+   ]
+  },
+  {
+   "h": "How are drainage, floors and utilities handled?",
+   "answer": "The new roof must drain without discharging onto the old roof, and the new floor must connect to the existing slab at a controlled joint. Utilities and openings in the shared wall must be planned before the old wall is removed.",
+   "body": [
+    "Where a new roof meets an old one, use flashings and gutters designed for the joint. A common mistake is letting a large roof drain onto a smaller one, which floods the lower roof; gutter sizing is covered in [[gutter-downpipe-sizing-large-roofs|gutter and downpipe sizing]].",
+    "Removing the old end wall changes how the building resists wind, so temporary bracing may be needed during the work. Plan the order of work so production inside the old shed stays safe."
+   ]
+  },
+  {
+   "h": "What approvals and site safety steps apply?",
+   "answer": "Check whether the local authority requires approval for the extension and whether it changes the building's use, area or fire requirements. Site safety rules for erection apply to the extension as they do to new buildings.",
+   "body": [
+    "Extending a building can alter fire separation, exit distances and insurance conditions, so tell the insurer and approving body. Erection safety is listed in [[steel-erection-site-safety-checklist|steel erection site safety checklist]].",
+    "If you plan to extend a shed, send us the existing drawings through the [[service-peb|PEB services]] page so the extension can be discussed on a factual basis."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I add a bay to any PEB building?",
+   "Not automatically. The end frame, foundations and bracing must be checked, and some end frames must be replaced when the building is lengthened."
+  ],
+  [
+   "Do I need the original drawings?",
+   "They help greatly. Without them an engineer must survey the building and may need to test steel and foundations."
+  ],
+  [
+   "Is a side extension harder than an end extension?",
+   "Usually yes, because it changes the width, wind exposure and drainage of the building."
+  ],
+  [
+   "Can production continue during the extension?",
+   "Often, with planning. Temporary bracing, safe separation and a clear work sequence are needed."
+  ]
+ ]
+}
