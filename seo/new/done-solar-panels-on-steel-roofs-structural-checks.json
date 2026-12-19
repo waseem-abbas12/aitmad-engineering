@@ -1,0 +1,72 @@
+{
+ "slug": "solar-panels-on-steel-roofs-structural-checks",
+ "crumb": "Solar panels on steel roofs",
+ "title": "Solar Panels on Steel Roofs: Structural Checks First",
+ "desc": "Before fitting solar panels on a metal roof: extra dead load, wind uplift, purlin capacity, roof sheet type, fixings, leaks and access explained.",
+ "svc": "service-roofing",
+ "intro": "A steel factory or warehouse roof is a popular place for solar panels, but a roof designed for sheeting alone may not be ready for them. A structural check comes before any purchase.",
+ "sections": [
+  {
+   "h": "Can a steel roof carry solar panels?",
+   "answer": "Often yes, but only after an engineer checks the purlins, rafters and sheeting for the added weight and wind uplift. A roof that was designed with a small allowance for extra loads may need strengthening.",
+   "body": [
+    "Solar modules, rails and clamps add dead load across the roof. The load is modest per square metre, but it acts on top of the weight of the sheeting and insulation, and it is permanent. Purlins and rafters were sized for the loads in the original design basis, so ask for those drawings.",
+    "On older buildings with no drawings, the engineer may need to measure the members before a conclusion can be reached."
+   ]
+  },
+  {
+   "h": "Why is wind uplift the main concern?",
+   "answer": "Panels raised above the roof catch the wind, which tries to lift the panels and the roof sheets beneath them. The fixings and the purlins must resist that uplift, not just the downward weight.",
+   "body": [
+    "Wind loads on roof-mounted arrays depend on the building height, roof pitch, edge and corner zones and the tilt of the panels. See our guide on wind loads on industrial sheds in Pakistan for how wind is considered in design.",
+    "Edge and corner zones of a roof see higher suction, so arrays are often kept back from the edges or given stronger fixings there.",
+    [
+     "Check the original wind design basis.",
+     "Check how clamps connect to the sheet and purlin.",
+     "Keep arrays clear of high-suction edge zones where advised."
+    ]
+   ]
+  },
+  {
+   "h": "How do the panels attach to different roof types?",
+   "answer": "On standing seam roofs, clamps can grip the seams without piercing the sheet. On corrugated or trapezoidal sheets, brackets are usually fixed through the sheet into the purlin and sealed.",
+   "body": [
+    "Each method has trade-offs. Clamps avoid holes, but they must be approved for the specific seam profile and tested for load. Through-fixed brackets are strong when fixed to purlins, but every hole is a potential leak, so sealing quality matters. Our guide on standing seam versus corrugated roofing compares the two systems.",
+    "Fixing only into thin sheeting without reaching a purlin is not adequate for uplift loads."
+   ]
+  },
+  {
+   "h": "What else should be checked on site?",
+   "answer": "Check the roof condition, drainage, corrosion risk, access routes and fire-safety arrangements. A roof that already leaks or is near the end of its life should be repaired or replaced before panels go on it.",
+   "body": [
+    "Replacing sheets under an array later is difficult and expensive in time, so confirm the sheet life and gauge first; our guide on roof sheet gauge selection explains what to ask. Where dissimilar metals touch, galvanic corrosion can occur, so bracket and sheet materials should be compatible.",
+    "Safe access for cleaning and maintenance, and walkways with fall protection, should be planned with the array layout. Cable routes, isolators and earthing are electrical design items that must follow the applicable national electrical rules and be done by qualified electricians."
+   ]
+  },
+  {
+   "h": "Who should be involved?",
+   "answer": "A structural engineer should confirm the roof, and a qualified electrical designer should design the solar system. The two should coordinate on load, layout and cable routes.",
+   "body": [
+    "Ask for a short written structural statement covering loads, fixings and any strengthening required. Keep it with the building handover documents so future owners know what the roof carries."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Do solar panels make a steel roof leak?",
+   "They can if fixings through the sheet are poorly sealed. Clamp systems on standing seam roofs avoid new holes, and good installation reduces risk."
+  ],
+  [
+   "Is a structural check really needed?",
+   "Yes. The added weight and wind uplift can exceed what the roof was designed for, so an engineer should confirm it before installation."
+  ],
+  [
+   "Should I replace an old roof before fitting solar panels?",
+   "If the sheeting is corroded, leaking or near the end of its life, repair or replace it first, because working under an array later is awkward."
+  ],
+  [
+   "Can panels go on any part of the roof?",
+   "Not always. Edge and corner zones see higher wind suction, and areas near skylights, vents and gutters need care and access."
+  ]
+ ]
+}

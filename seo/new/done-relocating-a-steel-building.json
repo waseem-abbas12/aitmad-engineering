@@ -1,0 +1,78 @@
+{
+ "slug": "relocating-a-steel-building",
+ "crumb": "Relocating a steel building",
+ "title": "Relocating a Steel Building: Can It Be Moved and Re-Erected?",
+ "desc": "Moving a PEB or steel shed to a new site: survey, drawings, dismantling order, re-use limits, new foundations and re-erection checks explained.",
+ "svc": "service-peb",
+ "intro": "A bolted steel building can often be taken down and put up again at a new site. Whether it should be depends on the condition of the steel, the drawings you have and how well the new site suits the old design.",
+ "sections": [
+  {
+   "h": "Can a steel building be dismantled and re-erected?",
+   "answer": "Yes, buildings that were assembled with bolted connections can usually be dismantled and re-erected. Welded parts, damaged members and missing drawings are what make a move difficult or not worthwhile.",
+   "body": [
+    "Pre-engineered and bolted portal frame buildings were designed to be assembled on site, so taking them apart in reverse order is realistic. The primary frames, purlins, girts, bracing and sheeting are separate pieces, and most can be re-used if they are straight and undamaged.",
+    "Fully welded site-built trusses are harder. They can be cut apart, but cutting and re-welding changes the structure and needs an engineer to approve every joint.",
+    [
+     "Bolted frames: practical to move.",
+     "Welded frames: possible, but cut-and-weld must be engineered.",
+     "Light sheeting and fasteners: usually replaced, not re-used."
+    ]
+   ]
+  },
+  {
+   "h": "What should be inspected before the move?",
+   "answer": "Inspect the steel for corrosion, bends, cracks, elongated bolt holes and old repairs, and collect the original drawings. Any member that fails inspection should be replaced, not re-erected.",
+   "body": [
+    "A survey before dismantling records the condition of each frame and marks every member so it can be matched to its place later. Photographs and a numbering scheme saved on the drawings prevent confusion on the new site.",
+    "Check the steel grade where drawings exist. See our guide on steel grades used in building frames for why this matters when old and new members are mixed. Bolts that have been tightened once should normally be replaced rather than re-used, and the engineer should confirm this for the building.",
+    [
+     "Look for section loss at column bases and gutter areas.",
+     "Check holes for elongation or distortion.",
+     "Record any previous modifications or additions."
+    ]
+   ]
+  },
+  {
+   "h": "How should dismantling and transport be planned?",
+   "answer": "Dismantle in the reverse order of erection, with a written sequence and temporary bracing so the remaining structure stays stable at every stage. Mark, bundle and load members so they do not bend in transport.",
+   "body": [
+    "Roof sheets and purlins come off first, then bracing is released only as far as stability allows, and frames are lowered one at a time. A crane plan and a site safety plan are needed, as for any erection; see our steel erection site safety checklist.",
+    "Long members such as rafters can bend or twist if they are stacked or strapped badly. Pack them on level supports and protect painted surfaces and bolt holes during loading."
+   ]
+  },
+  {
+   "h": "What changes at the new site?",
+   "answer": "The building was designed for particular loads and ground conditions, so the new site needs its own design check. New foundations, anchor bolts and often new bracing and sheeting are required.",
+   "body": [
+    "Wind speed, seismic zone, snow or rain intensity, soil bearing and building use can all differ between sites. An engineer should confirm that the old frames still satisfy the loads at the new location, as covered in our guides on wind loads and seismic zones in Pakistan.",
+    "Foundations are always new, and anchor bolts must match the frame base plates exactly. Our guide on anchor bolts and foundations explains the main checks. Local approvals and permits for the new site must be obtained before erection."
+   ]
+  },
+  {
+   "h": "When is relocation not worth it?",
+   "answer": "Relocation is usually not worthwhile when the steel is badly corroded, when no drawings exist, or when the new design needs a different size or load. In those cases new fabrication can be the safer choice.",
+   "body": [
+    "The cost of a move includes dismantling, transport, replacing worn parts, new foundations and re-erection. If a large share of members must be replaced or re-engineered, the saving over a new building may be small.",
+    "If you need a bigger building at the new site, see our guide on expanding an existing steel shed, because the same frame checks apply."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can any steel shed be moved?",
+   "Not any. Bolted buildings in good condition are the best candidates; welded or heavily corroded buildings are often better replaced."
+  ],
+  [
+   "Do I need the original drawings to relocate a building?",
+   "They make the job far easier and safer. Without them an engineer must survey and measure the building, and results are less certain."
+  ],
+  [
+   "Can the sheeting be re-used after relocation?",
+   "Sometimes, but roof and wall sheets are often dented or have fastener holes, so many owners replace them to keep the building weathertight."
+  ],
+  [
+   "Do I need new foundations at the new site?",
+   "Yes. Foundations and anchor bolts must be designed for the new soil and loads and must match the column base plates."
+  ]
+ ]
+}

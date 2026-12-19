@@ -1,0 +1,71 @@
+{
+ "slug": "warehouse-lighting-design-basics",
+ "crumb": "Warehouse lighting design",
+ "title": "Warehouse Lighting Design: Layout, Daylight and Controls",
+ "desc": "How to plan lighting in a steel warehouse: task levels, mounting height, racking aisles, glare, daylight from skylights, controls and maintenance.",
+ "svc": "service-warehouses",
+ "intro": "Good warehouse lighting helps people read labels, drive forklifts safely and work with fewer mistakes. The design starts with what people do in each area, not with a fixture count.",
+ "sections": [
+  {
+   "h": "How much light does a warehouse need?",
+   "answer": "It depends on the task. Areas where people read labels or pack goods need more light than open storage or walkways, and recognised lighting standards give recommended levels for each task.",
+   "body": [
+    "Standards such as EN 12464-1 and ISO 8995-1 set recommended illuminance for different workplace tasks and also cover uniformity and glare. Your lighting designer should state which standard is used and the level chosen for each zone.",
+    "Do not copy a figure from another building. A bulk store, a picking area and a loading dock have different needs, and the lighting should follow the layout."
+   ]
+  },
+  {
+   "h": "How do racking and mounting height affect the design?",
+   "answer": "Tall racking blocks and shades the aisles, so lights must be placed to light the aisle itself, not just the ceiling above. Mounting height affects spread, glare and the number of fixtures needed.",
+   "body": [
+    "In a clear span shed, fixtures hang from purlins or rafters at the eave height or below. When rack positions are fixed, align fixtures along the aisles. When racking may change, choose a layout and controls that tolerate it. See our guide on clear span, bay spacing and eave height for how the structure sets these dimensions.",
+    "Vertical surfaces matter too. Labels on the rack face need light that reaches them, so aisle lighting should be able to light the face of the racking, not only the floor.",
+    [
+     "Align fixtures to aisles where layouts are fixed.",
+     "Choose optics that suit the mounting height.",
+     "Check light on the rack face, not just the floor."
+    ]
+   ]
+  },
+  {
+   "h": "Can daylight reduce the need for artificial light?",
+   "answer": "Yes. Roof skylights admit daylight during the day, and lights can be dimmed or switched off in bright areas. The benefit depends on correct skylight area, positioning and glare control.",
+   "body": [
+    "Our guide on skylight and daylighting design for factories explains the layout and the heat and glare risks. Pair skylights with controls such as daylight sensors so the fixtures respond to the real light level, and avoid direct sun on screens, glossy goods or forklift drivers' eyes."
+   ]
+  },
+  {
+   "h": "What controls and safety lighting are needed?",
+   "answer": "Use switching or sensors so unused areas are not lit all day, and provide emergency lighting on escape routes. Emergency lighting must follow the applicable national and local fire safety requirements.",
+   "body": [
+    "Occupancy sensors suit low-traffic aisles and cold rooms, while high-traffic zones are usually left on in working hours. Planning escape-route lighting is part of fire safety; see our guide on fire safety planning in steel warehouses.",
+    "Wiring and cable trays hung from the steel frame add load, so tell the structural designer about heavy fittings and trays early."
+   ]
+  },
+  {
+   "h": "How should lighting be maintained?",
+   "answer": "Plan access for cleaning and replacement, and allow for light output falling over time. A maintenance factor in the design accounts for dust and ageing, so the lighting still meets its target later.",
+   "body": [
+    "Dusty sheds lose output faster, so cleaning schedules matter. Fixtures at high level need safe access, such as a mobile platform, and should not require work at height over live racking."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "How many lights does a warehouse need?",
+   "It depends on the task level, mounting height, fixture output and layout. A lighting designer calculates this for each zone instead of using a fixed rule."
+  ],
+  [
+   "Do skylights remove the need for electric lights?",
+   "No. They reduce daytime use, but electric lighting is still needed at night and on dull days."
+  ],
+  [
+   "Why does racking matter for lighting?",
+   "Racking shades the aisles and rack faces, so lights placed only for the open floor can leave labels and lower shelves dim."
+  ],
+  [
+   "Who designs warehouse lighting?",
+   "A qualified lighting or electrical designer, with input from the structural engineer about fixture and tray loads on the frame."
+  ]
+ ]
+}
