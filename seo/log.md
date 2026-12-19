@@ -46,3 +46,12 @@
 2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/food-beverage-processing-plants.html
 2026-12-18 | improved (related guides, lastmod) | https://aitmaadengineering.com/industries/commercial-showrooms-hangars.html
 2026-12-18 | backlinks | 4 new targets (IEP Lahore, KCCI, SCCI, FAST Lahore); no new mentions found | seo/outreach/2026-12-18.md
+2026-12-19 | new guide | https://aitmaadengineering.com/guides/relocating-a-steel-building.html
+2026-12-19 | new guide | https://aitmaadengineering.com/guides/solar-panels-on-steel-roofs-structural-checks.html
+2026-12-19 | new guide | https://aitmaadengineering.com/guides/warehouse-lighting-design-basics.html
+2026-12-19 | new guide | https://aitmaadengineering.com/guides/dust-fume-extraction-factory-sheds.html
+2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/faisalabad-industrial-construction.html
+2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/islamabad-rawalpindi-steel-buildings.html
+2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/karachi-port-qasim-steel-structures.html
+2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/sialkot-gujranwala-factory-sheds.html
+2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/sheikhupura-peb-contractor.html

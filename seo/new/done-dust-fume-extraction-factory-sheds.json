@@ -1,0 +1,70 @@
+{
+ "slug": "dust-fume-extraction-factory-sheds",
+ "crumb": "Dust and fume extraction",
+ "title": "Dust and Fume Extraction in Factory Sheds: Basics",
+ "desc": "How dust and fume extraction works in steel factory sheds: capture at source, ducting, fans, filters, make-up air, combustible dust and roof loads.",
+ "svc": "service-factories",
+ "intro": "Dust and fumes from cutting, welding, grinding or processing harm workers and damage machines. The best approach removes them at the point they are made instead of trying to dilute them with general ventilation.",
+ "sections": [
+  {
+   "h": "What is the best way to control dust and fumes in a factory?",
+   "answer": "Capture them at the source with local exhaust ventilation, then clean the air and discharge it safely. General ventilation alone only dilutes the problem and spreads it through the building.",
+   "body": [
+    "A local exhaust system has a hood or capture point, ducting, a filter or collector, a fan and a discharge point. Reference guidance such as the ACGIH Industrial Ventilation manual describes hood design and air velocities for different processes.",
+    "General ventilation, such as roof ventilators and wall louvres, still has a role in providing fresh air and removing heat. Our guide on heat, ventilation and insulation of factory sheds covers that side."
+   ]
+  },
+  {
+   "h": "How do you design hoods and ducts?",
+   "answer": "Place the hood as close to the source as the process allows, and size the ducts so the air keeps carrying the dust without too much resistance. Poor hood position wastes fan power and leaves dust uncaptured.",
+   "body": [
+    "Capture efficiency falls quickly with distance from the hood, so a small hood close to the process often works better than a large one far away. Ducts need smooth bends, access doors for cleaning and enough velocity to keep particles moving.",
+    [
+     "Hood close to the source.",
+     "Smooth duct bends and cleaning access.",
+     "Fan sized for the whole system resistance."
+    ]
+   ]
+  },
+  {
+   "h": "What about filters and make-up air?",
+   "answer": "The collector must suit the dust or fume, and the building must receive replacement air for what is extracted. Without make-up air, doors become hard to open and the system loses performance.",
+   "body": [
+    "Fabric filters, cartridge collectors, cyclones and wet scrubbers suit different materials. Choose by dust type and the discharge rules that apply, and plan filter replacement and safe waste handling.",
+    "Replacement air should enter where it will not disturb the capture at the hoods, and in cold or hot weather it may need conditioning."
+   ]
+  },
+  {
+   "h": "Is combustible dust a special hazard?",
+   "answer": "Yes. Fine dusts from materials such as wood, flour, sugar or some metals can burn or explode under the right conditions, so they need specialist design. NFPA 652 gives the fundamentals for managing combustible dust.",
+   "body": [
+    "A dust hazard analysis identifies the risks, and measures such as explosion venting, spark control, earthing and housekeeping may be needed. Do not treat these as ordinary ducting jobs. Our guide on fire safety planning in steel warehouses covers general fire planning for sheds."
+   ]
+  },
+  {
+   "h": "What does the steel building need to carry?",
+   "answer": "Collectors, fans and ducts add weight to the roof or frame, and roof openings need framing. Tell the structural designer about equipment loads before fabrication.",
+   "body": [
+    "Heavy collectors are usually best on their own supports or on designed platforms, not hung from light purlins. Roof penetrations for ducts and discharge stacks need curbs and flashings to prevent leaks, as explained in our guide to steel roof leakage causes and repair."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can roof fans alone remove factory dust?",
+   "No. Roof fans ventilate the building but do not capture dust at the source, so dust still spreads and settles."
+  ],
+  [
+   "Do I need make-up air?",
+   "Yes. Air removed by extraction must be replaced, or the system will not perform and the building may have pressure problems."
+  ],
+  [
+   "Is welding fume extraction different from dust extraction?",
+   "The principles are the same, but fume is very fine and hot, so capture hoods and filters are chosen for it and local rules for worker exposure apply."
+  ],
+  [
+   "Who should design an extraction system?",
+   "A ventilation specialist, with the structural engineer checking the loads and openings on the building."
+  ]
+ ]
+}

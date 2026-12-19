@@ -28,10 +28,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Grain storage shed design basics | service-warehouses
 - [x] Column-free banquet hall planning | service-structural-steel
 - [x] Expanding an existing steel shed | service-peb
-- [ ] Relocating a steel building | service-peb
-- [ ] Solar panels on steel roofs: structural checks | service-roofing
-- [ ] Warehouse lighting design | service-warehouses
-- [ ] Dust and fume extraction in factory sheds | service-factories
+- [x] Relocating a steel building | service-peb
+- [x] Solar panels on steel roofs: structural checks | service-roofing
+- [x] Warehouse lighting design | service-warehouses
+- [x] Dust and fume extraction in factory sheds | service-factories
 - [ ] Noise control in metal buildings | service-factories
 - [ ] Rolling shutter vs sliding doors for sheds | service-warehouses
 - [ ] How to read PEB drawings | service-consultancy
@@ -50,3 +50,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Roof sheet fastener types and spacing: what to ask for | service-roofing
 - [ ] Crane runway beam deflection and alignment basics | service-structural-steel
 - [ ] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel
+- [ ] Purlin lap and sleeve connections: what they do | service-structural-steel
+- [ ] Roof ridge ventilators vs turbine ventilators for sheds | service-factories
+- [ ] Fire-rated cladding and compartment walls in factories | service-warehouses
+- [ ] Insulated floor and slab details for cold rooms | service-warehouses
