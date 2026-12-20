@@ -1,0 +1,71 @@
+{
+ "slug": "noise-control-metal-buildings-factories",
+ "crumb": "Noise control in metal buildings",
+ "title": "Noise Control in Metal Buildings: Roof, Walls, Machines",
+ "desc": "How to reduce noise in steel factory sheds: rain noise on roofs, machine noise, reverberation, insulation, absorbers, enclosures and layout planning.",
+ "svc": "service-factories",
+ "intro": "Steel sheds are light and strong, but bare metal sheeting is loud under rain and reflects machine noise around the building. Good noise control starts with the source and the layout, not only with insulation.",
+ "sections": [
+  {
+   "h": "Why are metal buildings noisy?",
+   "answer": "Thin metal sheets vibrate easily and hard surfaces reflect sound instead of absorbing it. Rain, hail, machines and vehicles therefore sound louder inside a bare steel shed than inside a heavy concrete building.",
+   "body": [
+    "Three separate problems are often mixed together. Rain and hail make impact noise on the roof sheet. Machines make airborne and structure-borne noise. Hard walls, floor and roof then reflect that sound, which builds up as reverberation and makes the whole hall feel louder.",
+    "Each problem has a different fix, so first decide which one you actually have before spending money on materials."
+   ]
+  },
+  {
+   "h": "How do you reduce rain noise on a steel roof?",
+   "answer": "Add a soft, damping layer under the roof sheet or use an insulated sandwich panel. The layer stops the sheet vibrating freely when drops hit it.",
+   "body": [
+    "Insulation placed in contact with the underside of the sheet, a sandwich panel core, or a bonded acoustic layer all reduce drumming. A loose gap between sheet and insulation is less effective. Our guide on sandwich panel cores explains how PUF, PIR, EPS and rock wool differ, and rock wool is normally the better absorber of the four.",
+    [
+     "Fix the sheet firmly so it cannot rattle.",
+     "Keep insulation in contact with the sheet where the system allows.",
+     "Check that thermal insulation choices do not trap moisture."
+    ]
+   ]
+  },
+  {
+   "h": "How do you reduce machine noise and reverberation inside?",
+   "answer": "Control the machine first with enclosures, vibration mounts and maintenance, then add sound-absorbing surfaces to cut reverberation. Absorbers on the ceiling and upper walls usually help most in large halls.",
+   "body": [
+    "Perforated metal liner sheets backed by mineral wool, hanging baffles and wall absorbers reduce reflected sound. They do not stop noise travelling directly from a machine to a worker, so quiet machines, enclosures and distance still matter. Solid heavy machines on vibration isolators or separate foundations transfer less vibration into the steel frame and floor.",
+    "Materials are compared using their sound absorption rating, often shown as NRC or absorption coefficients tested to standards such as ISO 354. Ask suppliers for test data instead of general claims."
+   ]
+  },
+  {
+   "h": "What exposure limits apply to workers?",
+   "answer": "A commonly used action level for hearing protection programmes is 85 dB(A) over an eight-hour day, used for example in NIOSH recommendations and European rules. Local regulations and your insurer or buyer may set their own limits.",
+   "body": [
+    "If measured levels are near or above the action level, engineering controls (quieter machines, enclosures, absorbers) come before hearing protection. Have levels measured with a calibrated sound level meter at working positions, not guessed.",
+    "Noisy and quiet areas should be planned apart. Offices, quality labs and break rooms need separation from presses, compressors and generators."
+   ]
+  },
+  {
+   "h": "What should be decided at design stage?",
+   "answer": "Decide noisy zones, compressor and generator locations, wall and roof build-ups and any acoustic liner before fabrication. Changing these later is expensive and often disturbs the roof.",
+   "body": [
+    "Place compressors and fans in separate rooms or outside the main hall where possible. Tell the structural designer about hanging baffles, ducted silencers and heavy plant, because they add load. Our guides on factory shed heat and ventilation, and on dust and fume extraction, cover systems that also create noise and need coordinated planning."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Does insulation stop noise in a steel shed?",
+   "Insulation helps with rain drumming and reverberation, especially mineral wool or a bonded sandwich panel core. It does little against loud machines on its own, so source control is still needed."
+  ],
+  [
+   "Is a sandwich panel roof quieter than a single skin sheet?",
+   "In general yes for rain noise, because the core damps the sheet. The actual result depends on the core and on how the panel is fixed."
+  ],
+  [
+   "Can noise be reduced after the building is complete?",
+   "Yes. Absorbers, baffles, machine enclosures and underside liners can be added later, but roof loads and fixing points must be checked first."
+  ],
+  [
+   "How do I know if my factory is too noisy?",
+   "Measure it with a calibrated sound level meter at worker positions and compare with the applicable occupational limit, commonly 85 dB(A) as an action level over eight hours."
+  ]
+ ]
+}
