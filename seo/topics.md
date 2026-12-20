@@ -32,10 +32,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Solar panels on steel roofs: structural checks | service-roofing
 - [x] Warehouse lighting design | service-warehouses
 - [x] Dust and fume extraction in factory sheds | service-factories
-- [ ] Noise control in metal buildings | service-factories
-- [ ] Rolling shutter vs sliding doors for sheds | service-warehouses
-- [ ] How to read PEB drawings | service-consultancy
-- [ ] Approval drawings to request before fabrication | service-consultancy
+- [x] Noise control in metal buildings | service-factories
+- [x] Rolling shutter vs sliding doors for sheds | service-warehouses
+- [x] How to read PEB drawings | service-consultancy
+- [x] Approval drawings to request before fabrication | service-consultancy
 - [ ] Site preparation before steel arrives | service-peb
 - [ ] Planning a steel building project timeline | service-consultancy
 - [ ] Questions to ask a PEB contractor | service-consultancy
@@ -54,3 +54,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Roof ridge ventilators vs turbine ventilators for sheds | service-factories
 - [ ] Fire-rated cladding and compartment walls in factories | service-warehouses
 - [ ] Insulated floor and slab details for cold rooms | service-warehouses
+- [ ] Steel shed ridge and eave details that prevent wind-driven rain | service-roofing
+- [ ] Choosing between single-span and multi-span steel sheds | service-peb
+- [ ] Floor load planning for racking in steel warehouses | service-warehouses
+- [ ] Temporary works and crane lift planning for steel erection | service-structural-steel

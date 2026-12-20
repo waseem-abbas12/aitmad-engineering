@@ -1,0 +1,69 @@
+{
+ "slug": "how-to-read-peb-drawings",
+ "crumb": "How to read PEB drawings",
+ "title": "How to Read PEB Drawings: A Plain Guide for Owners",
+ "desc": "A plain guide to reading pre-engineered building drawings: anchor bolt plan, framing plan, sections, sheeting layout, member marks and bill of materials.",
+ "svc": "service-consultancy",
+ "intro": "A PEB drawing set looks technical, but it follows a clear order. An owner who knows what each sheet shows can spot missing information before steel is fabricated.",
+ "sections": [
+  {
+   "h": "What drawings are in a PEB set?",
+   "answer": "A typical set includes an anchor bolt plan, frame cross-sections, framing plans, roof and wall sheeting layouts, connection details and a bill of materials. Each sheet answers a different question.",
+   "body": [
+    "Names vary between manufacturers, but the content is similar. The anchor bolt plan goes to the foundation designer. Framing and erection drawings guide the site crew. Sheeting drawings show cladding, trims, openings and accessories."
+   ]
+  },
+  {
+   "h": "How do you read the anchor bolt plan?",
+   "answer": "It shows where each column base sits, the bolt size and layout, and the forces the foundation must resist. Check grid lines, dimensions and column positions against your site plan.",
+   "body": [
+    "The plan gives column reactions, which the foundation engineer needs to design footings. Any change in building size, crane load or roof load changes these reactions, so the foundation must be checked again. See our guide on anchor bolts and foundations for what can go wrong on site.",
+    [
+     "Grid lines and spans match the layout.",
+     "Bolt projection and base plate sizes are shown.",
+     "Reactions are stated for each load case."
+    ]
+   ]
+  },
+  {
+   "h": "How do you read frame sections and framing plans?",
+   "answer": "A frame section shows the shape of a typical rigid frame with member sizes, spans and heights. The framing plan shows where frames, purlins, girts and bracing sit along the building length.",
+   "body": [
+    "Look at clear span, eave height, roof slope and bay spacing and compare them with what you ordered. Members carry marks (for example a code for each rafter or column), and the same mark appears on the bill of materials and shop drawings. Bracing locations matter, as our bracing guide explains, and should never be changed on site without the designer."
+   ]
+  },
+  {
+   "h": "What do sheeting and detail drawings tell you?",
+   "answer": "They show sheet type, colour, laps, openings for doors, windows and skylights, plus trims, flashings and gutters. Check every opening against your equipment and vehicle sizes.",
+   "body": [
+    "Confirm that door sizes, roof ventilators and skylights are shown, and that gutter and downpipe positions are marked. Our guides on gutters and skylights explain what to ask. Notes on the drawing state the design codes, loads and material grades; read them carefully.",
+    "Finally, use the bill of materials as a check list when material arrives at site: marks, quantities and sizes should match."
+   ]
+  },
+  {
+   "h": "What should you ask if something is unclear?",
+   "answer": "Ask the manufacturer or an independent engineer to explain the item in writing and mark it on the drawing. Do not accept verbal assurance for loads, openings or revisions.",
+   "body": [
+    "Keep revision numbers. Only the latest approved set should be used by the site team."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Which PEB drawing is most important for the foundation?",
+   "The anchor bolt plan, because it gives column positions, bolt details and reactions the foundation engineer needs."
+  ],
+  [
+   "What is a member mark?",
+   "A short code that identifies one fabricated piece, so drawings, shop drawings and delivery lists refer to the same item."
+  ],
+  [
+   "Can I change a door or window opening after drawings are approved?",
+   "Only through a formal revision. Openings affect framing and bracing, so the designer must check the change."
+  ],
+  [
+   "Should an owner hire an independent engineer to review drawings?",
+   "It helps, especially on large or complex projects, and an independent review can catch coordination errors before fabrication."
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "slug": "rolling-shutter-vs-sliding-door-industrial-sheds",
+ "crumb": "Rolling shutter vs sliding door",
+ "title": "Rolling Shutter vs Sliding Door for Industrial Sheds",
+ "desc": "Compare rolling shutters and sliding doors for steel sheds: headroom, side space, wind, sealing, insulation, security, operation and maintenance.",
+ "svc": "service-warehouses",
+ "intro": "Door choice affects how a warehouse or factory works every day. The right door depends on opening size, available space around the opening, wind, sealing needs and how often the door moves.",
+ "sections": [
+  {
+   "h": "What is the main difference between the two?",
+   "answer": "A rolling shutter coils up above the opening, while a sliding door runs sideways on a track along the wall. The first needs headroom, the second needs clear wall length beside the opening.",
+   "body": [
+    "A rolling shutter is made of interlocking slats that wind onto a barrel in a box over the door. A sliding door is a leaf or set of leaves, usually steel sheet or insulated panel, hung from or guided on a track. Both can be manual or motorised."
+   ]
+  },
+  {
+   "h": "When does a rolling shutter suit better?",
+   "answer": "Choose a rolling shutter where side space is limited and the opening is not extremely wide. It keeps the floor and side walls free and is common for loading bays and shop-front style openings.",
+   "body": [
+    "The coil box needs headroom above the opening, and the guides at both sides need a firm fixing to a column, girt or wall frame. Slat shutters are not airtight, so they suit ordinary storage better than cold or dust-sensitive areas unless a sealed type is specified.",
+    [
+     "Needs headroom for the coil and box.",
+     "Good for daily use and security.",
+     "Seals less tightly than an insulated panel door."
+    ]
+   ]
+  },
+  {
+   "h": "When does a sliding door suit better?",
+   "answer": "Choose a sliding door for very wide openings, for insulated or sealed rooms and where wall length is available beside the opening. Panel doors can carry insulation and gaskets.",
+   "body": [
+    "Large sliding doors need a strong track, rollers, a rigid door frame and a clear run-out wall at the side. The door leaf adds load to the opening, so the framing around it must be designed for it. For cold rooms, see our guide on cold room panel thickness, because the door needs to match the room insulation."
+   ]
+  },
+  {
+   "h": "What should you check about wind, fire and sealing?",
+   "answer": "Check that the door and its fixings are designed for the wind pressure at the opening, and that fire or insulation needs are met by a tested product. Never assume a standard door meets those needs.",
+   "body": [
+    "Doors in large openings take wind pressure as the building's other wall elements do. Ask the supplier for wind resistance information and fixing details, and tell the structural designer about door loads and sizes. Fire-rated doors must be a tested assembly, not an ordinary door with extra material added. Our guide on fire safety planning in steel warehouses covers compartment and exit planning.",
+    "Also think about forklift traffic, impact protection, security and how the door can be opened during a power failure."
+   ]
+  },
+  {
+   "h": "What about maintenance?",
+   "answer": "Both types need regular lubrication, inspection of tracks, guides and fixings, and checks of safety devices. Motors, springs and rollers are the usual wear parts.",
+   "body": [
+    "Plan access to the coil box or track for service. Dust and moisture in tracks cause the most operating faults, so keep them clean."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Which door is better for a warehouse loading bay?",
+   "Rolling shutters are common where headroom exists and side space is limited. Where docks need sealing and insulation, insulated panel doors are often used instead; check the loading dock guide."
+  ],
+  [
+   "Can a sliding door be used on a very wide opening?",
+   "Yes, wide openings are a typical reason to choose one, provided the track, door frame and side run-out wall are designed for it."
+  ],
+  [
+   "Does the door change the steel building design?",
+   "Yes. Opening size, door weight, track supports and wind loads affect the framing around the opening, so give door details to the designer early."
+  ],
+  [
+   "Are rolling shutters insulated?",
+   "Standard slat shutters are not airtight or well insulated. Insulated and sealed types exist, but ask for their test information."
+  ]
+ ]
+}
