@@ -1,0 +1,69 @@
+{
+ "slug": "approval-drawings-to-request-before-fabrication",
+ "crumb": "Approval drawings before fabrication",
+ "title": "Approval Drawings to Request Before Steel Fabrication",
+ "desc": "Which drawings and documents a steel building owner should review and sign off before fabrication starts: design basis, loads, anchor bolts, openings.",
+ "svc": "service-consultancy",
+ "intro": "Once steel is cut and welded, changes become costly. Approval drawings are the owner's last cheap chance to catch mistakes in size, loads, openings and scope.",
+ "sections": [
+  {
+   "h": "What are approval drawings?",
+   "answer": "They are the manufacturer's drawings issued for the owner to review and approve before fabrication starts. After approval, fabrication follows them.",
+   "body": [
+    "Approval is not only a signature. It confirms the owner has checked dimensions, openings, scope and design loads, and accepts the drawings as the basis of supply."
+   ]
+  },
+  {
+   "h": "What documents should you request?",
+   "answer": "Ask for a design basis sheet, general arrangement, anchor bolt plan with reactions, frame sections, framing and sheeting plans, and a list of materials and accessories. Each shows something different.",
+   "body": [
+    "The design basis lists codes, load values and material grades. Anchor bolt plan and reactions go to the foundation engineer. General arrangement shows spans, heights and bay spacing. A scope list states what is included and excluded, such as gutters, insulation, doors and skylights.",
+    [
+     "Design basis and loads.",
+     "Anchor bolt plan and reactions.",
+     "Frames, framing plan, sheeting plan.",
+     "Scope and exclusions list."
+    ]
+   ]
+  },
+  {
+   "h": "What should you check in the design basis?",
+   "answer": "Check the codes used, wind speed, seismic data, roof live load, any collateral loads and crane or equipment loads. They must match your site and your use.",
+   "body": [
+    "Wind and seismic values should relate to the site. Our guides on wind loads and seismic zones in Pakistan explain these. Roof loads for solar panels, ducts or sprinkler pipes must be stated at this stage; see the solar panel guide. If an overhead crane is planned, its capacity and runway loads must be listed."
+   ]
+  },
+  {
+   "h": "What should you check on the geometry and openings?",
+   "answer": "Compare span, eave height, roof slope, door and window sizes with your requirement and your equipment dimensions. Mistakes here are the most common and the most expensive.",
+   "body": [
+    "Check clear height under frames, mezzanine positions, ventilators and gutters. Make sure door sizes allow your largest vehicle. If you changed roof type or insulation after design, the designer must re-check the frame."
+   ]
+  },
+  {
+   "h": "How should approval be recorded?",
+   "answer": "Approve in writing with the drawing revision number and keep a copy. Any later change should go through a new revision.",
+   "body": [
+    "Ask the manufacturer to confirm in writing that fabrication follows the approved revision, and keep delivery checks against the same set."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Who should sign approval drawings?",
+   "The owner or the owner's authorised representative, ideally after review by an engineer who understands the design."
+  ],
+  [
+   "Can approval drawings be changed after signing?",
+   "Yes, through a revision, but cost and delivery may change, so most checks should be completed before approval."
+  ],
+  [
+   "Do approval drawings include foundation design?",
+   "Usually they give column reactions and anchor bolt layout. The foundation is designed separately from the site soil report."
+  ],
+  [
+   "What if loads on the drawing do not match my needs?",
+   "Raise it in writing before approving and ask for a corrected revision."
+  ]
+ ]
+}

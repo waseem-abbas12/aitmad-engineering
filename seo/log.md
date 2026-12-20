@@ -55,3 +55,12 @@
 2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/karachi-port-qasim-steel-structures.html
 2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/sialkot-gujranwala-factory-sheds.html
 2026-12-19 | improved (related guides, lastmod) | https://aitmaadengineering.com/locations/sheikhupura-peb-contractor.html
+2026-12-20 | new guide | https://aitmaadengineering.com/guides/noise-control-metal-buildings-factories.html
+2026-12-20 | new guide | https://aitmaadengineering.com/guides/rolling-shutter-vs-sliding-door-industrial-sheds.html
+2026-12-20 | new guide | https://aitmaadengineering.com/guides/how-to-read-peb-drawings.html
+2026-12-20 | new guide | https://aitmaadengineering.com/guides/approval-drawings-to-request-before-fabrication.html
+2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/hattar-sez-factory-construction.html
+2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/fiedmc-m3-allama-iqbal-faisalabad.html
+2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/kala-shah-kaku-m2-warehouses.html
+2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/kot-lakhpat-qie-lahore.html
+2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/sundar-industrial-estate-lahore.html
