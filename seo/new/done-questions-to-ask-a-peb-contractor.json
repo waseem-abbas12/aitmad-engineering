@@ -1,0 +1,70 @@
+{
+ "slug": "questions-to-ask-a-peb-contractor",
+ "crumb": "Questions to ask a PEB contractor",
+ "title": "Questions to Ask a PEB Contractor Before You Sign",
+ "desc": "A practical list of questions to ask a PEB contractor about design codes, scope, steel grades, coatings, foundations, warranties and site responsibilities.",
+ "svc": "service-consultancy",
+ "intro": "Quotations from different contractors are only comparable when the scope and design basis are the same. These questions help an owner find the differences before signing.",
+ "sections": [
+  {
+   "h": "What design questions should you ask?",
+   "answer": "Ask which design codes and loads are used, who prepares and checks the structural design, and whether the design covers wind, seismic, crane and mezzanine loads. Ask to see these in writing.",
+   "body": [
+    "A credible contractor can state the codes and load assumptions behind the design, for example the loads for wind, roof live load and any equipment. Ask who is responsible for the design and whether it is reviewed by a qualified engineer.",
+    [
+     "Which codes and load cases are used?",
+     "Are crane, mezzanine and solar loads included?",
+     "Will you provide design calculations and approval drawings?",
+     "How are future changes handled?"
+    ]
+   ]
+  },
+  {
+   "h": "What should you ask about materials and coatings?",
+   "answer": "Ask for steel grades, sheet thickness and coating specifications, and for mill or test certificates. Written specifications let you compare quotations fairly.",
+   "body": [
+    "Members, purlins, sheeting and fasteners should be listed with grade and thickness. Ask what surface preparation and paint system are used on the primary steel and what the coating on the sheeting is. Our guides on steel grades and corrosion protection explain the terms.",
+    "Ask whether the materials are the same as those in the quotation when delivered, and how substitutions are handled."
+   ]
+  },
+  {
+   "h": "What should the scope and responsibilities cover?",
+   "answer": "The contract should say who builds the foundations, who supplies and installs cladding, doors and insulation, and who handles approvals, crane and site safety. Gaps in scope are the usual source of disputes.",
+   "body": [
+    "Many comparisons go wrong because one quotation includes items another leaves out. Use a checklist to line them up, such as the one in our steel shed quotation checklist.",
+    [
+     "Foundations and anchor bolts: included or not?",
+     "Erection, crane and labour: whose responsibility?",
+     "Insulation, skylights, gutters and doors: in scope?",
+     "Testing, inspection and handover documents."
+    ]
+   ]
+  },
+  {
+   "h": "How do you check experience and support after handover?",
+   "answer": "Ask for relevant completed projects you can visit, references you can call and a clear statement of what is covered after handover. Verify these yourself instead of relying on a brochure.",
+   "body": [
+    "Visit a building that is a few years old and look at the roof, joints and coatings. Ask the owner how the contractor handled problems. A written statement of workmanship and material responsibilities, with duration and exclusions, is better than a verbal promise.",
+    "Finally, ask for a maintenance guide so your team knows what to inspect, as covered in our PEB maintenance checklist."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Should I choose the lowest quotation?",
+   "Only after confirming that scope, steel grades, loads and coatings are equal. A lower figure often reflects a smaller scope or lighter material."
+  ],
+  [
+   "Is a manufacturer different from a broker?",
+   "Yes. A manufacturer controls fabrication and quality, while a broker coordinates others. Ask who actually fabricates and who is responsible for defects."
+  ],
+  [
+   "What documents should I receive at the start?",
+   "Design basis, approval drawings, bill of materials, scope list and contract terms covering schedule and responsibilities."
+  ],
+  [
+   "Can I ask for an independent engineer to review the design?",
+   "Yes. An independent review before fabrication is a sensible check, especially for large or crane-supported buildings."
+  ]
+ ]
+}

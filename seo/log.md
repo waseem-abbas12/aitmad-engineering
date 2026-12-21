@@ -64,3 +64,12 @@
 2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/kala-shah-kaku-m2-warehouses.html
 2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/kot-lakhpat-qie-lahore.html
 2026-12-20 | improved (related guides, lastmod) | https://aitmaadengineering.com/industrial-zones/sundar-industrial-estate-lahore.html
+2026-12-21 | new guide | https://aitmaadengineering.com/guides/mezzanine-vs-second-storey-factories.html
+2026-12-21 | new guide | https://aitmaadengineering.com/guides/questions-to-ask-a-peb-contractor.html
+2026-12-21 | new guide | https://aitmaadengineering.com/guides/site-preparation-before-steel-building-arrives.html
+2026-12-21 | new guide | https://aitmaadengineering.com/guides/steel-building-project-timeline-planning.html
+2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/central-grain-silo-khanewal.html
+2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/comet-sports-clear-span-arena-sialkot.html
+2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/comet-sports-export-warehouse-sialkot.html
+2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/comet-sports-manufacturing-sialkot.html
+2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/crescent-textile-weaving-sheikhupura.html
