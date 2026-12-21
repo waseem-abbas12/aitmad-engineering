@@ -1,0 +1,73 @@
+{
+ "slug": "site-preparation-before-steel-building-arrives",
+ "crumb": "Site preparation before steel arrives",
+ "title": "Site Preparation Before Your Steel Building Arrives",
+ "desc": "What to finish on site before steel delivery: levelling, drainage, access, laydown area, foundations, anchor bolts and survey checks for a PEB project.",
+ "svc": "service-peb",
+ "intro": "Most erection delays start on the ground, not in the factory. A site that is levelled, accessible and surveyed lets the crew start on the day steel arrives.",
+ "sections": [
+  {
+   "h": "What should be ready on site before steel is delivered?",
+   "answer": "The foundations must be cured and checked, the ground around them levelled and drained, and trucks and a crane must be able to reach the building footprint. A clear laydown area for unloading is also needed.",
+   "body": [
+    "Steel members are long and heavy, and they are unloaded in the order they will be erected. If the site is muddy, soft or blocked, trucks cannot get close and members are dragged or lifted twice, which risks damage to paint and straightness.",
+    [
+     "Foundations and pedestals complete, with concrete cured to the strength the foundation engineer specified.",
+     "Anchor bolts in place, clean, and checked against the anchor bolt plan.",
+     "Level, compacted working surface around the building for the crane and trucks.",
+     "Temporary drainage so rain does not turn the area into a pond.",
+     "Site boundary, gate width and overhead obstacles checked for long trailers."
+    ]
+   ]
+  },
+  {
+   "h": "How do you check the foundations and anchor bolts?",
+   "answer": "A surveyor should confirm grid lines, column centres, bolt projection and base level against the anchor bolt plan before erection starts. Any error found at this stage is far cheaper to fix than one found when a column will not fit.",
+   "body": [
+    "Typical checks include the distance between bolt groups in both directions, diagonal measurements to confirm the layout is square, the top level of each pedestal and the projection of each bolt above the concrete. Threads must be clean and protected from concrete splatter.",
+    "Record the measurements and share them with the manufacturer. If a bolt group is out of position, do not bend or heat the bolts to force a fit. Ask the structural designer to approve a corrective detail in writing. Our guide on anchor bolts and foundations for steel sheds explains common mistakes in more detail."
+   ]
+  },
+  {
+   "h": "How should the ground, access and drainage be prepared?",
+   "answer": "The working area should be levelled, compacted and sloped away from foundations, with a firm route for trucks and a crane. Soft or filled ground needs extra attention because it can settle under heavy equipment.",
+   "body": [
+    "A mobile crane puts large concentrated loads on its outriggers. The supplier of the crane can state the ground bearing needed, and the site team should confirm that the prepared surface can provide it, using compaction or temporary mats where necessary.",
+    "Plan drainage early. Water collecting around footings softens the ground and can undermine the pedestals. Keep trenches and cable routes away from crane positions, or cover them securely.",
+    "Where existing buildings, power lines or pipelines are close to the work area, mark them and agree safe distances before the crane arrives."
+   ]
+  },
+  {
+   "h": "What should the laydown area and site team look like?",
+   "answer": "Set aside a flat, drained area near the building where members can be stored off the ground and sorted by mark. The site also needs a named person responsible for receiving and checking deliveries.",
+   "body": [
+    "Timber packers keep steel off the ground so it stays clean and does not collect water. Store sheeting flat and covered, and keep fasteners and accessories in a dry, lockable space.",
+    "On delivery, check each package against the delivery note and the bill of materials, note any damage before signing, and photograph it. The erection crew, the site safety officer and the owner's representative should all know the plan for the first day. Our steel erection site safety checklist covers the safety side of this.",
+    [
+     "Receiving person assigned and delivery notes kept.",
+     "Lifting equipment and certified operators arranged.",
+     "Power and water supply available for the crew.",
+     "Sequence of delivery agreed with the manufacturer."
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "How long before delivery should foundations be finished?",
+   "Concrete needs to reach the strength required by the foundation engineer before frames are loaded onto it. The exact curing time depends on the mix and conditions, so confirm it with the engineer instead of assuming a fixed number of days."
+  ],
+  [
+   "Who is responsible for checking anchor bolt positions?",
+   "Usually the contractor who built the foundations is responsible for placing them correctly, and an independent survey before erection is good practice. Agree this responsibility in the contract."
+  ],
+  [
+   "Can steel be stored directly on the ground?",
+   "It is better not to. Use packers so members stay off the ground, drain water away, and protect painted surfaces from damage and contamination."
+  ],
+  [
+   "Do I need a soil report before preparing the site?",
+   "A geotechnical investigation is the normal basis for foundation design, so it should exist before foundations are built, not just before steel arrives."
+  ]
+ ]
+}

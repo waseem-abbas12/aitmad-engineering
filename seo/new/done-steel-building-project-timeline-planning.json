@@ -1,0 +1,67 @@
+{
+ "slug": "steel-building-project-timeline-planning",
+ "crumb": "Steel building project timeline",
+ "title": "Planning a Steel Building Project Timeline Step by Step",
+ "desc": "The stages of a steel building project from site survey and design to fabrication, erection and handover, and the delays owners can avoid at each stage.",
+ "svc": "service-consultancy",
+ "intro": "A steel building project moves through design, approvals, foundations, fabrication, erection and handover. Knowing the order, and what each stage depends on, helps owners plan realistically.",
+ "sections": [
+  {
+   "h": "What are the main stages of a steel building project?",
+   "answer": "The stages are brief and site survey, design and drawings, approvals, foundation construction, fabrication, delivery, erection, finishing and handover. Several of them can overlap, but some must finish before the next starts.",
+   "body": [
+    "Foundation work can run while the manufacturer is detailing and fabricating, which is one of the time advantages of pre-engineered buildings. However, fabrication cannot start until the design is frozen, and erection cannot start until foundations are cured and checked.",
+    [
+     "Brief, soil investigation and site survey.",
+     "Design, loads and approval drawings.",
+     "Owner and authority approvals.",
+     "Foundations and anchor bolts, in parallel with fabrication.",
+     "Delivery, erection, cladding and finishing.",
+     "Inspection, snagging and handover."
+    ]
+   ]
+  },
+  {
+   "h": "Which decisions must be made early?",
+   "answer": "Building size, clear height, crane or mezzanine loads, door positions, insulation and future expansion must be settled before design is frozen. Changing them later forces redesign of frames and foundations.",
+   "body": [
+    "The most expensive delays come from late changes. A new crane, an extra mezzanine or a taller door changes loads on columns and foundations, and the manufacturer may need to reissue drawings. Write a clear brief and confirm it in writing.",
+    "Ask for the approval drawings and review them with your operations team before signing off. Our guide on approval drawings to request before fabrication lists what to check."
+   ]
+  },
+  {
+   "h": "What commonly delays a project?",
+   "answer": "Late design changes, slow approvals, missing soil data, foundations not ready, poor site access and weather are the usual causes. Most of them can be reduced by planning the dependencies early.",
+   "body": [
+    "Approvals from authorities and utilities can take time that the owner does not control, so start them early. Soil investigation results shape foundation design, so delaying it delays everything after it. During the monsoon, excavation, concrete and crane work may be interrupted, so build some float into the schedule.",
+    "Material delivery should be sequenced with erection so that the crew is not waiting for the next package, and so that storage space on site is not overloaded."
+   ]
+  },
+  {
+   "h": "How do you keep the schedule under control?",
+   "answer": "Agree a written schedule with milestones and responsibilities, hold regular progress meetings and record every change. A single owner's representative who can decide quickly also prevents idle time.",
+   "body": [
+    "Ask the contractor for a programme that shows the critical path and not just a list of dates, and review it against actual progress each week. When something slips, ask what it affects and how it will be recovered.",
+    "An independent engineer or consultant can inspect key stages such as anchor bolts, welding and erection alignment, which prevents rework later. See our welding inspection and fabrication quality checks guide for what to look for."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can foundations and fabrication happen at the same time?",
+   "Yes. Once the design and anchor bolt plan are issued, the foundation crew can work while the manufacturer fabricates, provided the design is not changed afterwards."
+  ],
+  [
+   "Why does the schedule depend on approvals?",
+   "Authorities and sometimes lenders or insurers need to review drawings. Starting submissions early avoids waiting for permission when the site is otherwise ready."
+  ],
+  [
+   "Should I add extra time for weather?",
+   "Yes. Rain can stop excavation, concrete placement and lifting, so a realistic schedule includes allowance for weather in your region and season."
+  ],
+  [
+   "Who should track the schedule on the owner's side?",
+   "One named representative with authority to decide, supported by a consultant if the project is large or complex."
+  ]
+ ]
+}

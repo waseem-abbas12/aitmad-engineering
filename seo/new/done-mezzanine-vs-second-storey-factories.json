@@ -1,0 +1,66 @@
+{
+ "slug": "mezzanine-vs-second-storey-factories",
+ "crumb": "Mezzanine vs second storey",
+ "title": "Mezzanine vs Second Storey for Factories: Key Differences",
+ "desc": "Compare a steel mezzanine floor with a full second storey in a factory: structure, loads, columns, fire, access, expansion and what to ask the designer.",
+ "svc": "service-structural-steel",
+ "intro": "Both options add floor area, but they behave differently in structure, load path and use. This guide explains the main differences so you can brief your designer properly.",
+ "sections": [
+  {
+   "h": "What is the difference between a mezzanine and a second storey?",
+   "answer": "A mezzanine is an intermediate floor built inside an existing building volume, often partly open to the space below. A second storey is a full additional level with its own roof or main structure above it.",
+   "body": [
+    "A mezzanine usually has its own columns and beams inside the shed and may leave part of the floor open. It is often added to use the clear height of a warehouse or factory. A second storey generally spans the whole plan and changes how the building is designed from the start.",
+    "Our guide on mezzanine floor load planning and deck types covers the floor system in more detail."
+   ]
+  },
+  {
+   "h": "How do structure and loads differ?",
+   "answer": "A mezzanine adds floor loads that go down through its own columns to new foundations, while a second storey changes the load path of the whole frame. Both need the live load fixed before design.",
+   "body": [
+    "Floor live load depends on use, such as storage, light assembly or heavy machinery, and it should come from the process, not guesswork. Heavy racking or machines may need special framing and foundations.",
+    "In a pre-engineered shed designed as a single-storey frame, adding a mezzanine usually means independent support, because the main frames were not designed for floor loads. Never hang a floor from existing rafters or columns without a design check.",
+    [
+     "Floor live load and concentrated loads.",
+     "Vibration from machinery or forklifts.",
+     "Foundation for new columns.",
+     "Bracing so the floor does not move sideways."
+    ]
+   ]
+  },
+  {
+   "h": "What about fire, access and services?",
+   "answer": "Both options need stairs, exits and fire protection suited to how the space is used and to local requirements. Floors that hold people or stock may need protection and sprinklers.",
+   "body": [
+    "Check exit distances, stair width, handrails and emergency lighting with the relevant authority and your fire consultant. Steel loses strength in a fire, so ask whether fire protection is needed for the structure. Our guide on fire safety planning in steel warehouses explains the planning questions.",
+    "Allow for lifts or hoists if goods move between levels, and for ducts, cable trays and pipes crossing the floor."
+   ]
+  },
+  {
+   "h": "Which option suits which factory?",
+   "answer": "A mezzanine suits a building that has spare height and needs offices, storage or light production above. A second storey suits a project where the building is planned around two levels from the start.",
+   "body": [
+    "For an existing shed, a mezzanine is usually the practical choice, if the height and floor space allow. For a new project that needs multi-level processes, plan the structure for it early so the frames, foundations and stairs are integrated.",
+    "Whichever you choose, ask the designer to state the design loads on the drawings and to confirm the effect on the existing structure and foundations."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I add a mezzanine to an existing steel shed?",
+   "Often yes, if it is independently supported and the height and foundations allow. A structural engineer must check it."
+  ],
+  [
+   "Does a mezzanine need its own foundations?",
+   "Usually yes. Column loads must go to the ground through foundations designed for them."
+  ],
+  [
+   "Is a second storey cheaper than expanding the plan?",
+   "It depends on land, loads and use, so compare design alternatives with your designer instead of assuming."
+  ],
+  [
+   "Who decides the floor live load?",
+   "The owner states how the floor will be used, and the engineer sets the design load accordingly."
+  ]
+ ]
+}

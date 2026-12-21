@@ -36,10 +36,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Rolling shutter vs sliding doors for sheds | service-warehouses
 - [x] How to read PEB drawings | service-consultancy
 - [x] Approval drawings to request before fabrication | service-consultancy
-- [ ] Site preparation before steel arrives | service-peb
-- [ ] Planning a steel building project timeline | service-consultancy
-- [ ] Questions to ask a PEB contractor | service-consultancy
-- [ ] Mezzanine vs second storey for factories | service-structural-steel
+- [x] Site preparation before steel arrives | service-peb
+- [x] Planning a steel building project timeline | service-consultancy
+- [x] Questions to ask a PEB contractor | service-consultancy
+- [x] Mezzanine vs second storey for factories | service-structural-steel
 - [ ] Anchor bolt misalignment: what to do before erection | service-structural-steel
 - [ ] Condensation under steel roofs: causes and fixes | service-roofing
 - [ ] Deflection and drift limits in steel sheds explained | service-peb
@@ -58,3 +58,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Choosing between single-span and multi-span steel sheds | service-peb
 - [ ] Floor load planning for racking in steel warehouses | service-warehouses
 - [ ] Temporary works and crane lift planning for steel erection | service-structural-steel
+- [ ] Choosing a crane capacity for erecting a steel shed | service-structural-steel
+- [ ] Roof slope selection for steel sheds and rain drainage | service-roofing
+- [ ] Expansion joints in long steel buildings: when are they needed | service-structural-steel
+- [ ] Preparing a brief for a steel building designer | service-consultancy
