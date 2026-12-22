@@ -1,0 +1,78 @@
+{
+ "slug": "geotechnical-report-what-shed-owners-should-ask",
+ "crumb": "Geotechnical Report for Sheds",
+ "title": "Geotechnical Report: What a Shed Owner Should Ask For",
+ "desc": "What a soil investigation report for a steel shed should contain, what owners should check and how it affects foundation design.",
+ "intro": "A foundation can only be as good as the information about the ground. This guide explains what to ask for in a geotechnical report before a steel shed is designed.",
+ "svc": "service-consultancy",
+ "sections": [
+  {
+   "h": "Why does a steel shed need a soil report?",
+   "answer": "The soil decides how much load the foundation can carry and how much it may settle. Without a report, the foundation design is based on assumptions.",
+   "body": [
+    "Steel sheds are light compared with concrete buildings, but wind uplift, crane loads and stored goods still act on the ground. Soft, loose, expansive or filled soils can settle unevenly and distort the frame. A report gives the designer facts about the actual ground."
+   ]
+  },
+  {
+   "h": "What should the report contain?",
+   "answer": "A useful report records borehole locations and depths, soil layers, groundwater level, test results and clear foundation recommendations. It should also identify any hazards on the site.",
+   "body": [
+    [
+     "Site plan with borehole or test pit locations",
+     "Soil layers with depth and description",
+     "Groundwater level and when it was measured",
+     "Field and laboratory test results",
+     "Recommended foundation type and allowable bearing pressure",
+     "Notes on fill, soft layers, aggressive soil or groundwater"
+    ],
+    "Ask who carried out the work, on what date and under which method. The report should be signed by the responsible engineer or laboratory."
+   ]
+  },
+  {
+   "h": "How many boreholes and how deep?",
+   "answer": "The number and depth depend on the building size, loads and variability of the soil, and the geotechnical engineer should set them. A larger site or poor ground needs more investigation.",
+   "body": [
+    "Do not accept a single test for a large site without a reason. Conditions can change across a plot, especially on filled land or near old channels. Depth should reach beyond the layers that the foundation will stress. For tall columns, heavy crane loads or high uplift, discuss the scope with the designer before drilling."
+   ]
+  },
+  {
+   "h": "How does the report affect the foundation design?",
+   "answer": "The designer uses it to select the foundation type, size and depth, and to check settlement and uplift. Changing the ground assumptions later can change the foundation size.",
+   "body": [
+    [
+     "Isolated pad footings where bearing capacity is adequate",
+     "Raft or deeper options where the soil is weak",
+     "Ground improvement or replacement of poor fill",
+     "Protection against aggressive soil or groundwater",
+     "Uplift resistance for wind"
+    ],
+    "Give the report to the designer before the foundation drawings are finalised."
+   ]
+  },
+  {
+   "h": "What should the owner check before accepting it?",
+   "answer": "Check that it covers the actual plot, that recommendations are clear and that any risk is stated in plain language. Ask for clarification of anything vague.",
+   "body": [
+    "Confirm the site address and boundaries match, the test dates are recent and the report states assumptions. If the building footprint or loads change, ask the geotechnical engineer whether the report still applies."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is a soil test needed for every shed?",
+   "It is strongly recommended, and the designer will usually require it, because foundation design depends on actual ground conditions rather than assumptions."
+  ],
+  [
+   "Who should perform the investigation?",
+   "A qualified geotechnical engineer or accredited laboratory, working to a recognised test method and signing the report."
+  ],
+  [
+   "What if the report finds poor soil?",
+   "The designer may specify a different foundation type, ground improvement or replacement of weak layers. The decision should be based on the report and engineering judgment."
+  ],
+  [
+   "Can the report be reused for a nearby plot?",
+   "Not without the geotechnical engineer's confirmation, because soil can vary even over short distances."
+  ]
+ ]
+}
