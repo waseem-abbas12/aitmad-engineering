@@ -1,0 +1,91 @@
+{
+ "slug": "anchor-bolt-misalignment-before-erection",
+ "crumb": "Anchor Bolt Misalignment",
+ "title": "Anchor Bolt Misalignment: What to Do Before Erection",
+ "desc": "How to find and fix misplaced anchor bolts before steel erection: survey checks, base plate options and why on-site bolt bending is unsafe.",
+ "intro": "Anchor bolts that are out of position are one of the most common problems found when steel arrives on site. This guide explains how to check them early and what to do if they are wrong.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "Why do anchor bolts end up out of position?",
+   "answer": "Anchor bolts move because of template errors, concrete pouring disturbance or setting out from the wrong grid line. A small error at the foundation becomes a large problem when a column base plate cannot be bolted down.",
+   "body": [
+    "Bolts are usually set before the concrete is poured, using a steel or timber template. If the template is not fixed firmly, the fresh concrete, vibrators and workers can shift it. Another common cause is surveying from a temporary reference point that was later moved.",
+    [
+     "Template not clamped or tied to the formwork",
+     "Setting out taken from the wrong grid line or from a moved reference",
+     "Bolts displaced during pouring or vibrating",
+     "Drawings revised after the foundation work started"
+    ]
+   ]
+  },
+  {
+   "h": "What should be checked before the steel arrives?",
+   "answer": "Survey every bolt group against the anchor bolt plan before erection starts, and record the result. Check position, projection, level of the concrete and bolt thread condition.",
+   "body": [
+    "The anchor bolt plan from the steel fabricator shows the exact position of each group relative to the building grid. Compare the as-built position of every group, not only a sample. Also check the diagonal between groups, since a frame that is square on paper can be skewed on site.",
+    [
+     "Position of each bolt group on both axes",
+     "Diagonals between groups across the building",
+     "Projection of bolt above concrete and thread length",
+     "Top of concrete level and grout allowance",
+     "Thread condition and protection from damage"
+    ],
+    "Report results to the designer in writing. Finding errors before erection costs far less than finding them while a crane and crew wait on site."
+   ]
+  },
+  {
+   "h": "What are the accepted ways to fix a misplaced bolt?",
+   "answer": "The fix must be approved by the structural designer. Depending on the size of the error, options include enlarging holes in a thicker plate, adding a new base plate detail, or drilling and installing post-installed anchors.",
+   "body": [
+    "The correct remedy depends on how far the bolt is out and how much load it carries. Small errors may be absorbed by slotted holes with plate washers if the designer allows it. Larger errors may need a modified base plate or new anchors designed for the actual loads.",
+    [
+     "Slotted or oversized holes with plate washers, only if the designer approves",
+     "A new base plate with holes in corrected positions",
+     "Post-installed anchors designed for the required tension and shear",
+     "Reconstruction of the pedestal in severe cases"
+    ],
+    "The designer should confirm the load path, edge distances and embedment of any replacement anchor."
+   ]
+  },
+  {
+   "h": "Why should bolts never be bent or heated on site?",
+   "answer": "Bending or heating an anchor bolt changes the steel and can reduce its strength, and it can also damage the surrounding concrete. Only the designer can approve any change to an installed anchor.",
+   "body": [
+    "Cold bending a bolt that sits in hardened concrete can crack the concrete around it. Heating can alter the steel properties and damage the zinc coating if the bolt is galvanized. Both leave the base connection with a strength that nobody has checked.",
+    "If the foundation carries a heavy crane, a tall wall or high uplift from wind, the margin for error is smaller. Treat every correction as an engineering change, not a site adjustment."
+   ]
+  },
+  {
+   "h": "How do you avoid the problem next time?",
+   "answer": "Use a rigid template, survey independently and hand over a signed as-built record before the steel is released for erection.",
+   "body": [
+    "Agree one survey reference between the civil team and the steel supplier. Fix templates to the formwork, check them after the pour and photograph each group before concrete covers it.",
+    [
+     "Rigid template tied to the formwork",
+     "One shared survey reference point",
+     "Check before and after the pour",
+     "Signed as-built record sent to the fabricator"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can a base plate hole simply be made bigger on site?",
+   "Only if the structural designer approves it. Larger holes usually need plate washers and a check of bearing and edge distances, so the decision must come from the designer, not the erection crew."
+  ],
+  [
+   "When should anchor bolts be surveyed?",
+   "Survey them after the concrete is poured and cured enough to mark, and before the steel is delivered or the crane is booked. Early survey leaves time to fix errors without delaying erection."
+  ],
+  [
+   "Can post-installed anchors replace cast-in bolts?",
+   "They can in some cases, but they must be selected and checked by the designer for the actual tension and shear, concrete strength and edge distance, and installed as the manufacturer specifies."
+  ],
+  [
+   "What record should be kept?",
+   "Keep the as-built survey of every bolt group, photographs before pouring, any designer instruction for a correction and the sign-off before erection."
+  ]
+ ]
+}

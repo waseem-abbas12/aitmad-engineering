@@ -1,0 +1,88 @@
+{
+ "slug": "condensation-under-steel-roofs-causes-fixes",
+ "crumb": "Condensation Under Steel Roofs",
+ "title": "Condensation Under Steel Roofs: Causes and Fixes",
+ "desc": "Why water drips from the underside of a metal roof and how insulation, vapour control and ventilation reduce condensation in steel sheds.",
+ "intro": "Dripping from a metal roof is often mistaken for a leak. Condensation is a different problem with a different fix, and it is common in steel sheds.",
+ "svc": "service-roofing",
+ "sections": [
+  {
+   "h": "What causes condensation under a metal roof?",
+   "answer": "Condensation forms when warm, humid air touches a roof sheet that is colder than the dew point of that air. The water vapour turns into droplets on the underside of the sheet.",
+   "body": [
+    "Single skin metal sheets cool quickly at night because they have little thermal mass and no insulation. Moist air inside the building rises, meets the cold sheet and condenses. The droplets then run or drip onto the floor, stock or machines.",
+    [
+     "Cold roof sheet at night or in cool weather",
+     "High humidity inside from people, process or washing",
+     "Unvented fuel heaters or steam sources",
+     "Poor air movement under the roof"
+    ]
+   ]
+  },
+  {
+   "h": "How can you tell condensation from a roof leak?",
+   "answer": "Condensation drips over wide areas, usually in cool or humid conditions, and it can appear without rain. A leak is local and follows rainfall.",
+   "body": [
+    "Look at the timing and pattern. If the dripping starts in the early morning, covers many bays and happens on dry days, condensation is likely. If it happens only after rain and at one spot such as a lap, fastener or flashing, it is more likely a leak.",
+    [
+     "Check the pattern: wide area or single point",
+     "Check timing: rain-linked or morning-linked",
+     "Look for wet insulation or stained purlins",
+     "Inspect laps, fasteners and flashings in daylight"
+    ],
+    "Both can exist together, so inspect the roof as well as the interior."
+   ]
+  },
+  {
+   "h": "Which design measures reduce condensation?",
+   "answer": "Insulation on the underside of the roof, a continuous vapour barrier on the warm side and enough ventilation reduce condensation. Together they keep the metal surface above the dew point and remove moist air.",
+   "body": [
+    "Insulated sandwich panels keep the inner face warm, so moisture is less likely to condense. Where a single skin roof is used, insulation under the sheet needs a sealed vapour barrier with taped joints, because gaps let vapour reach the cold sheet. Ridge vents, louvres or powered extraction remove humid air from the building.",
+    [
+     "Insulation that keeps the surface above the dew point",
+     "Sealed vapour barrier with taped laps on the warm side",
+     "Ridge ventilation and wall louvres",
+     "Extraction at wet processes and at heaters that release moisture"
+    ]
+   ]
+  },
+  {
+   "h": "What can be done in an existing shed?",
+   "answer": "Start by cutting moisture sources and improving ventilation, then add underside insulation or anti-condensation sheeting if needed. Choose the fix after a roof inspection.",
+   "body": [
+    "Move or vent moisture sources first, such as washing areas and gas heaters without flues. Then add vents. If drips continue, an anti-condensation coating or felt on the underside of the sheet can absorb moisture temporarily, but it is not a substitute for insulation. A designer should check the added weight and fixings.",
+    [
+     "Ventilate or relocate moisture sources",
+     "Add ridge and wall ventilation",
+     "Fit underside insulation with a vapour barrier",
+     "Re-inspect after the next cold or humid period"
+    ]
+   ]
+  },
+  {
+   "h": "Why does the building use matter?",
+   "answer": "Cold stores, food plants, dairies and poultry houses produce or hold high humidity, so condensation control must be part of the design from the start.",
+   "body": [
+    "A dry storage warehouse may need only ventilation. A wash-down area or a cold room needs a continuous vapour barrier, sealed penetrations and a specified panel system. Tell the designer how the building will be used, including cleaning methods and heating, before the roof system is chosen."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is condensation the same as a leak?",
+   "No. Condensation forms from moist air on a cold surface and can appear without rain. A leak enters from outside and usually follows rainfall at a specific point."
+  ],
+  [
+   "Does insulation stop condensation completely?",
+   "It reduces the risk by keeping the inner surface warmer, but it works only with a sealed vapour barrier and adequate ventilation. Gaps in either allow moisture to reach cold surfaces."
+  ],
+  [
+   "Will more roof vents help?",
+   "Often yes, because they remove humid air before it condenses. The number and position should be set by the designer according to the building volume and moisture load."
+  ],
+  [
+   "Can condensation damage the structure?",
+   "Repeated wetting can corrode steel, damage insulation and spoil stored goods, so persistent dripping should be investigated rather than ignored."
+  ]
+ ]
+}

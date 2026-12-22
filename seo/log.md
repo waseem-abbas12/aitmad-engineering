@@ -74,3 +74,12 @@
 2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/comet-sports-manufacturing-sialkot.html
 2026-12-21 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/crescent-textile-weaving-sheikhupura.html
 2026-12-21 | backlinks | 0 new targets, outreach/2026-12-21.md, no new mentions
+2026-12-22 | new guide | https://aitmaadengineering.com/guides/anchor-bolt-misalignment-before-erection.html
+2026-12-22 | new guide | https://aitmaadengineering.com/guides/condensation-under-steel-roofs-causes-fixes.html
+2026-12-22 | new guide | https://aitmaadengineering.com/guides/deflection-and-drift-limits-steel-sheds.html
+2026-12-22 | new guide | https://aitmaadengineering.com/guides/geotechnical-report-what-shed-owners-should-ask.html
+2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/engro-chemical-bulk-storage-daharki.html
+2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/everfresh-dairy-free-stall-barn-sahiwal.html
+2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/everfresh-dairy-high-ventilation-shed-sahiwal.html
+2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/falcon-high-bay-logistics-faisalabad.html
+2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/kohinoor-spinning-mill-rawat-islamabad.html
