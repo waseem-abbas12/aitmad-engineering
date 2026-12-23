@@ -1,0 +1,76 @@
+{
+ "slug": "roof-sheet-fastener-types-and-spacing",
+ "crumb": "Roof Sheet Fasteners",
+ "title": "Roof Sheet Fastener Types and Spacing: What to Ask For",
+ "desc": "Self-drilling screws, washers, coatings and spacing on metal roofs: what each does, why edges need more fasteners and what to ask your supplier.",
+ "intro": "Fasteners are small and cheap compared with the roof they hold, yet many leaks and wind damage start at the fastener. This guide explains the common types, what spacing depends on and the questions to ask before the roof is installed.",
+ "svc": "service-roofing",
+ "sections": [
+  {
+   "h": "What types of fasteners are used on metal roofs?",
+   "answer": "Most profiled metal roofs use self-drilling or self-tapping screws with a sealing washer, while standing seam roofs use concealed clips instead of exposed screws. The right choice depends on the sheet, the support and the exposure.",
+   "body": [
+    "Self-drilling screws drill their own hole into the steel purlin and are common on industrial sheds. Self-tapping screws need a pre-drilled hole. Stitching screws join sheet laps to each other. Standing seam systems hold the sheet with clips fixed to the purlins, so there are no screw holes through the sheet face.",
+    [
+     "Self-drilling screws for fixing sheets to steel purlins",
+     "Stitching screws for side and end laps",
+     "Concealed clips for standing seam profiles",
+     "Rivets for flashings and trims, where suitable"
+    ]
+   ]
+  },
+  {
+   "h": "What should you check on the screw and washer?",
+   "answer": "Check the screw length and drill capacity for the purlin thickness, the corrosion coating, and the sealing washer material. A mismatch in any of these can cause leaks, rust or pull-out.",
+   "body": [
+    "The screw must be long enough to pass through the sheet and the purlin with proper thread engagement, and its drill point must be able to cut through the actual purlin thickness. The washer, often a bonded rubber type, seals the hole. Rubber can age in strong sunlight, so ask about its rated life and weather resistance.",
+    [
+     "Length and drill capacity suitable for the purlin thickness",
+     "Corrosion coating suitable for the environment, such as coastal or chemical sites",
+     "Washer material and bonding to a metal backing",
+     "Head colour or cap, if a visual match to the sheet is wanted"
+    ],
+    "In aggressive environments, discuss fastener material with the supplier so that the screws do not corrode before the sheets do."
+   ]
+  },
+  {
+   "h": "How is fastener spacing decided?",
+   "answer": "Spacing depends on wind uplift, purlin spacing and the sheet profile, and the designer or manufacturer specifies it. Edges, corners and ridge zones need more fasteners than the middle of the roof.",
+   "body": [
+    "Wind suction is highest near edges, corners and ridge, so these zones normally need closer fixing than the field of the roof. The manufacturer's data gives the fixing pattern for each profile, and the designer confirms it for the building's wind conditions. Do not let the installer reduce fasteners to save time, because uplift loads rely on every fixing doing its share."
+   ]
+  },
+  {
+   "h": "What installation mistakes cause fastener problems?",
+   "answer": "Over-tightening crushes the washer and under-tightening leaves a gap. Both leak, and screws set at an angle or on the wrong part of the profile weaken the fixing.",
+   "body": [
+    "Rubber washers should be compressed evenly, not squashed out. Screws should be placed in the position the manufacturer shows, typically through the crest or the valley as specified for the profile, and set straight. Ask for a visual check of a sample area and make sure damaged screws are replaced.",
+    [
+     "Over-tightened screws with crushed washers",
+     "Screws not square to the sheet",
+     "Missed purlins or too few fasteners at edges",
+     "Mixed or unsuitable screw types on one roof",
+     "Metal swarf left on the sheet, which can cause rust marks"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "How many screws should a roof sheet have?",
+   "It depends on the profile, purlin spacing and wind loads. Follow the manufacturer's fixing pattern as confirmed by the designer, with more fasteners near edges and corners."
+  ],
+  [
+   "Do all roofs use exposed screws?",
+   "No. Standing seam roofs use concealed clips, so the sheet face has no screw holes, though clip spacing still has to be designed for wind uplift."
+  ],
+  [
+   "Why do roof screws leak after a few years?",
+   "Common causes include washer ageing, over- or under-tightening, movement of the sheet and corrosion. Regular inspection and replacement of faulty fasteners prevents most leaks."
+  ],
+  [
+   "Can I use any screw if it fits?",
+   "No. The screw must suit the purlin thickness, the sheet and the environment. Using the wrong type can cause leaks, rust or pull-out in strong wind."
+  ]
+ ]
+}

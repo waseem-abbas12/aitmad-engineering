@@ -40,14 +40,14 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Planning a steel building project timeline | service-consultancy
 - [x] Questions to ask a PEB contractor | service-consultancy
 - [x] Mezzanine vs second storey for factories | service-structural-steel
-- [ ] Anchor bolt misalignment: what to do before erection | service-structural-steel
-- [ ] Condensation under steel roofs: causes and fixes | service-roofing
-- [ ] Deflection and drift limits in steel sheds explained | service-peb
-- [ ] Geotechnical report: what a shed owner should ask for | service-consultancy
-- [ ] Handover documents for a completed steel building | service-consultancy
-- [ ] Roof walkways and fall protection on metal roofs | service-roofing
-- [ ] Changing roof system after steel design: what must be rechecked | service-consultancy
-- [ ] Roof sheet fastener types and spacing: what to ask for | service-roofing
+- [x] Anchor bolt misalignment: what to do before erection | service-structural-steel
+- [x] Condensation under steel roofs: causes and fixes | service-roofing
+- [x] Deflection and drift limits in steel sheds explained | service-peb
+- [x] Geotechnical report: what a shed owner should ask for | service-consultancy
+- [x] Handover documents for a completed steel building | service-consultancy
+- [x] Roof walkways and fall protection on metal roofs | service-roofing
+- [x] Changing roof system after steel design: what must be rechecked | service-consultancy
+- [x] Roof sheet fastener types and spacing: what to ask for | service-roofing
 - [ ] Crane runway beam deflection and alignment basics | service-structural-steel
 - [ ] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel
 - [ ] Purlin lap and sleeve connections: what they do | service-structural-steel
@@ -62,3 +62,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Roof slope selection for steel sheds and rain drainage | service-roofing
 - [ ] Expansion joints in long steel buildings: when are they needed | service-structural-steel
 - [ ] Preparing a brief for a steel building designer | service-consultancy
+- [ ] Gutter overflow on large steel roofs: causes and checks | service-roofing
+- [ ] Wall cladding fixing details: sheet orientation, laps and trims | service-roofing
+- [ ] Steel column base grouting: purpose and common defects | service-structural-steel
+- [ ] Reading a steel fabricator's bill of materials | service-consultancy

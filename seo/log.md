@@ -84,3 +84,12 @@
 2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/falcon-high-bay-logistics-faisalabad.html
 2026-12-22 | improved (related guides, lastmod) | https://aitmaadengineering.com/projects/kohinoor-spinning-mill-rawat-islamabad.html
 2026-12-22 | backlinks | 1 new target (UAF), outreach/2026-12-22.md, no new mentions
+2026-12-23 | new guide | https://aitmaadengineering.com/guides/handover-documents-completed-steel-building.html
+2026-12-23 | new guide | https://aitmaadengineering.com/guides/roof-walkways-fall-protection-metal-roofs.html
+2026-12-23 | new guide | https://aitmaadengineering.com/guides/changing-roof-system-after-steel-design.html
+2026-12-23 | new guide | https://aitmaadengineering.com/guides/roof-sheet-fastener-types-and-spacing.html
+2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/anchor-bolts-foundations-steel-sheds.html
+2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/factory-shed-heat-ventilation-insulation.html
+2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-roof-leakage-causes-repair.html
+2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-shed-quotation-checklist.html
+2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-structure-corrosion-protection-painting.html
