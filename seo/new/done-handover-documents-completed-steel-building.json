@@ -1,0 +1,81 @@
+{
+ "slug": "handover-documents-completed-steel-building",
+ "crumb": "Handover Documents",
+ "title": "Handover Documents for a Completed Steel Building",
+ "desc": "What an owner should receive when a steel building is finished: as-built drawings, material certificates, inspection records and maintenance guidance.",
+ "intro": "A steel building is not really finished when the last sheet is fixed. The owner also needs a set of records that prove what was built and help with later repairs or expansion. This guide lists the documents worth asking for.",
+ "svc": "service-consultancy",
+ "sections": [
+  {
+   "h": "Why do handover documents matter after a steel building is complete?",
+   "answer": "Handover documents are the owner's record of what was actually built. Without them, later repairs, insurance claims, expansion or resale all become guesswork.",
+   "body": [
+    "Buildings change during construction. A column may be moved, a bay lengthened or a roof sheet changed because of supply. If the drawings in the owner's hands still show the original design, the next engineer must survey and assume. That costs time and can lead to unsafe decisions, for example adding a roof load to members that were never checked for it.",
+    "Ask for the list of handover documents in the contract before work starts, so that supplying them is an agreed deliverable and not a favour at the end."
+   ]
+  },
+  {
+   "h": "Which drawings and design records should the owner receive?",
+   "answer": "The owner should receive as-built drawings, the final approved design drawings and a summary of the design loads used. These show the building as it stands, not as first proposed.",
+   "body": [
+    "As-built drawings record changes made on site. Design records explain the basis the structure was checked against, so a future engineer knows how much spare capacity exists.",
+    [
+     "As-built general arrangement, frame and foundation drawings",
+     "Anchor bolt plan and base plate details as installed",
+     "Final approved fabrication drawings with revision numbers",
+     "Design basis summary: dead, live, wind and seismic loads and the codes used",
+     "Any approved site changes, with the designer's written sign-off"
+    ],
+    "Keep both paper and digital copies. Drawings stored only on a contractor's computer are often unavailable years later."
+   ]
+  },
+  {
+   "h": "What material and inspection records belong in the handover file?",
+   "answer": "Material certificates, welding and bolting inspection records and coating records show that the steel met the specification. They are the evidence behind the drawings.",
+   "body": [
+    "Ask for mill or supplier test certificates for the main structural steel, matched to the grades on the drawings. Request records of weld inspection where it was specified, bolt tightening checks for structural connections and the coating system used, including surface preparation and paint thickness readings where measured.",
+    [
+     "Steel material certificates linked to the grades shown on drawings",
+     "Welding and visual inspection records for main connections",
+     "High-strength bolt grade and tightening records",
+     "Paint or galvanizing specification and any thickness readings",
+     "Roof and wall sheet specification: material, coating and thickness",
+     "Concrete test results and foundation inspection records, if available"
+    ],
+    "If a record was never kept, it is better to know now. The designer can then decide whether a site check is needed."
+   ]
+  },
+  {
+   "h": "What operation and maintenance information should be handed over?",
+   "answer": "The owner should get maintenance guidance, warranty terms in writing and a clear list of load limits. This protects the building from well-meant but harmful changes.",
+   "body": [
+    "Include a simple maintenance plan covering roof and gutter cleaning, fastener and sealant checks and touch-up of damaged coating. Record any limits on hanging loads from the frame, rooftop equipment or mezzanine floors, because owners often add equipment later without realising the frame was not designed for it.",
+    [
+     "Written warranty terms and what they exclude",
+     "Maintenance schedule and inspection intervals",
+     "Allowable roof, floor and hanging loads",
+     "Contact details for the designer and fabricator",
+     "Spare sheets, fasteners and touch-up paint information"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What is the most important handover document for a steel building?",
+   "The as-built drawing set is usually the most useful, because it shows what was actually built. Design load records are a close second, since they tell later engineers how much capacity remains."
+  ],
+  [
+   "Should handover documents be requested before the contract is signed?",
+   "Yes. Listing them in the contract makes them a deliverable. Asking only at the end often leads to incomplete or missing records."
+  ],
+  [
+   "Do I need material certificates if the building looks fine?",
+   "They are worth keeping. Certificates are the proof of steel grade, which matters for insurance, expansion work and any future structural assessment."
+  ],
+  [
+   "Who should keep the handover file?",
+   "The owner should hold a copy, ideally both printed and digital, and store it somewhere that survives staff changes. Do not rely on the contractor to keep it for you."
+  ]
+ ]
+}

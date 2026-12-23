@@ -1,0 +1,72 @@
+{
+ "slug": "roof-walkways-fall-protection-metal-roofs",
+ "crumb": "Roof Walkways and Fall Protection",
+ "title": "Roof Walkways and Fall Protection on Metal Roofs",
+ "desc": "How to plan safe roof access on metal roofs: walkways, fragile skylights, edge protection, anchor points and why sheets are not a safe walking surface.",
+ "intro": "Metal roofs need regular access for cleaning, gutter work and repairs, and falls from roofs are a leading cause of serious injury on industrial sites. This guide explains what to plan at design stage so that people can work on the roof more safely.",
+ "svc": "service-roofing",
+ "sections": [
+  {
+   "h": "Is it safe to walk on a metal roof sheet?",
+   "answer": "No. Roof sheets are designed to carry wind, rain and maintenance loads spread over an area, not concentrated foot loads between purlins. Walking on them without a proper route risks denting, damage and falls.",
+   "body": [
+    "Thin profiled sheets can deform or slip, especially when wet, dusty or coated with condensation or algae. Skylight and translucent sheets are the most dangerous because they can look like the rest of the roof but may not carry a person at all.",
+    "For this reason the safe approach is to provide dedicated routes and fixed protection, and to treat every other part of the roof as not walkable."
+   ]
+  },
+  {
+   "h": "What should a roof walkway include?",
+   "answer": "A walkway is a defined, load-carrying route with a non-slip surface, usually fixed to the purlins or ribs. It should lead from the access point to each area that needs maintenance.",
+   "body": [
+    "Plan the route during design so the supports can be placed on structural members. Typical walkway elements include:",
+    [
+     "A non-slip grating or planked surface fixed through to purlins",
+     "Clear marking so workers stay on the route",
+     "Edge protection where the route passes near an unprotected edge",
+     "Safe links to rooftop equipment, gutters and skylights",
+     "Drainage that does not leave water or debris sitting on the walkway"
+    ],
+    "A walkway added after the roof is complete is possible, but fixings through the sheets must be sealed and positioned on the structural supports, so it is better to design it in."
+   ]
+  },
+  {
+   "h": "How should fragile roof lights and openings be protected?",
+   "answer": "Fragile roof lights and openings should be fitted with guards, guardrails or screens that prevent anyone stepping or falling onto them. Warning signs alone are not enough.",
+   "body": [
+    "Translucent sheets can become brittle with age and sunlight exposure, so a roof light that was safe when new may not remain so. Where a walkway passes near one, protect it with a screen or guard designed for the purpose and mark the location. Openings for smoke vents, ducts or equipment need similar edge protection."
+   ]
+  },
+  {
+   "h": "Where do anchor points and guardrails fit into roof safety?",
+   "answer": "Guardrails protect people without needing a harness, while anchor lines and points protect those who must work near an edge. The structure must be designed to resist the loads from these systems.",
+   "body": [
+    "Collective protection such as a guardrail at the eave is generally preferred over personal harnesses, because it works without depending on each worker's behaviour. Where a harness system is used, anchor devices should meet a recognised standard, such as EN 795 for anchor devices, and be fixed to members checked by the engineer for the load. Fixing an anchor to a thin sheet or an untested purlin is not acceptable.",
+    [
+     "Tell the designer early if regular roof access is expected",
+     "Fix anchors and rails to checked structural members",
+     "Inspect and record the condition of anchors periodically",
+     "Train workers and control who may go onto the roof",
+     "Do not allow roof work in strong wind or on wet surfaces"
+    ]
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I just put planks on the roof sheets as a walkway?",
+   "Loose planks are not a reliable solution, because they can slip and spread the load poorly. A fixed walkway attached to structural members is safer and more durable."
+  ],
+  [
+   "Do skylights count as fragile?",
+   "Many translucent sheets are fragile, especially as they age. Treat every roof light as unable to carry a person unless the manufacturer states otherwise, and protect it accordingly."
+  ],
+  [
+   "Should I plan roof access during design?",
+   "Yes. If you know staff will need to clean gutters or maintain equipment, tell the designer so supports, anchors and ladders can be designed in from the start."
+  ],
+  [
+   "Is a harness enough on its own?",
+   "A harness works only when anchor points are properly designed and every person uses it correctly. Fixed guardrails protect everyone automatically and are generally preferred where practical."
+  ]
+ ]
+}

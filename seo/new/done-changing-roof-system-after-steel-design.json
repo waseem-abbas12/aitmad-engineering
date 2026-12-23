@@ -1,0 +1,71 @@
+{
+ "slug": "changing-roof-system-after-steel-design",
+ "crumb": "Changing Roof System After Design",
+ "title": "Changing the Roof System After Steel Design: What to Recheck",
+ "desc": "Switching roof sheet, insulation or add-ons after the frame is designed changes loads and fixings. See what the designer must recheck first.",
+ "intro": "Owners often want to change the roof after the steel frame has been designed, for example to add insulation, switch to a sandwich panel or fit solar. The frame was sized for the original roof, so a change is a design decision, not a simple substitution.",
+ "svc": "service-consultancy",
+ "sections": [
+  {
+   "h": "Why can a roof change affect the whole steel frame?",
+   "answer": "The roof is part of the load the frame carries. A heavier or differently fixed roof changes the dead load, the purlin spacing and the wind uplift reactions, all of which were assumed in the original design.",
+   "body": [
+    "Purlins, rafters and columns are sized for specific loads. A swap from a single skin sheet to a thicker insulated panel can add weight, change the spacing that the cladding can span and change how wind forces are transferred into the frame. Even a change that looks minor on site can alter the checked capacity.",
+    "Ask the designer to confirm any roof change in writing before ordering material."
+   ]
+  },
+  {
+   "h": "Which checks should the designer repeat?",
+   "answer": "The designer should recheck purlin capacity and spacing, rafter and column loads, wind uplift on fixings and the stability of the frame. The original calculations are the starting point, but they must be updated for the new roof.",
+   "body": [
+    [
+     "Dead load of the new roof system compared with the original allowance",
+     "Purlin size, spacing and the maximum span of the new sheet or panel",
+     "Wind uplift on edges, corners and ridge, and the resulting fixing loads",
+     "Effect on bracing and stability, including any change in roof stiffness",
+     "Foundation loads if column reactions increase",
+     "Drainage and slope, because a new profile may need a different minimum pitch"
+    ],
+    "Only the designer who holds the model and assumptions can reliably do this. A supplier's brochure alone is not a substitute."
+   ]
+  },
+  {
+   "h": "What practical items change with a different roof system?",
+   "answer": "Fastener type and spacing, flashing details, gutters and openings all change with a new roof system. Each needs to be checked against the manufacturer's instructions for that product.",
+   "body": [
+    "Different sheets and panels have different recommended fasteners, lap details and sealing methods, and some profiles need a higher minimum slope. Gutters and downpipes sized for the old roof area may also need review if the new system changes drainage paths or adds rooftop equipment.",
+    [
+     "Manufacturer's fixing and lap instructions for the new product",
+     "Flashings at ridge, eave and wall junctions",
+     "Gutter and downpipe capacity if the drainage layout changes",
+     "Roof lights, vents and penetrations repositioned to fit the new module"
+    ]
+   ]
+  },
+  {
+   "h": "When is a change small enough to skip a full recheck?",
+   "answer": "Very few changes are safe to skip. If the new roof is no heavier, uses the same support spacing and fixing pattern and adds no equipment, the designer may confirm that no change is needed, but this should be recorded.",
+   "body": [
+    "The key point is that the confirmation comes from the designer and is written down. It then becomes part of the handover file, so a future engineer knows the roof on the building matches the checked design."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Can I add insulation under an existing roof without checking the frame?",
+   "Light insulation often adds little load, but the added weight, fixings and any condensation effects should still be reviewed by the designer before work starts."
+  ],
+  [
+   "Does changing roof sheet thickness matter?",
+   "Yes. Thickness affects the span the sheet can safely cover and the weight on purlins, so the designer should confirm the purlin spacing still works."
+  ],
+  [
+   "Who should approve a roof system change?",
+   "The structural designer of the building, ideally in writing. A supplier can advise on the product, but not on how the whole frame responds."
+  ],
+  [
+   "Should I update the drawings after a change?",
+   "Yes. Update the as-built drawings and keep the approval with the handover documents so future work starts from correct information."
+  ]
+ ]
+}
