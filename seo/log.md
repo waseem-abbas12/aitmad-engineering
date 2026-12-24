@@ -102,3 +102,4 @@
 2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html
 2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
 2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/garment-factory-shed-layout-planning.html
+2026-12-24 | backlinks | 2 new targets (LCCI iron & steel committee, Build Pakistan), outreach/2026-12-24.md, no new mentions
