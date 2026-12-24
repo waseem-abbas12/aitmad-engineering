@@ -48,10 +48,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Roof walkways and fall protection on metal roofs | service-roofing
 - [x] Changing roof system after steel design: what must be rechecked | service-consultancy
 - [x] Roof sheet fastener types and spacing: what to ask for | service-roofing
-- [ ] Crane runway beam deflection and alignment basics | service-structural-steel
-- [ ] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel
-- [ ] Purlin lap and sleeve connections: what they do | service-structural-steel
-- [ ] Roof ridge ventilators vs turbine ventilators for sheds | service-factories
+- [x] Crane runway beam deflection and alignment basics | service-structural-steel
+- [x] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel
+- [x] Purlin lap and sleeve connections: what they do | service-structural-steel
+- [x] Roof ridge ventilators vs turbine ventilators for sheds | service-factories
 - [ ] Fire-rated cladding and compartment walls in factories | service-warehouses
 - [ ] Insulated floor and slab details for cold rooms | service-warehouses
 - [ ] Steel shed ridge and eave details that prevent wind-driven rain | service-roofing

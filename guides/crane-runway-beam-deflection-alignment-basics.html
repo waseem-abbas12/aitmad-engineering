@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <title>Crane Runway Beam Deflection and Alignment Basics</title>
+  <meta name="description" content="How crane runway beams are checked for deflection, rail alignment and fatigue, and what to ask your designer before an overhead crane is installed.">
+  <link rel="canonical" href="https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html">
+  <link rel="stylesheet" href="../css/tokens.css?v=4">
+  <link rel="stylesheet" href="../css/base.css?v=8">
+  <link rel="stylesheet" href="../css/components.css?v=8">
+  <link rel="stylesheet" href="../css/pages.css?v=9">
+  <link rel="stylesheet" href="../css/polish.css?v=2">
+  <link rel="stylesheet" href="../css/aura.css?v=8">
+
+  <!-- GSAP 3.12.5 & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Aitmaad Engineering">
+  <meta property="og:title" content="Crane Runway Beam Deflection and Alignment Basics">
+  <meta property="og:description" content="How crane runway beams are checked for deflection, rail alignment and fatigue, and what to ask your designer before an overhead crane is installed.">
+  <meta property="og:url" content="https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html">
+  <meta property="og:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+  <meta property="og:locale" content="en_PK">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Crane Runway Beam Deflection and Alignment Basics">
+  <meta name="twitter:description" content="How crane runway beams are checked for deflection, rail alignment and fatigue, and what to ask your designer before an overhead crane is installed.">
+  <meta name="twitter:image" content="https://aitmaadengineering.com/assets/projects/project-1.webp">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "GeneralContractor",
+        "Organization",
+        "LocalBusiness"
+      ],
+      "@id": "https://aitmaadengineering.com/#business",
+      "name": "Aitmaad Engineering (Pvt.) Ltd.",
+      "alternateName": "اعتماد انجینئرنگ",
+      "url": "https://aitmaadengineering.com",
+      "logo": "https://aitmaadengineering.com/assets/logo.svg",
+      "image": "https://aitmaadengineering.com/assets/projects/project-1.webp",
+      "telephone": "+92-300-4589192",
+      "email": "aitmaadengineering@gmail.com",
+      "foundingDate": "2014",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "First Floor, 102 Park View, Quaid Commercial, Opposite Eiffel Tower, Bahria Town",
+        "addressLocality": "Lahore",
+        "addressRegion": "Punjab",
+        "postalCode": "53720",
+        "addressCountry": "PK"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.3684,
+        "longitude": 74.2122
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html#article",
+      "mainEntityOfPage": "https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html",
+      "headline": "Crane Runway Beam Deflection and Alignment Basics",
+      "description": "How crane runway beams are checked for deflection, rail alignment and fatigue, and what to ask your designer before an overhead crane is installed.",
+      "author": {
+        "@id": "https://aitmaadengineering.com/#business"
+      },
+      "publisher": {
+        "@id": "https://aitmaadengineering.com/#business"
+      },
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "image": "https://aitmaadengineering.com/assets/projects/project-1.webp"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://aitmaadengineering.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://aitmaadengineering.com/guides/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Crane Runway Beams",
+          "item": "https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a crane runway beam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the beam that supports the crane rails along which an overhead crane travels. It is designed for moving wheel loads, repeated cycles and sideways forces."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who sets the deflection limit for a crane runway?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The design code and the crane supplier together. Ask your designer for the limits used and confirm the crane supplier accepts them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add an overhead crane to an existing steel shed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes, but the columns, runway brackets and foundations must be rechecked first and often need strengthening, so involve a structural engineer before ordering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do crane rails wear unevenly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common causes are rails out of level or straightness, excessive span variation, skewed travel and worn wheels. A survey of the track usually finds the cause."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Site Header -->
+  <header class="site-header scrolled" role="banner">
+    <div class="container header-container">
+      <a href="/" class="site-logo" aria-label="Aitmaad Engineering Home">
+        <img src="../assets/logo.svg" alt="Aitmaad Engineering" class="site-logo-img" width="170" height="57" decoding="async">
+      </a>
+
+      <nav class="main-nav" role="navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="../pages/about.html" class="nav-link">About</a></li>
+          <li class="nav-item">
+            <a href="../pages/services.html" class="nav-link">Services</a>
+            <ul class="nav-dropdown">
+              <li><a href="../pages/service-peb.html" class="dropdown-link">Pre-Engineered Buildings (PEB)</a></li>
+              <li><a href="../pages/service-structural-steel.html" class="dropdown-link">Structural Steel Fabrication</a></li>
+              <li><a href="../pages/service-warehouses.html" class="dropdown-link">Warehouses &amp; Cold Storage</a></li>
+              <li><a href="../pages/service-factories.html" class="dropdown-link">Factories &amp; Industrial Sheds</a></li>
+              <li><a href="../pages/service-roofing.html" class="dropdown-link">Roofing, Cladding &amp; Insulation</a></li>
+              <li><a href="../pages/service-consultancy.html" class="dropdown-link">Design &amp; BIM Consultancy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="../pages/projects.html" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="../pages/process.html" class="nav-link">Process</a></li>
+          <li class="nav-item"><a href="../pages/why-aitmaad.html" class="nav-link">Why Aitmaad</a></li>
+          <li class="nav-item"><a href="../pages/contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle-btn" aria-label="Toggle language between English and Urdu">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>اردو</span>
+        </button>
+        <a href="../pages/contact.html" class="btn btn-primary btn-sm"><span>Request a Quote</span></a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" aria-label="Mobile Navigation">
+    <ul class="mobile-menu-links">
+      <li><a href="/" class="mobile-menu-link" data-i18n="nav_home">Home</a></li>
+      <li><a href="../pages/about.html" class="mobile-menu-link" data-i18n="nav_about">About Us</a></li>
+      <li>
+        <a href="../pages/services.html" class="mobile-menu-link" data-i18n="nav_services">Our Services</a>
+        <ul class="mobile-menu-sublinks">
+          <li><a href="../pages/service-peb.html">Pre-Engineered Buildings</a></li>
+          <li><a href="../pages/service-structural-steel.html">Structural Steel Fabrication</a></li>
+          <li><a href="../pages/service-warehouses.html">Warehouses &amp; Cold Storage</a></li>
+          <li><a href="../pages/service-factories.html">Factories &amp; Industrial Sheds</a></li>
+          <li><a href="../pages/service-roofing.html">Roofing &amp; Insulation</a></li>
+          <li><a href="../pages/service-consultancy.html">Design &amp; BIM Consultancy</a></li>
+        </ul>
+      </li>
+      <li><a href="../pages/projects.html" class="mobile-menu-link" data-i18n="nav_projects">Projects</a></li>
+      <li><a href="../pages/process.html" class="mobile-menu-link" data-i18n="nav_process">Process</a></li>
+      <li><a href="../pages/why-aitmaad.html" class="mobile-menu-link" data-i18n="nav_why_aitmaad">Why Aitmaad</a></li>
+      <li><a href="../pages/contact.html" class="mobile-menu-link" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+
+    <div class="mobile-menu-footer">
+      <a href="tel:+923004589192" style="color: var(--copper-300); font-size: 1.1rem; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+        +92 300 4589192
+      </a>
+      <a href="../pages/contact.html" class="btn btn-primary" style="width: 100%;">
+        <span data-i18n="nav_quote_btn">Request a Quote</span>
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner bg-blueprint">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="/">Home</a>
+          <span>/</span>
+          <a href="../pages/services.html">Services</a>
+          <span>/</span>
+          <span class="text-copper-300">Crane Runway Beams</span>
+        </div>
+        <span class="eyebrow" style="color: var(--copper-300);">Engineering Guide</span>
+        <h1 class="text-ivory" style="margin-bottom: 16px;">Crane Runway Beam Deflection and Alignment Basics</h1>
+        <p class="text-steel-light" style="max-width: 720px; font-size: 1.12rem;">A crane runway is not an ordinary beam. It carries moving wheel loads, repeated cycles and sideways forces, and small errors in level or straightness show up as rail wear and noisy operation. This guide explains the checks that matter.</p>
+      </div>
+    </section>
+
+    <section class="section bg-ivory">
+      <div class="container" style="max-width: 960px;">
+        <article style="margin-bottom: 56px;">
+          <h2>Why is a crane runway beam designed differently from a normal beam?</h2>
+          <div class="aeo-answer-box">
+            <p>A runway beam carries moving wheel loads that repeat thousands of times and also push sideways and along the track. It is therefore checked for fatigue, lateral forces and tight deflection limits, not only for strength.</p>
+          </div>
+          <p>A roof purlin sees mostly static load. A runway beam sees the crane&#x27;s own weight, the lifted load, impact from lifting and travelling, and horizontal forces from acceleration and skewing. Because the same wheel passes over the same point again and again, connection details and welds are also checked for fatigue. Design codes for crane supporting structures, such as EN 1993-6 in the Eurocode family, set out these load effects, and your designer should state which code and which crane duty class were used.</p>
+          <ul>
+            <li>Vertical wheel loads, increased for dynamic effects</li>
+            <li>Lateral forces from crane travel and trolley movement</li>
+            <li>Longitudinal braking and buffer forces</li>
+            <li>Fatigue checks on welds, stiffeners and bracket connections</li>
+          </ul>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>How much deflection is acceptable on a crane runway?</h2>
+          <div class="aeo-answer-box">
+            <p>Runway deflection limits are much tighter than for roof members and are set by the crane supplier and the design code. Excess sag makes the crane travel up and down a slope and wears rails and wheels.</p>
+          </div>
+          <p>Vertical deflection under the heaviest wheel load is commonly limited to a small fraction of the span, and horizontal deflection is limited separately to protect rail gauge. Do not assume a single number. Ask the designer for the limits used, the load case they were checked under and whether the crane supplier agreed with them in writing.</p>
+          <ul>
+            <li>Ask for the vertical and horizontal deflection limits used</li>
+            <li>Confirm the limits were agreed with the crane supplier</li>
+            <li>Check that column and bracket deflection under crane loads was included, not only beam sag</li>
+          </ul>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>What alignment tolerances matter on site?</h2>
+          <div class="aeo-answer-box">
+            <p>Rail span, straightness, level and joint gaps matter most, and the crane supplier gives the permitted values for the specific crane. A survey after installation proves the track is within them.</p>
+          </div>
+          <p>Even a well designed runway can misbehave if the rails are installed out of tolerance. The distance between the two rails must match the crane span, each rail must be straight along its length, and the two rails must be at the same level. Rail joints should be tight and well supported so wheels do not hammer across a gap.</p>
+          <ul>
+            <li>Rail span measured at regular intervals</li>
+            <li>Straightness and level along each rail</li>
+            <li>Rail joint gaps and support under joints</li>
+            <li>Rail clip fixing and any pads or elastic bedding specified</li>
+          </ul>
+          <p>Ask for a written survey record before the crane is commissioned, so a problem is found while it can still be corrected.</p>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>What should the owner confirm before ordering a crane?</h2>
+          <div class="aeo-answer-box">
+            <p>Confirm the crane capacity, duty class, wheel loads and span with the structural designer before the building is fabricated. Adding a crane to a finished shed usually needs rechecking or strengthening.</p>
+          </div>
+          <p>The structure must be designed for the crane from the start. Give the designer the rated capacity, the class of duty, the number of lifts per day expected, the wheel loads and spacing from the crane maker and the hook approach distances. If a crane is added later, the columns, brackets and foundations all need review. Our related guide on EOT cranes in industrial sheds covers how a crane changes the building layout.</p>
+        </article>
+        <article style="margin-bottom: 56px;">
+          <h2>Frequently Asked Questions</h2>
+          <h3>What is a crane runway beam?</h3>
+          <p>It is the beam that supports the crane rails along which an overhead crane travels. It is designed for moving wheel loads, repeated cycles and sideways forces.</p>
+          <h3>Who sets the deflection limit for a crane runway?</h3>
+          <p>The design code and the crane supplier together. Ask your designer for the limits used and confirm the crane supplier accepts them.</p>
+          <h3>Can I add an overhead crane to an existing steel shed?</h3>
+          <p>Sometimes, but the columns, runway brackets and foundations must be rechecked first and often need strengthening, so involve a structural engineer before ordering.</p>
+          <h3>Why do crane rails wear unevenly?</h3>
+          <p>Common causes are rails out of level or straightness, excessive span variation, skewed travel and worn wheels. A survey of the track usually finds the cause.</p>
+          <p>Related guides: <a href="eot-crane-industrial-shed-design.html">EOT Crane Industrial Shed Design in Pakistan</a>, <a href="bolted-vs-welded-connections-steel-buildings.html">Bolted vs Welded Connections in Steel Buildings</a>, <a href="anchor-bolts-foundations-steel-sheds.html">Anchor Bolts and Foundations for Steel Sheds Explained</a>.</p>
+          <p>Related: <a href="../pages/service-structural-steel.html">our service page</a>, <a href="index.html">all engineering guides</a> and <a href="../pages/contact.html">request a quotation</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section bg-blueprint" style="text-align: center;">
+      <div class="container" style="max-width: 700px;">
+        <h2 class="text-ivory" style="margin-bottom: 16px;">Get a Quotation for Your Building</h2>
+        <p class="text-steel-light" style="margin-bottom: 32px;">Share your building length, clear span, eave height and crane requirements to request a quotation.</p>
+        <a href="../pages/contact.html" class="btn btn-primary"><span>Request Engineering Estimate</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-blueprint" role="contentinfo">
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <div>© 2026 Aitmaad Engineering (Pvt.) Ltd. All Rights Reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="/">Home</a>
+          <a href="../pages/projects.html">Projects</a>
+          <a href="../pages/contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick Action Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile Bottom Quick Actions">
+    <a href="tel:+923004589192" class="mobile-bar-btn" aria-label="Call Aitmaad Engineering">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 0.7 2.81 2 2 0 0 1-0.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-0.45 12.84 12.84 0 0 0 2.81 0.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/923004589192?text=Hello%20Aitmaad%20Engineering,%20I%20would%20like%20to%20discuss%20a%20PEB%20vs%20RCC%20project." class="mobile-bar-btn" target="_blank" rel="noopener" aria-label="WhatsApp Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="../pages/projects.html" class="mobile-bar-btn" aria-label="View Projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="../pages/contact.html" class="mobile-bar-btn quote-btn" aria-label="Request a Quote">
+      <span>Get Quote</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </nav>
+
+  <a href="https://wa.me/923004589192" class="floating-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.983.541 1.968.828 2.796.828 3.182 0 5.769-2.587 5.769-5.766.001-3.182-2.585-5.781-5.769-5.781zm3.385 8.163c-.145.411-.836.784-1.184.832-.349.05-.79.071-2.285-.547-1.782-.738-2.92-2.56-3.009-2.678-.089-.118-.718-.956-.718-1.82 0-.865.452-1.291.613-1.467.161-.176.353-.22.47-.22.119 0 .237.001.341.006.111.005.259-.042.404.307.149.359.509 1.242.553 1.332.045.09.074.195.015.313-.059.12-.089.194-.176.297-.089.103-.187.23-.267.31-.089.088-.182.184-.078.362.103.178.461.761.99 1.232.68.607 1.254.795 1.432.884.179.088.283.074.388-.045.105-.118.452-.526.572-.705.12-.18.239-.15.401-.09.162.059 1.026.484 1.203.573.177.089.295.133.339.208.045.074.045.43-.1 1.002z"/></svg></a>
+  <button class="back-to-top" id="back-to-top-btn" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg></button>
+  <script type="module" src="../js/main.js?v=11"></script>
+</body>
+</html>

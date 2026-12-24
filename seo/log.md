@@ -93,3 +93,12 @@
 2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-roof-leakage-causes-repair.html
 2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-shed-quotation-checklist.html
 2026-12-23 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-structure-corrosion-protection-painting.html
+2026-12-24 | new guide | https://aitmaadengineering.com/guides/crane-runway-beam-deflection-alignment-basics.html
+2026-12-24 | new guide | https://aitmaadengineering.com/guides/fabric-covered-vs-steel-clad-sports-halls.html
+2026-12-24 | new guide | https://aitmaadengineering.com/guides/purlin-lap-and-sleeve-connections-explained.html
+2026-12-24 | new guide | https://aitmaadengineering.com/guides/ridge-ventilators-vs-turbine-ventilators-sheds.html
+2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/warehouse-clear-span-bay-spacing-eave-height.html
+2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/peb-manufacturer-vs-broker-pakistan.html
+2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/peb-vs-rcc-construction-pakistan.html
+2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
+2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/garment-factory-shed-layout-planning.html

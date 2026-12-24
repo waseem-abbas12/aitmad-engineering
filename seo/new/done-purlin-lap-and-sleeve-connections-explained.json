@@ -1,0 +1,74 @@
+{
+ "slug": "purlin-lap-and-sleeve-connections-explained",
+ "crumb": "Purlin Laps and Sleeves",
+ "title": "Purlin Lap and Sleeve Connections: What They Do",
+ "desc": "How lapped and sleeved purlin connections create continuity over rafters, why it saves steel, and what to check in drawings and on site.",
+ "intro": "Purlins rarely span one bay and stop. In most steel sheds they run across several rafters, joined by overlapping or sleeved connections. This guide explains what those joints do, why they matter and what to check.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "What is a purlin lap or sleeve connection?",
+   "answer": "It is a joint where purlin ends overlap, or are joined by a short sleeve section, over a rafter so the purlin line acts as continuous across supports. Continuity reduces bending in the middle of each span.",
+   "body": [
+    "A simply supported purlin spanning one bay carries more bending than a continuous one spanning several. By lapping the purlin ends over the rafter and bolting them together, or by using a sleeve that clamps the two ends, designers make the line behave as continuous. Cold-formed Z and C purlins are commonly used this way. Our guide on purlins and girts explains the basic members.",
+    [
+     "Lapped Z purlins nest one inside the other over the support",
+     "Sleeved connections use a short matching section bolted through both ends",
+     "Both aim to carry moment across the rafter"
+    ]
+   ]
+  },
+  {
+   "h": "Why does continuity save steel and improve performance?",
+   "answer": "Continuity spreads bending across supports and midspan, so lighter sections can span the same distance with less deflection. The saving only exists if the joint is built as designed.",
+   "body": [
+    "The purlin designer assumes a certain lap length and bolt group. If the lap is shorter, the bolts are fewer or the holes are oversized, the joint will not carry the assumed moment and the purlin can deflect or twist more than expected. That is why lap length and bolt details are shown on the framing drawings and why they should be checked on site.",
+    [
+     "Lap length as drawn",
+     "Number, size and grade of bolts",
+     "Hole sizes and any slotting allowed",
+     "Condition of the galvanised coating after drilling"
+    ]
+   ]
+  },
+  {
+   "h": "What problems appear on site?",
+   "answer": "Common problems are short laps, missing bolts, wrongly nested purlins and purlins not seated flat on the cleat. Each can reduce capacity and cause roof sheet misalignment.",
+   "body": [
+    "Purlin lines are usually installed quickly at height, so errors are easy to make. Z purlins are nested in alternating directions in some systems, so a run installed the wrong way can make the lap impossible to assemble properly. Bolts left loose or omitted weaken the joint. Cleats that are twisted or purlins that sit proud of one another will also make the roof sheets lie unevenly.",
+    [
+     "Check lap length against the drawing before sheeting starts",
+     "Check all bolts are installed and tightened",
+     "Check purlin alignment with a string line",
+     "Note any field-cut or field-drilled holes and their treatment"
+    ],
+    "A short inspection before the roof sheets cover the purlins is far cheaper than finding a problem afterwards."
+   ]
+  },
+  {
+   "h": "What should the owner ask the contractor?",
+   "answer": "Ask for the purlin layout drawing with lap lengths and bolt details, the connection calculation basis and a site inspection record before sheeting. These documents show the joint was designed and checked.",
+   "body": [
+    "Request the purlin schedule, the load assumptions and a sign-off for the purlin installation stage. Our guide on how to read PEB drawings helps you find these items on a drawing set."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What is a sleeve connection on a purlin?",
+   "It is a short section that clamps the ends of two purlins together over a support so the line behaves as continuous."
+  ],
+  [
+   "How long should a purlin lap be?",
+   "The length is set by the purlin designer or system supplier for the section and loading, and shown on the drawings. Do not shorten it on site."
+  ],
+  [
+   "Can purlins be cut and spliced on site?",
+   "Only as the designer approves, with the connection detail, bolt grade and coating repair specified in advance."
+  ],
+  [
+   "Why do purlins deflect more than expected?",
+   "Common causes are short laps, missing bolts, wrong section size or overloading from added equipment on the roof."
+  ]
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "fabric-covered-vs-steel-clad-sports-halls",
+ "crumb": "Sports Hall Structures",
+ "title": "Fabric-Covered vs Steel-Clad Sports Halls: Structure",
+ "desc": "Structural differences between tensioned-fabric and steel-clad sports halls: loads, frames, durability, acoustics and maintenance, explained for owners.",
+ "intro": "Sports halls can be covered with tensioned fabric membranes or with metal cladding on a steel frame. They look different, but the real differences are in loads, frame behaviour, durability and upkeep. This guide compares them in plain terms.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "What is the main structural difference between the two?",
+   "answer": "A fabric roof is a lightweight membrane that works in tension and transfers load to a supporting frame or cables, while a steel-clad roof is a stiffer system of sheets on purlins. The two behave very differently under wind and rain.",
+   "body": [
+    "Steel cladding on purlins is a familiar system: sheets span between purlins, purlins span between rafters and the frame carries the load to the foundations. A tensioned fabric roof is far lighter, but it relies on correct pre-tension and a frame or cable system shaped to keep the membrane taut. Slack fabric flutters in wind and can collect water, so the geometry is part of the structural design.",
+    [
+     "Steel-clad: sheets, purlins and rafters carry load by bending",
+     "Fabric: membrane carries load in tension and needs correct shape",
+     "Fabric roofs are lighter, so foundation loads from gravity can be smaller",
+     "Uplift from wind still needs careful anchoring in both cases"
+    ]
+   ]
+  },
+  {
+   "h": "How do wind and rain loads affect each option?",
+   "answer": "Both must be designed for local wind load, but fabric membranes are more sensitive to flutter and ponding, and metal roofs are more sensitive to fastener and lap quality. Ask the designer which wind data was used.",
+   "body": [
+    "Wind creates suction on the roof and pressure on the walls. A metal roof resists it through fasteners and purlin spacing, as covered in our guide on roof sheet fasteners. A fabric roof resists it through tension and edge anchorage. Water must also leave the roof: fabric needs enough slope or curvature to avoid ponding, and metal needs sound laps, flashings and gutters.",
+    [
+     "Ask for the design wind speed and the code used",
+     "Ask how ponding is avoided on fabric surfaces",
+     "Check edge anchorage details for uplift"
+    ]
+   ]
+  },
+  {
+   "h": "How do durability, acoustics and comfort compare?",
+   "answer": "Steel cladding is generally more robust against impact and fire exposure and can be insulated for heat and sound. Fabric membranes vary by material and need an inspection and replacement plan.",
+   "body": [
+    "Sports use means balls, hanging equipment and sometimes crowds. Steel sheets can be selected with a suitable thickness and protected below with liners where impact is likely. Insulated panels can reduce heat and noise. Membranes can let in daylight, which suits some halls, but heat, glare and sound reverberation must be checked. For any membrane, ask the supplier about material life, fire performance data, repair methods and warranty terms in writing.",
+    [
+     "Impact resistance of wall and roof surfaces",
+     "Thermal and acoustic performance of the build-up",
+     "Fire performance data for the chosen material",
+     "Expected membrane or coating life and who maintains it"
+    ]
+   ]
+  },
+  {
+   "h": "Which should an owner choose?",
+   "answer": "Choose by span, budget over the whole life of the building, comfort needs and maintenance capacity rather than appearance alone. A structural designer should compare both against your brief.",
+   "body": [
+    "Long clear spans for indoor courts favour a well braced steel portal frame or truss, as discussed in our guide on portal frames versus trusses. Fabric can suit shaded outdoor courts or lightweight cover where insulation is not needed. Whichever you pick, require stamped design drawings, the wind data used and a maintenance plan."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Is a fabric sports hall cheaper to maintain than a steel one?",
+   "Not necessarily. Fabric needs periodic inspection, re-tensioning and eventual replacement, while steel needs coating care and sealant checks. Compare life-cycle upkeep, not only first installation."
+  ],
+  [
+   "Can a tensioned fabric roof be insulated?",
+   "Special multi-layer systems exist, but a plain single membrane gives little thermal insulation. Ask the supplier for tested build-up data."
+  ],
+  [
+   "Which handles wind better?",
+   "Both can be designed for local wind if the designer uses proper data. The risk points differ: fabric flutter and anchorage versus fastener and lap quality on metal."
+  ],
+  [
+   "Do I need a structural engineer for either option?",
+   "Yes. Roof geometry, anchorage and foundations depend on loads that must be calculated for the site."
+  ]
+ ]
+}
