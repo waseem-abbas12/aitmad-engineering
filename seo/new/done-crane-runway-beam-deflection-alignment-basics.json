@@ -1,0 +1,74 @@
+{
+ "slug": "crane-runway-beam-deflection-alignment-basics",
+ "crumb": "Crane Runway Beams",
+ "title": "Crane Runway Beam Deflection and Alignment Basics",
+ "desc": "How crane runway beams are checked for deflection, rail alignment and fatigue, and what to ask your designer before an overhead crane is installed.",
+ "intro": "A crane runway is not an ordinary beam. It carries moving wheel loads, repeated cycles and sideways forces, and small errors in level or straightness show up as rail wear and noisy operation. This guide explains the checks that matter.",
+ "svc": "service-structural-steel",
+ "sections": [
+  {
+   "h": "Why is a crane runway beam designed differently from a normal beam?",
+   "answer": "A runway beam carries moving wheel loads that repeat thousands of times and also push sideways and along the track. It is therefore checked for fatigue, lateral forces and tight deflection limits, not only for strength.",
+   "body": [
+    "A roof purlin sees mostly static load. A runway beam sees the crane's own weight, the lifted load, impact from lifting and travelling, and horizontal forces from acceleration and skewing. Because the same wheel passes over the same point again and again, connection details and welds are also checked for fatigue. Design codes for crane supporting structures, such as EN 1993-6 in the Eurocode family, set out these load effects, and your designer should state which code and which crane duty class were used.",
+    [
+     "Vertical wheel loads, increased for dynamic effects",
+     "Lateral forces from crane travel and trolley movement",
+     "Longitudinal braking and buffer forces",
+     "Fatigue checks on welds, stiffeners and bracket connections"
+    ]
+   ]
+  },
+  {
+   "h": "How much deflection is acceptable on a crane runway?",
+   "answer": "Runway deflection limits are much tighter than for roof members and are set by the crane supplier and the design code. Excess sag makes the crane travel up and down a slope and wears rails and wheels.",
+   "body": [
+    "Vertical deflection under the heaviest wheel load is commonly limited to a small fraction of the span, and horizontal deflection is limited separately to protect rail gauge. Do not assume a single number. Ask the designer for the limits used, the load case they were checked under and whether the crane supplier agreed with them in writing.",
+    [
+     "Ask for the vertical and horizontal deflection limits used",
+     "Confirm the limits were agreed with the crane supplier",
+     "Check that column and bracket deflection under crane loads was included, not only beam sag"
+    ]
+   ]
+  },
+  {
+   "h": "What alignment tolerances matter on site?",
+   "answer": "Rail span, straightness, level and joint gaps matter most, and the crane supplier gives the permitted values for the specific crane. A survey after installation proves the track is within them.",
+   "body": [
+    "Even a well designed runway can misbehave if the rails are installed out of tolerance. The distance between the two rails must match the crane span, each rail must be straight along its length, and the two rails must be at the same level. Rail joints should be tight and well supported so wheels do not hammer across a gap.",
+    [
+     "Rail span measured at regular intervals",
+     "Straightness and level along each rail",
+     "Rail joint gaps and support under joints",
+     "Rail clip fixing and any pads or elastic bedding specified"
+    ],
+    "Ask for a written survey record before the crane is commissioned, so a problem is found while it can still be corrected."
+   ]
+  },
+  {
+   "h": "What should the owner confirm before ordering a crane?",
+   "answer": "Confirm the crane capacity, duty class, wheel loads and span with the structural designer before the building is fabricated. Adding a crane to a finished shed usually needs rechecking or strengthening.",
+   "body": [
+    "The structure must be designed for the crane from the start. Give the designer the rated capacity, the class of duty, the number of lifts per day expected, the wheel loads and spacing from the crane maker and the hook approach distances. If a crane is added later, the columns, brackets and foundations all need review. Our related guide on EOT cranes in industrial sheds covers how a crane changes the building layout."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "What is a crane runway beam?",
+   "It is the beam that supports the crane rails along which an overhead crane travels. It is designed for moving wheel loads, repeated cycles and sideways forces."
+  ],
+  [
+   "Who sets the deflection limit for a crane runway?",
+   "The design code and the crane supplier together. Ask your designer for the limits used and confirm the crane supplier accepts them."
+  ],
+  [
+   "Can I add an overhead crane to an existing steel shed?",
+   "Sometimes, but the columns, runway brackets and foundations must be rechecked first and often need strengthening, so involve a structural engineer before ordering."
+  ],
+  [
+   "Why do crane rails wear unevenly?",
+   "Common causes are rails out of level or straightness, excessive span variation, skewed travel and worn wheels. A survey of the track usually finds the cause."
+  ]
+ ]
+}

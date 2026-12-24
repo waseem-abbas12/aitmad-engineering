@@ -1,0 +1,72 @@
+{
+ "slug": "ridge-ventilators-vs-turbine-ventilators-sheds",
+ "crumb": "Ridge vs Turbine Ventilators",
+ "title": "Ridge Ventilators vs Turbine Ventilators for Sheds",
+ "desc": "How ridge ventilators and wind-driven turbine ventilators work, where each suits a factory shed, and what to check on airflow, rain and sizing.",
+ "intro": "Hot air collects under a steel roof, and roof ventilators are a common way to let it out. Ridge ventilators and turbine ventilators work differently and suit different sheds. This guide compares them without exaggerated claims.",
+ "svc": "service-factories",
+ "sections": [
+  {
+   "h": "How do ridge ventilators and turbine ventilators work?",
+   "answer": "A ridge ventilator is a continuous opening along the roof peak that lets warm air rise out by buoyancy and wind suction, while a turbine ventilator is a rotating head that is spun by wind to draw air out. Both need replacement air to enter lower down.",
+   "body": [
+    "Warm air rises. A ridge vent gives it a long, unobstructed exit along the top of the building, and wind passing over the roof helps pull air out. A turbine vent sits on a round neck and spins in the wind, drawing air from the neck. Neither type moves air if there are no inlets, so wall louvres, doors or eave openings must supply fresh air. Our guide on factory shed heat, ventilation and insulation covers the wider system.",
+    [
+     "Ridge vent: continuous slot, no moving parts, serves a long roof",
+     "Turbine vent: individual heads, spins with wind, spaced along the roof",
+     "Inlets at low level are essential for either to work"
+    ]
+   ]
+  },
+  {
+   "h": "When does each type suit a shed?",
+   "answer": "Ridge ventilators suit long, double-pitched sheds with heat or fumes to release, and turbine ventilators suit smaller roofs or retrofits where wind is dependable. The process inside the building also matters.",
+   "body": [
+    "A ridge opening is part of the roof design, so it is easiest to include when the building is first designed. It gives a lot of open area without moving parts. Turbines are easy to add to an existing roof, but their output depends on wind and on how many are installed. For heavy heat, dust or fume loads, natural ventilation may not be enough and mechanical extraction may be needed, as in our guide on dust and fume extraction.",
+    [
+     "New sheds with long ridges: ridge ventilator is natural fit",
+     "Existing roofs needing a quick add-on: turbine ventilators",
+     "Heat and fumes from machinery: consider mechanical extraction"
+    ]
+   ]
+  },
+  {
+   "h": "What should you check on rain, birds and maintenance?",
+   "answer": "Check rain protection, bird screens, bearings on turbines and sealing at the roof curb. A vent that leaks or fails is a nuisance, so ask how each is weatherproofed and serviced.",
+   "body": [
+    "A ridge vent usually has a cap or hood above the slot to keep rain out, and an insect or bird mesh. Check that the cap overlaps the opening properly and that the flashing is sealed. Turbines have bearings that need inspection, and the neck must be sealed to the sheet profile to avoid leaks. Fire and smoke behaviour should also be discussed with the designer for the building type.",
+    [
+     "Cap or hood overlap and flashing detail",
+     "Mesh against birds and insects",
+     "Turbine bearing type and service interval",
+     "Sealing at the curb or neck"
+    ]
+   ]
+  },
+  {
+   "h": "How should ventilator size be decided?",
+   "answer": "Size by the heat load, the air change rate needed and the inlet area available, not by a rule of thumb on the number of units. A designer can calculate this from your process.",
+   "body": [
+    "Give the designer the building volume, the heat sources, the occupancy and the working hours. They can estimate required airflow and compare it with the free area of the ridge slot or the rated output of turbines, using the manufacturer's data and the local climate."
+   ]
+  }
+ ],
+ "faqs": [
+  [
+   "Do turbine ventilators work without wind?",
+   "Their rotation depends on wind, though warm air rising can still pass through the neck. Output is lower on still days, so ask the manufacturer for rated data."
+  ],
+  [
+   "Is a ridge ventilator better than turbines?",
+   "Neither is better in every case. Ridge vents suit long new roofs, while turbines suit retrofits, and both need low-level air inlets."
+  ],
+  [
+   "Can ventilators leak when it rains?",
+   "Poorly sealed or poorly flashed ones can. Check the cap design, flashing and sealing details before installation."
+  ],
+  [
+   "Do ventilators replace insulation?",
+   "No. Ventilation removes warm air, and insulation reduces heat entering through the roof. Many sheds use both."
+  ]
+ ]
+}
