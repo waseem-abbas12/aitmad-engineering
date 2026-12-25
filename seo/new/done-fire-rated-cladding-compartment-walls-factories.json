@@ -1,0 +1,59 @@
+{
+ "slug": "fire-rated-cladding-compartment-walls-factories",
+ "crumb": "Fire-Rated Cladding",
+ "title": "Fire-Rated Cladding and Compartment Walls in Factories",
+ "desc": "How fire-rated wall cladding and compartment walls limit fire spread in factories: ratings, panel cores, joints, openings and what to ask for.",
+ "intro": "A factory fire spreads through walls, roof voids and openings long before the steel frame fails. Fire-rated cladding and compartment walls divide a building into smaller fire zones. This guide explains what the ratings mean and what to check before approving a wall system.",
+ "svc": "service-warehouses",
+ "sections": [
+  {
+   "h": "What is a fire compartment wall in a steel factory?",
+   "answer": "A compartment wall is a wall tested and rated to hold back fire, heat and smoke for a stated time between two parts of a building. It is a tested assembly, not just a thick sheet.",
+   "body": [
+    "Fire resistance is a property of a complete assembly: the panel or board, its fixings, the joints, the supporting steel and any penetrations. Tests such as EN 1363 or ISO 834 heat one side of a sample wall along a standard time-temperature curve and record how long it keeps its integrity and insulation. Results are reported as classes such as EI 60 or EI 120, where E is integrity, I is insulation and the number is minutes under EN 13501-2.",
+    "A plain steel sheet has almost no insulation value in a fire. The core, the fixing details and the way the wall is held to the frame decide the rating. Our guide on fire safety planning in steel warehouses explains where compartment walls fit in the wider plan."
+   ]
+  },
+  {
+   "h": "Which wall materials are used for fire-rated cladding?",
+   "answer": "Common choices are mineral wool sandwich panels, masonry or concrete block walls and boarded steel-stud systems. Each has a tested rating only for its tested build-up.",
+   "body": [
+    "Mineral (rock) wool core sandwich panels are non-combustible and are widely used where a rated wall is needed. Foam cores such as PUF, PIR and EPS behave differently in fire, which is why the core must be matched to the risk. Masonry and concrete walls give high ratings but add weight to foundations and need lateral support from the steel frame.",
+    [
+     "Mineral wool panels: tested systems with stated minutes of resistance",
+     "Block or concrete walls: durable, heavy, need ties to the frame",
+     "Fire boards on steel studs: flexible for internal compartments",
+     "Foam-core panels: fine for general cladding, check the core for rated walls"
+    ],
+    "Our guide on sandwich panel cores compares these cores in more detail."
+   ]
+  },
+  {
+   "h": "Where do fire-rated walls usually fail?",
+   "answer": "They usually fail at joints, openings and penetrations rather than in the middle of the panel. A good wall with a poor door or an open cable gap loses its rating.",
+   "body": [
+    "A rated wall depends on every hole being treated. Doors, shutters, ducts, cable trays and pipes crossing the wall need fire-rated doors, dampers or sealed penetrations tested for the same period. Where the wall meets the roof sheeting, the gap above must be closed so fire does not travel through the roof void.",
+    [
+     "Gaps at the wall top, below roof sheets and at the eave",
+     "Unsealed cable and pipe penetrations",
+     "Doors or shutters with a lower rating than the wall",
+     "Fixings or trims that differ from the tested system"
+    ]
+   ]
+  },
+  {
+   "h": "How should a steel frame support a fire wall?",
+   "answer": "The frame must carry the wall without being pulled over if one side of the building burns and collapses. Designers detail this early, so it should be agreed before fabrication.",
+   "body": [
+    "If a roof on one side of a fire wall collapses, the wall can be pulled by the falling structure. Designers consider the wall's stability, its connection to columns and whether the steel next to the wall needs fire protection. These points belong in the approved drawings, not as a site improvisation. Ask the designer to state the required rating, the tested system and who is responsible for the penetration details.",
+    "Check the local authority or fire code requirements for your building use and size. Requirements vary with occupancy and storage type, and an engineer should confirm what applies."
+   ]
+  }
+ ],
+ "faqs": [
+  ["What does EI 60 mean on a fire wall?", "EI 60 means a tested wall assembly kept both its integrity (E) and its insulation (I) for 60 minutes in a standard fire test under EN 13501-2. It applies only to the tested build-up."],
+  ["Is a sandwich panel wall automatically fire rated?", "No. Only panels with a tested system and the right core, fixings and joints carry a rating. Check the test report for the exact build-up before using it as a compartment wall."],
+  ["Do doors in a fire wall need a rating too?", "Yes. Doors, shutters and dampers in a rated wall should be rated for at least the same period, or the opening becomes the weak point of the compartment."],
+  ["Who decides the required fire rating?", "The fire code and local authority requirements for the occupancy decide it, and a qualified designer or fire engineer should confirm it before drawings are approved."]
+ ]
+}

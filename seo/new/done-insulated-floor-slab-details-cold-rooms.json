@@ -1,0 +1,59 @@
+{
+ "slug": "insulated-floor-slab-details-cold-rooms",
+ "crumb": "Cold Room Floor Slabs",
+ "title": "Insulated Floor and Slab Details for Cold Rooms",
+ "desc": "How a cold room floor is built: insulation layers, vapour barrier, slab, frost heave risk in freezers and the details to confirm before casting.",
+ "intro": "A cold room floor is a layered system, not just a slab. If it is built wrongly, heat leaks in, moisture collects and a freezer floor can lift. This guide explains the layers and the details to confirm before concrete is poured.",
+ "svc": "service-warehouses",
+ "sections": [
+  {
+   "h": "What layers make up an insulated cold room floor?",
+   "answer": "A typical build-up has a compacted base, a damp-proof membrane, rigid insulation, a vapour control layer and a structural slab. The order and the details at the edges matter as much as the thickness.",
+   "body": [
+    "From the ground upward, a common arrangement is compacted sub-base, blinding, a damp-proof membrane, load-bearing rigid insulation, a separating layer and a reinforced concrete slab with a finish suited to forklifts and washdown. The insulation must carry the slab and the traffic load without crushing, so its compressive strength is chosen for the design loads.",
+    [
+     "Compacted base and blinding",
+     "Damp-proof membrane against ground moisture",
+     "Load-bearing rigid insulation boards",
+     "Vapour control layer and separating layer",
+     "Reinforced slab with a suitable surface"
+    ],
+    "Our guide on cold room panel thickness covers the walls and roof of the same room."
+   ]
+  },
+  {
+   "h": "Why do freezer floors need extra protection against frost heave?",
+   "answer": "Below freezing, ground moisture under the slab can freeze and expand, lifting and cracking the floor. Freezer rooms therefore often need underfloor heating or ventilation, chosen by the designer.",
+   "body": [
+    "Frost heave happens when the soil under a freezer slowly cools below freezing and water in it turns to ice. The expansion can raise the floor, crack the slab and distort walls and racking. Common protective measures are an underfloor heating system, an air-ducted void under the slab, or a raised insulated floor over a ventilated space.",
+    "Chilled rooms that stay above zero are usually less exposed to this problem, but still need insulation and a vapour barrier. The refrigeration designer and the structural engineer should agree the method together, because the ground conditions in the geotechnical report affect the choice."
+   ]
+  },
+  {
+   "h": "How do vapour barriers and joints affect performance?",
+   "answer": "Warm moist air moves toward cold surfaces, so the vapour barrier must be continuous and sealed. Gaps and poor joints let moisture into the insulation, which loses its value.",
+   "body": [
+    "Wet insulation conducts heat much better than dry insulation. The vapour layer is lapped and sealed at joints and turned up at the walls, and the junction between floor insulation and wall panels is detailed so there is no thermal bridge. Slab joints, drains and penetrations need the same care.",
+    [
+     "Continuous sealed vapour layer, turned up at edges",
+     "Insulation joints staggered, tightly fitted",
+     "Wall panel to floor junction detailed for no thermal bridge",
+     "Drains and penetrations sealed through the layers"
+    ]
+   ]
+  },
+  {
+   "h": "What should an owner confirm before the slab is cast?",
+   "answer": "Confirm the layer drawing, the insulation compressive strength, the frost protection method and the junction details before casting. Once the slab is poured, these cannot be fixed cheaply.",
+   "body": [
+    "Ask for a floor section drawing showing every layer, its material and its thickness, and for the load assumptions used for racking and forklifts. Ask who is responsible for the vapour layer inspection before concrete covers it. Check that the floor finish suits the temperature and the cleaning method. Our guide on warehouse flooring options explains power-floated, VDF and epoxy finishes in ordinary warehouses."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Does every cold room need underfloor heating?", "No. Freezer rooms that hold temperatures well below zero are the main concern for frost heave, while chilled rooms above freezing usually do not, depending on ground conditions and the designer's assessment."],
+  ["Why is the vapour barrier so important in a cold room floor?", "Moist air moves toward the cold side. If it enters the insulation, the insulation becomes wet, conducts more heat and can degrade, raising running costs and risking floor damage."],
+  ["Can the insulation under a slab be any foam board?", "No. It must have enough compressive strength for the slab, racking and forklift loads and suit the temperature, so the type and grade should be specified by the designer."],
+  ["Can a cold room floor be repaired after casting?", "Repairs are difficult and disruptive because the layers are buried. It is far better to confirm the details and inspect the vapour layer before concrete is placed."]
+ ]
+}

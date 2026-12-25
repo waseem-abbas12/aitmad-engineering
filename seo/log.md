@@ -103,3 +103,12 @@
 2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/sandwich-panel-vs-single-skin-roofing.html
 2026-12-24 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/garment-factory-shed-layout-planning.html
 2026-12-24 | backlinks | 2 new targets (LCCI iron & steel committee, Build Pakistan), outreach/2026-12-24.md, no new mentions
+2026-12-25 | new guide | https://aitmaadengineering.com/guides/fire-rated-cladding-compartment-walls-factories.html
+2026-12-25 | new guide | https://aitmaadengineering.com/guides/insulated-floor-slab-details-cold-rooms.html
+2026-12-25 | new guide | https://aitmaadengineering.com/guides/ridge-eave-details-prevent-wind-driven-rain.html
+2026-12-25 | new guide | https://aitmaadengineering.com/guides/single-span-vs-multi-span-steel-sheds.html
+2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html
+2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html
+2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/steel-mezzanine-floor-cost-lahore.html
+2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html
+2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html
