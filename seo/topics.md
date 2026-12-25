@@ -52,10 +52,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Fabric-covered vs steel-clad sports halls: structural differences | service-structural-steel
 - [x] Purlin lap and sleeve connections: what they do | service-structural-steel
 - [x] Roof ridge ventilators vs turbine ventilators for sheds | service-factories
-- [ ] Fire-rated cladding and compartment walls in factories | service-warehouses
-- [ ] Insulated floor and slab details for cold rooms | service-warehouses
-- [ ] Steel shed ridge and eave details that prevent wind-driven rain | service-roofing
-- [ ] Choosing between single-span and multi-span steel sheds | service-peb
+- [x] Fire-rated cladding and compartment walls in factories | service-warehouses
+- [x] Insulated floor and slab details for cold rooms | service-warehouses
+- [x] Steel shed ridge and eave details that prevent wind-driven rain | service-roofing
+- [x] Choosing between single-span and multi-span steel sheds | service-peb
 - [ ] Floor load planning for racking in steel warehouses | service-warehouses
 - [ ] Temporary works and crane lift planning for steel erection | service-structural-steel
 - [ ] Choosing a crane capacity for erecting a steel shed | service-structural-steel
@@ -66,3 +66,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Wall cladding fixing details: sheet orientation, laps and trims | service-roofing
 - [ ] Steel column base grouting: purpose and common defects | service-structural-steel
 - [ ] Reading a steel fabricator's bill of materials | service-consultancy
+- [ ] Door and opening details in fire-rated walls: what to specify | service-warehouses
+- [ ] Vapour barrier and thermal bridge details at cold room junctions | service-warehouses
+- [ ] Valley gutters in multi-span steel roofs: sizing and overflow checks | service-roofing
+- [ ] Eave and gable trim details for steel wall cladding | service-roofing

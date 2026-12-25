@@ -265,7 +265,7 @@
   <!-- Engineering & Cost Guides -->
   <url>
     <loc>https://aitmaadengineering.com/guides/peb-cost-per-sq-ft-pakistan.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -295,13 +295,13 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -313,7 +313,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/eot-crane-industrial-shed-design.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -325,7 +325,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/steel-mezzanine-floor-cost-lahore.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -463,7 +463,7 @@
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/index.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://aitmaadengineering.com/guides/bracing-in-steel-buildings-explained.html</loc>
@@ -678,5 +678,21 @@
   <url>
     <loc>https://aitmaadengineering.com/guides/ridge-ventilators-vs-turbine-ventilators-sheds.html</loc>
     <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/fire-rated-cladding-compartment-walls-factories.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/insulated-floor-slab-details-cold-rooms.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/ridge-eave-details-prevent-wind-driven-rain.html</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://aitmaadengineering.com/guides/single-span-vs-multi-span-steel-sheds.html</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

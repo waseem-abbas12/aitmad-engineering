@@ -1,0 +1,57 @@
+{
+ "slug": "single-span-vs-multi-span-steel-sheds",
+ "crumb": "Single vs Multi-Span Sheds",
+ "title": "Single-Span vs Multi-Span Steel Sheds: How to Choose",
+ "desc": "Compare single-span and multi-span steel sheds: usable floor, column grid, steel weight, drainage and which suits your operation.",
+ "intro": "A wide steel shed can be built as one clear span or as several spans with interior columns. The choice changes usable floor area, steel weight and roof drainage. This guide explains how to compare them for your use.",
+ "svc": "service-peb",
+ "sections": [
+  {
+   "h": "What is the difference between single-span and multi-span?",
+   "answer": "A single-span shed has no interior columns across its width, while a multi-span shed has interior columns that divide the roof into several spans. The trade-off is open floor against material efficiency.",
+   "body": [
+    "In a single-span portal frame the rafters span the full width between the outer columns. In a multi-span building interior columns share the roof load, so each rafter spans a shorter distance. Our guide on portal frames and trusses explains the frame types, and the bay spacing guide explains the length direction."
+   ]
+  },
+  {
+   "h": "When does a single span work better?",
+   "answer": "Single span works best when the operation needs open floor, such as racking aisles, production lines, cranes or flexible layouts. It also avoids columns blocking forklifts.",
+   "body": [
+    "Clear span gives freedom to re-arrange the layout later, and it avoids interior column bases that can interfere with floor slabs and traffic. As width grows, rafters get deeper and heavier, so there is a practical width beyond which a single span becomes less economical.",
+    [
+     "Racking and forklift aisles without column interference",
+     "Overhead crane runways across the width",
+     "Layouts that may change over time",
+     "Simpler floor with fewer column bases"
+    ]
+   ]
+  },
+  {
+   "h": "When does multi-span make sense?",
+   "answer": "Multi-span makes sense for very wide buildings where interior columns do not disturb the work, because shorter spans use lighter rafters. The valleys it creates need good drainage design.",
+   "body": [
+    "Interior columns reduce rafter size, which can lower steel weight for wide buildings, and they can stiffen the frame against sway. The disadvantages are columns in the floor, extra foundations and internal valleys between roofs. Valley gutters need careful sizing, because blockage or overflow in a valley can leak into the building.",
+    [
+     "Wide buildings where column positions can be planned around the work",
+     "Storage with fixed layouts",
+     "Valley gutters sized and detailed for peak rain",
+     "Foundations under each interior column"
+    ],
+    "Our gutter and downpipe sizing guide helps with the valley question."
+   ]
+  },
+  {
+   "h": "How should an owner decide?",
+   "answer": "Decide by listing the floor layout, equipment and future changes first, then ask the designer to compare both options on steel weight, foundations and drainage. Do not choose by steel weight alone.",
+   "body": [
+    "Draw the intended racking, machines and traffic routes on the plan. Mark where interior columns would fall. If they would block or force compromises, clear span is often worth its extra steel. If they sit harmlessly in a pattern the work allows, multi-span can be economical. Ask for both options to be priced with the same design criteria so the comparison is fair."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Is single span always stronger than multi-span?", "No. Both can be designed to carry the same loads. The difference is how the loads are carried: long rafters in single span, shared supports in multi-span."],
+  ["Does multi-span cost less steel?", "It often reduces rafter weight for wide buildings, but interior columns, foundations and valley gutters add their own cost and work, so compare complete options."],
+  ["Can I add interior columns later to a single-span shed?", "Not casually. Adding columns changes how loads are carried and needs engineering review of the frame and foundations before any change."],
+  ["Why are valleys a concern in multi-span sheds?", "Valleys collect water from two roof slopes. If the gutter is undersized or blocked, water can overflow and leak into the building."]
+ ]
+}

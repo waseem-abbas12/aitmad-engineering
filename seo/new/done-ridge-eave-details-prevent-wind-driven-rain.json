@@ -1,0 +1,57 @@
+{
+ "slug": "ridge-eave-details-prevent-wind-driven-rain",
+ "crumb": "Ridge and Eave Details",
+ "title": "Steel Shed Ridge and Eave Details That Stop Wind-Driven Rain",
+ "desc": "Which ridge and eave details keep wind-driven rain out of steel sheds: closures, laps, ridge caps, drip edges and gutter junctions to check.",
+ "intro": "Most roof leaks in steel sheds start at the ridge, the eave or a joint, not in the middle of a sheet. Wind pushes rain sideways and upward under laps. This guide explains the details that keep that water out.",
+ "svc": "service-roofing",
+ "sections": [
+  {
+   "h": "Why do ridges and eaves leak in wind-driven rain?",
+   "answer": "Wind can push water sideways and upward into any gap, so the edges of a roof are the first places to leak. A detail that sheds rain in still air can still fail in a storm.",
+   "body": [
+    "At the ridge, sheets from both slopes meet and a gap is left under the cap for ventilation or movement. At the eave, sheets finish over the gutter. In strong wind, rain is driven up the slope and across the gap, so the detail must stop water entering rather than rely on gravity alone. Our wind load guide for Pakistan explains why edges face the highest wind suction."
+   ]
+  },
+  {
+   "h": "What ridge details help keep water out?",
+   "answer": "A ridge cap with correctly profiled closure strips, sealed laps and enough cap overlap stops water and insects entering. Fixings must be placed so the screw heads sit on the high ribs.",
+   "body": [
+    "Profiled foam or rubber closure strips fill the gap between the sheet profile and the ridge cap, and sealant is added where the manufacturer's detail calls for it. The cap is overlapped at joints and fixed with sealed fasteners at the correct spacing. If the ridge also carries a ventilator, the opening needs its own weathering detail.",
+    [
+     "Closure strips matched to the sheet profile",
+     "Cap laps in the direction of the prevailing wind",
+     "Sealed fasteners on the ribs, not in the valleys",
+     "Separate weathering around ridge ventilators"
+    ],
+    "Our guide on roof sheet fastener types and spacing explains the fixings."
+   ]
+  },
+  {
+   "h": "What eave details matter most?",
+   "answer": "The sheet must overhang into the gutter, and the eave must have a closure and drip detail so water does not run back under the sheet. Gutter capacity also affects overflow back into the roof.",
+   "body": [
+    "At the eave, the sheet end should project past the edge into the gutter so water drops cleanly. Bird or eave closures prevent wind and pests entering. Undersized gutters overflow in heavy rain and water can be driven back under the sheet end, so gutter and downpipe sizing is part of the eave detail.",
+    [
+     "Sheet overhang into the gutter",
+     "Eave closure and drip detail",
+     "Gutter and downpipes sized for peak rain",
+     "Side laps and end laps sealed as specified"
+    ]
+   ]
+  },
+  {
+   "h": "How can an owner check these details before and after erection?",
+   "answer": "Ask for the ridge and eave detail drawings before fabrication and check them on site against what is installed. A walk-through after the first heavy rain finds weak points early.",
+   "body": [
+    "Request the manufacturer's flashing and closure details, the lap lengths and the fastener schedule. During erection, photograph the ridge and eave before they are covered. After the first storm, look inside at the ridge, eave and wall junctions for stains. If you see them, fix them early. Our guide on steel roof leakage causes and repair covers diagnosis in more depth."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Why does my steel shed leak only during storms?", "In strong wind rain is driven sideways and upward under laps, ridge caps and eaves, so small gaps that stay dry in still weather can admit water during storms."],
+  ["What is a closure strip on a roof?", "A closure strip is a shaped foam or rubber piece that fills the gap between the sheet profile and a cap or flashing, helping block wind, rain and insects."],
+  ["Does a steeper roof stop wind-driven rain?", "A steeper slope helps water run off faster, but laps, closures and fasteners still need correct details, because wind can drive water into gaps on any slope."],
+  ["Who should check ridge and eave details?", "The roofing designer should specify them on drawings, and the owner or supervisor should compare the installed detail with the drawing before the roof is closed off."]
+ ]
+}
