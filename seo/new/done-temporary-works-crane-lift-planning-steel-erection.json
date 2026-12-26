@@ -1,0 +1,72 @@
+{
+ "slug": "temporary-works-crane-lift-planning-steel-erection",
+ "crumb": "Crane Lift Planning for Steel Erection",
+ "title": "Temporary Works and Crane Lift Planning for Steel Erection",
+ "desc": "What a lift plan and temporary works plan should cover when erecting a steel building: ground, rigging, stability, exclusion zones and sign-off.",
+ "intro": "Most erection incidents come from unplanned lifts and unstable partly built frames. This guide lists what a sensible lift plan and temporary works plan should cover.",
+ "svc": "service-structural-steel",
+ "related": [
+  ["steel-erection-site-safety-checklist", "steel erection site safety checklist"],
+  ["site-preparation-before-steel-building-arrives", "site preparation before steel arrives"],
+  ["bracing-in-steel-buildings-explained", "bracing in steel buildings"]
+ ],
+ "sections": [
+  {
+   "h": "What is temporary works in steel erection?",
+   "answer": "Temporary works are the supports, bracing, guys and ground preparation that hold the structure safe while it is only partly built and not yet able to carry its design loads.",
+   "body": [
+    "A steel frame becomes stable only when its bracing, purlins and connections are in place. Until then the first frames need temporary bracing or guy lines, and each stage of erection must leave the structure stable. The erection sequence from the fabricator or designer should say where temporary bracing is needed and when it can be removed.",
+    "In the UK, BS 5975 is the recognised code of practice for temporary works procedures, and the idea of a named person responsible for temporary works is a good practice anywhere."
+   ]
+  },
+  {
+   "h": "What should a lift plan include?",
+   "answer": "A lift plan states the load, the crane and its set-up, the rigging, the lifting route, the ground conditions and who is in charge of the lift.",
+   "body": [
+    [
+     "Weight of the heaviest and the most awkward pieces, including rigging weight",
+     "Crane type, radius, boom length and the capacity at that radius from the load chart",
+     "Position of the crane and the ground bearing under outriggers or tracks",
+     "Slings, shackles and spreader beams, with their working load limits",
+     "Lifting route and the exclusion zone below the load",
+     "Wind limit above which lifting stops",
+     "Names of the appointed person, crane operator and signaller"
+    ],
+    "BS 7121 is the widely used code of practice for the safe use of cranes, and the same principles apply on any site: plan the lift, use competent people, and stop if conditions change."
+   ]
+  },
+  {
+   "h": "How do you check the ground under the crane?",
+   "answer": "Ground under outriggers or tracks must be firm, level and checked for bearing capacity, because a crane on soft or disturbed ground can tilt even with a light load.",
+   "body": [
+    "Backfilled areas, trenches, drains and recent excavations are common causes of crane instability. Use outrigger mats or spreader plates that spread the load, and keep the crane away from excavation edges. Ask for ground bearing information from the geotechnical report or from a site test, and do not assume made-up ground is firm."
+   ]
+  },
+  {
+   "h": "How should the first frames and later bays be stabilised?",
+   "answer": "The first frame is braced or guyed immediately, and each later frame is tied to the previous one with purlins and bracing before the crane releases it.",
+   "body": [
+    "Erect the braced bay first so that it forms a stable box, then build outward from it. Never release a column or rafter that is only held by the crane or by loose bolts. Anchor bolts and base plates must be checked and any grout or levelling nuts must be in place as specified before columns are loaded.",
+    [
+     "Keep the erection sequence drawing on site",
+     "Tighten connections to the specified bolt tension before moving on",
+     "Fit permanent bracing as the erection advances",
+     "Do not stack roof sheets or equipment on unbraced frames"
+    ]
+   ]
+  },
+  {
+   "h": "What should be agreed before lifting starts?",
+   "answer": "Hold a briefing, confirm the lift plan with everyone involved and agree on the stop-work rules, because changes during the lift are where mistakes happen.",
+   "body": [
+    "Check that the crane has valid inspection and test records, that operators and riggers are trained, and that people not involved are outside the exclusion zone. Overhead power lines need a safe distance that follows local utility rules. If the load, the radius or the weather changes, pause and revise the plan."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Is a lift plan needed for small steel sheds?", "A written plan scaled to the job is still good practice. Even for a small shed the weight, the crane position, the ground and the rigging must be planned, because the hazards are the same."],
+  ["Who is responsible for temporary works on site?", "The contractor erecting the steel is normally responsible, with input from the fabricator or designer on the erection sequence. A named person should be assigned so that responsibility is clear."],
+  ["When can temporary bracing be removed?", "Only when the permanent bracing and connections are complete and the designer or erection sequence confirms that the structure is stable without it."],
+  ["What stops a lift?", "High wind above the limit, a change in load or radius, poor ground, a failed rigging check or anyone entering the exclusion zone should stop the lift until the plan is revised."]
+ ]
+}

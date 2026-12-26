@@ -56,10 +56,10 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [x] Insulated floor and slab details for cold rooms | service-warehouses
 - [x] Steel shed ridge and eave details that prevent wind-driven rain | service-roofing
 - [x] Choosing between single-span and multi-span steel sheds | service-peb
-- [ ] Floor load planning for racking in steel warehouses | service-warehouses
-- [ ] Temporary works and crane lift planning for steel erection | service-structural-steel
-- [ ] Choosing a crane capacity for erecting a steel shed | service-structural-steel
-- [ ] Roof slope selection for steel sheds and rain drainage | service-roofing
+- [x] Floor load planning for racking in steel warehouses | service-warehouses
+- [x] Temporary works and crane lift planning for steel erection | service-structural-steel
+- [x] Choosing a crane capacity for erecting a steel shed | service-structural-steel
+- [x] Roof slope selection for steel sheds and rain drainage | service-roofing
 - [ ] Expansion joints in long steel buildings: when are they needed | service-structural-steel
 - [ ] Preparing a brief for a steel building designer | service-consultancy
 - [ ] Gutter overflow on large steel roofs: causes and checks | service-roofing
@@ -70,3 +70,7 @@ Rules: each page answers one real question, has >=3 sections with a direct answe
 - [ ] Vapour barrier and thermal bridge details at cold room junctions | service-warehouses
 - [ ] Valley gutters in multi-span steel roofs: sizing and overflow checks | service-roofing
 - [ ] Eave and gable trim details for steel wall cladding | service-roofing
+- [ ] Roof sheet thermal expansion and fixing allowances in long steel roofs | service-roofing
+- [ ] Pallet racking aisle width and truck selection in steel warehouses | service-warehouses
+- [ ] Column base plate and holding-down bolt design basics for owners | service-structural-steel
+- [ ] Rainwater harvesting from large steel roofs: planning basics | service-roofing

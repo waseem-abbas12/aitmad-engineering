@@ -1,0 +1,70 @@
+{
+ "slug": "choosing-crane-capacity-erecting-steel-shed",
+ "crumb": "Choosing a Crane for Steel Shed Erection",
+ "title": "Choosing a Crane Capacity for Erecting a Steel Shed",
+ "desc": "How to choose crane capacity for steel shed erection: heaviest lift, radius, load chart, boom length, ground and access, and what to confirm.",
+ "intro": "Choosing a crane by its headline tonnage alone is a common mistake. This guide shows how piece weight, radius and site access decide what size of crane a shed really needs.",
+ "svc": "service-structural-steel",
+ "related": [
+  ["temporary-works-crane-lift-planning-steel-erection", "temporary works and crane lift planning"],
+  ["portal-frame-vs-truss-industrial-sheds", "portal frame vs truss"],
+  ["steel-building-project-timeline-planning", "planning a steel building timeline"]
+ ],
+ "sections": [
+  {
+   "h": "What decides the crane capacity needed?",
+   "answer": "Crane capacity is decided by the heaviest piece, the distance the crane must reach with it and the height it must be lifted to, not by the crane's maximum rated tonnage.",
+   "body": [
+    "Every crane has a load chart that shows how much it can lift at each radius and boom length. Capacity falls quickly as the radius grows, so a crane that can lift a large load close to its body may lift far less at the distance needed to place a rafter at the far end of the building.",
+    "Always select the crane from its load chart at the working radius, with a margin as required by the lifting plan, and never from the number printed on its side."
+   ]
+  },
+  {
+   "h": "What information is needed to size the crane?",
+   "answer": "You need the weights of the main pieces, the lifting points, the building height and width, and the positions where the crane can stand.",
+   "body": [
+    [
+     "Weight of the heaviest column, rafter or spliced rafter assembly, from the fabricator's drawings or shipping list",
+     "Weight of rigging, spreader beams and any lifting gear that hangs from the hook",
+     "Eave and ridge heights, and the lift height needed above them",
+     "Distance from the crane position to the farthest placement point",
+     "Whether pieces are lifted singly or as pre-assembled sections",
+     "Obstacles such as existing buildings, trees or power lines"
+    ],
+    "The fabricator can state piece weights in the erection information. Ask for it before choosing the crane, since pre-assembling rafters on the ground can reduce work at height but raises the weight of each lift."
+   ]
+  },
+  {
+   "h": "Mobile crane or other options?",
+   "answer": "Most sheds use a mobile or truck-mounted crane, while light frames may be erected with smaller equipment, and the choice depends on piece weight, height and access.",
+   "body": [
+    "A mobile crane gives flexibility on open sites. Where access is poor, a smaller crane with shorter pieces or pre-assembled sections lifted in stages may be more practical. For narrow sites, the ground, gate width and turning space may decide the crane type before capacity does."
+   ]
+  },
+  {
+   "h": "How do ground and access affect the crane?",
+   "answer": "The crane needs firm level ground for outriggers, a route to enter the site and enough clear space to extend them and swing the boom.",
+   "body": [
+    "Soft ground, drains and backfilled areas reduce what the crane can safely lift. Check the gate width, overhead clearances and the space for outrigger mats before the crane arrives. A site visit by the crane supplier is cheap insurance against an unplanned delay.",
+    [
+     "Confirm the outrigger spread and mat sizes",
+     "Plan where steel will be stored so the crane does not need to move often",
+     "Keep the crane away from excavations and unstable edges"
+    ]
+   ]
+  },
+  {
+   "h": "What should be confirmed with the crane supplier?",
+   "answer": "Confirm the load chart capacity at working radius, the inspection records of the crane, the operator's competence and who prepares the lift plan.",
+   "body": [
+    "Agree who is the appointed person for each lift, who supplies the slings and shackles, and what wind limit applies. Put the agreed crane details into the erection programme so that delivery of steel and the crane arrive together."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Can a bigger crane always do the job?", "A bigger crane has more capacity but may not fit the site, may need stronger ground and costs more to mobilise. The right crane is the smallest one that does the lifts safely at the working radius."],
+  ["Where do I find the weight of the steel pieces?", "The fabricator's shipping list or erection drawings give piece weights. Ask for them early so the crane can be chosen from real values rather than guesses."],
+  ["Does pre-assembling rafters on the ground help?", "It reduces work at height, but each lift becomes heavier and longer, which may need a larger crane or a different set-up. Compare both options in the lift plan."],
+  ["Who is responsible for the lift plan?", "The contractor carrying out the lifting is responsible for the plan, working with the crane supplier and using the erection information from the fabricator."]
+ ]
+}

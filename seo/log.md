@@ -113,3 +113,12 @@
 2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/cold-storage-construction-cost-pakistan.html
 2026-12-25 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html
 2026-12-25 | backlinks: 4 new targets, drafts in seo/outreach/2026-12-25.md; no new mentions
+2026-12-26 | new guide | https://aitmaadengineering.com/guides/racking-floor-load-planning-steel-warehouses.html
+2026-12-26 | new guide | https://aitmaadengineering.com/guides/temporary-works-crane-lift-planning-steel-erection.html
+2026-12-26 | new guide | https://aitmaadengineering.com/guides/choosing-crane-capacity-erecting-steel-shed.html
+2026-12-26 | new guide | https://aitmaadengineering.com/guides/roof-slope-selection-steel-sheds-rain-drainage.html
+2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/bracing-in-steel-buildings-explained.html
+2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/cold-room-panel-thickness-selection.html
+2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/dairy-shed-cow-comfort-design.html
+2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/fire-safety-planning-steel-warehouses.html
+2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/mezzanine-floor-load-planning-deck-types.html

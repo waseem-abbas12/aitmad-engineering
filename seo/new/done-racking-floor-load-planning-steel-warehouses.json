@@ -1,0 +1,72 @@
+{
+ "slug": "racking-floor-load-planning-steel-warehouses",
+ "crumb": "Racking Floor Load Planning",
+ "title": "Racking Floor Load Planning in Steel Warehouses",
+ "desc": "How to plan warehouse floor loads for pallet racking: baseplate point loads, slab thickness, flatness, joints and what to give the designer.",
+ "intro": "A racking layout puts heavy loads on very small footprints. This guide explains what the slab and subgrade must be designed for, and what to tell the designer before the floor is cast.",
+ "svc": "service-warehouses",
+ "related": [
+  ["warehouse-flooring-options-power-float-vdf-epoxy", "warehouse flooring options"],
+  ["geotechnical-report-what-shed-owners-should-ask", "geotechnical report questions"],
+  ["warehouse-clear-span-bay-spacing-eave-height", "bay spacing and eave height"]
+ ],
+ "sections": [
+  {
+   "h": "Why is racking a different load from a normal floor load?",
+   "answer": "Racking concentrates the weight of many pallets into a few upright baseplates, so the slab must be checked for point loads, not only for an average load per square metre.",
+   "body": [
+    "A floor rated for a general uniform load can still crack or settle under a racking upright, because each baseplate may carry a large share of the stored weight on an area not much bigger than a hand. The slab, the subbase and the soil beneath all have to carry that concentrated load without punching, excessive bending or uneven settlement.",
+    "For this reason the floor designer needs the racking layout and the loads from the racking supplier, not just a general statement that the warehouse will store pallets."
+   ]
+  },
+  {
+   "h": "What information should be given to the floor designer?",
+   "answer": "Give the designer the racking type, the upright baseplate size and spacing, the load on each upright, the aisle width and the handling equipment that will drive on the slab.",
+   "body": [
+    [
+     "Racking layout drawing with upright positions and aisle widths",
+     "Upright baseplate dimensions and the maximum vertical load per upright from the racking supplier",
+     "Number of pallet levels and the maximum pallet weight",
+     "Type of forklift, reach truck or narrow-aisle truck, with axle loads and wheel type",
+     "Any future change to the layout, since moving racking moves the point loads",
+     "Soil data from the geotechnical report"
+    ],
+    "Racking is normally designed to recognised standards such as EN 15512 for steel adjustable pallet racking, and the supplier should state which standard it follows. The floor designer then uses the load values the supplier provides."
+   ]
+  },
+  {
+   "h": "How do flatness and tolerance affect racking and trucks?",
+   "answer": "Racking needs a level slab so uprights stay plumb, and narrow-aisle trucks need an even tighter flatness, so the required flatness class must be written into the floor specification.",
+   "body": [
+    "Uneven slabs make uprights lean and reduce racking capacity, and they make high-reach trucks sway at height. Very narrow aisle systems are especially sensitive. Recognised references for industrial floors, such as the UK Concrete Society Technical Report 34 for industrial ground-floor slabs, define flatness and levelness classes for free-movement and defined-movement areas.",
+    "Decide early whether trucks will travel along fixed aisles or move freely, because the flatness requirement and the construction method follow from that."
+   ]
+  },
+  {
+   "h": "How should joints, subbase and slab thickness be handled?",
+   "answer": "Slab thickness, reinforcement, subbase and joint layout must be designed together, and racking uprights should not sit on or very close to a joint edge.",
+   "body": [
+    "Joints are weak points because the slab edge can curl or chip under repeated wheel loads. Where possible, the joint layout is planned around the racking layout so that baseplates sit away from joints. Dowelled or jointless-type slab systems exist, and the designer should choose based on the loads and the trucks.",
+    [
+     "A compacted, well-graded subbase gives uniform support under the slab",
+     "Slab thickness and reinforcement come from the designer's calculation, never from a general rule of thumb",
+     "Anchor the uprights only as the racking supplier specifies, and check that drilling does not damage reinforcement",
+     "Allow the slab to cure properly before racking is installed"
+    ]
+   ]
+  },
+  {
+   "h": "What should be checked after the slab is cast?",
+   "answer": "Before racking arrives, survey the slab for level and flatness against the specification and check that the cured strength and joint condition match the design.",
+   "body": [
+    "A floor survey gives the evidence to accept the slab or to correct it before racking is installed. Fixing a slab after racking is in place is costly and disruptive. Keep the survey results with the handover documents."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Can I use the same floor for different racking layouts later?", "Only if the original design allowed for it. Moving uprights changes where the point loads fall, so any layout change should be checked by the designer against the slab design."],
+  ["Is a thicker slab always enough for racking?", "No. Thickness is only one part of the design. Subbase quality, soil bearing, reinforcement, joint layout and flatness all affect how the floor behaves under racking and trucks."],
+  ["Who provides the racking load values?", "The racking supplier provides the load per upright and the baseplate details, based on the racking standard they design to. The floor designer uses these values in the slab design."],
+  ["Does the geotechnical report matter for a warehouse floor?", "Yes. The soil beneath the slab carries the load in the end, so soil bearing and settlement information from the geotechnical report should be shared with the floor designer."]
+ ]
+}
