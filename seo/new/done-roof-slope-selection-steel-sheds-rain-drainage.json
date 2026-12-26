@@ -1,0 +1,63 @@
+{
+ "slug": "roof-slope-selection-steel-sheds-rain-drainage",
+ "crumb": "Roof Slope Selection for Steel Sheds",
+ "title": "Roof Slope Selection for Steel Sheds and Rain Drainage",
+ "desc": "How to choose roof slope for a steel shed: sheet profile limits, laps, gutters, wind uplift, ponding risk and what to check with the designer.",
+ "intro": "Roof slope affects leaks, drainage, building height and cost. This guide explains how to choose a slope that suits the sheeting, the rainfall and the building.",
+ "svc": "service-roofing",
+ "related": [
+  ["standing-seam-vs-corrugated-roofing", "standing seam vs corrugated roofing"],
+  ["gutter-downpipe-sizing-large-roofs", "gutter and downpipe sizing"],
+  ["steel-roof-leakage-causes-repair", "steel roof leakage causes"]
+ ],
+ "sections": [
+  {
+   "h": "What roof slope do steel sheds normally use?",
+   "answer": "Many steel sheds use a gentle slope, often described as a ratio such as 1 in 10, and the right value depends on the sheet profile, the lap details and the manufacturer's minimum.",
+   "body": [
+    "Slope is stated as a ratio of rise to run, as a percentage or in degrees. A lower slope reduces the ridge height and the wall area, while a steeper slope drains faster. Each roofing system has a minimum slope given by its manufacturer, and going below it risks water entering through laps and fasteners.",
+    "Treat any figure in a general guide as a starting point and confirm the minimum slope for the actual sheet profile and sealing method with the supplier."
+   ]
+  },
+  {
+   "h": "How does the sheet profile limit the slope?",
+   "answer": "Profiles with side and end laps need enough slope to shed water before it can be pushed back through the laps, while standing seam systems can work on lower slopes because they have fewer exposed joints.",
+   "body": [
+    "Corrugated and trapezoidal sheets rely on lap overlap, sealant and fasteners to keep water out. Long runs without end laps help on low slopes, since each lap is a possible leak path. Standing seam panels have raised, mechanically seamed joints and are used where very low slopes are needed.",
+    [
+     "Check the minimum slope in the sheet manufacturer's data",
+     "Use longer sheets to reduce end laps on low slopes",
+     "Apply sealant at laps as the manufacturer requires",
+     "Use the fasteners and washers specified for the profile"
+    ]
+   ]
+  },
+  {
+   "h": "How does slope affect drainage and ponding?",
+   "answer": "A steeper slope moves water to the gutters faster, while a very low slope with blocked gutters or deflected purlins can allow water to pond on the roof.",
+   "body": [
+    "Ponding adds weight and speeds up corrosion and leaks. Sag in purlins or rafters can create low areas, so deflection limits matter on shallow roofs. Valley gutters in multi-span sheds carry the water of two roof planes and need extra attention to size and overflow. Gutter and downpipe capacity must match the roof area and rainfall intensity for the site."
+   ]
+  },
+  {
+   "h": "What else does slope change in the design?",
+   "answer": "Slope changes the wind pressure on the roof, the building height, the volume to heat or cool, the length of sheets and the detailing at ridge and eaves.",
+   "body": [
+    "Wind pressure coefficients on roofs depend on the roof angle, so the designer must use the actual slope in the wind load calculation. Steeper roofs raise the ridge, which adds wall cladding and structure height. Low slopes with long sheets mean more thermal movement, so fixing details must allow for expansion."
+   ]
+  },
+  {
+   "h": "What should you confirm before fixing the slope?",
+   "answer": "Confirm the sheet manufacturer's minimum slope, the gutter capacity, the wind design at that slope and the lap and sealing details before the frame design is final.",
+   "body": [
+    "Changing the slope after the frame is designed changes loads and details, so settle it early. Ask the designer to state the slope on the approval drawings and to confirm that the roofing system chosen is approved for it."
+   ]
+  }
+ ],
+ "faqs": [
+  ["Is a steeper roof always better for avoiding leaks?", "A steeper roof drains faster and is more forgiving, but leaks are mainly caused by poor laps, wrong fasteners and blocked gutters. Good detailing matters as much as slope."],
+  ["Can I use a very low slope with ordinary corrugated sheets?", "Only if the manufacturer approves it. Below the stated minimum slope, laps and fasteners can leak, so use the recommended profile and sealing for the slope."],
+  ["Does roof slope affect wind design?", "Yes. Wind pressure on a roof depends on its angle, so the designer must use the actual slope in the calculation."],
+  ["Who decides the roof slope?", "The building designer and the roofing supplier agree on it together, based on the frame, the sheet profile and the drainage design."]
+ ]
+}

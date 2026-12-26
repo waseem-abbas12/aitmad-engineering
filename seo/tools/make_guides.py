@@ -65,6 +65,8 @@ def build(d):
         for b in x['body']: body+=('          <ul>\n'+''.join(f'            <li>{E(i)}</li>\n' for i in b)+'          </ul>\n') if isinstance(b,list) else f'          <p>{E(b)}</p>\n'
         body+='        </article>\n'
     body+='        <article style="margin-bottom: 56px;">\n          <h2>Frequently Asked Questions</h2>\n'+''.join(f'          <h3>{E(q)}</h3>\n          <p>{E(a)}</p>\n' for q,a in d['faqs'])
+    rel=d.get('related',[]); assert len(rel)>=3 and all(os.path.exists(f'guides/{r[0]}.html') for r in rel),'need >=3 valid related guides'
+    body+='          <p>Related guides: '+', '.join(f'<a href="{r[0]}.html">{E(r[1])}</a>' for r in rel)+'.</p>\n'
     body+=f'          <p>Related: <a href="../pages/{d["svc"]}.html">our service page</a>, <a href="index.html">all engineering guides</a> and <a href="../pages/contact.html">request a quotation</a>.</p>\n        </article>\n'
     main=banner(d['crumb'],title,d['intro'])+body+'      </div>\n    </section>\n\n'+CTA+'\n  </main>'
     graph=[G0,{'@type':'Article','@id':url+'#article','mainEntityOfPage':url,'headline':title,'description':desc,'author':{'@id':B+'#business'},'publisher':{'@id':B+'#business'},'datePublished':TODAY,'dateModified':TODAY,'image':B+'assets/projects/project-1.webp'},
