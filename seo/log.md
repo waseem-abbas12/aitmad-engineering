@@ -122,3 +122,4 @@
 2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/dairy-shed-cow-comfort-design.html
 2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/fire-safety-planning-steel-warehouses.html
 2026-12-26 | improved (related guides, lastmod) | https://aitmaadengineering.com/guides/mezzanine-floor-load-planning-deck-types.html
+2026-12-26 | backlinks: 6 new targets, drafts in seo/outreach/2026-12-26.md; no new mentions
