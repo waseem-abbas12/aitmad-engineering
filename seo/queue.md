@@ -1,4 +1,9 @@
 # Queue (top first)
+- [ ] (21 Dec GSC 28d: 4 clicks, 151 impr, pos 15.1; 25 queries all 0 clicks) guides/dairy-farm-shed-cost-per-sq-ft-pakistan.html: 17 impr at pos 8, 0 clicks. Rewrite title/meta for the click; keep only costs the owner confirmed (no invented prices).
+- [ ] guides/steel-mezzanine-floor-cost-lahore.html (5 impr, pos 8) and steel-shed-quotation-checklist.html (2 impr, pos 9): same title/meta/direct-answer pass; link each from matching location/service page.
+- [ ] guides/eot-crane-industrial-shed-design.html ranks pos 3.5 (4 impr): add internal links from industries/ and homepage to lift visibility; no new pages.
+- [ ] Deep pages (pos 60-96): bolted-vs-welded, purlins-and-girts, steel-erection-site-safety, loading-dock-design: add 2-3 contextual internal links each from stronger guides; expand only with general engineering facts.
+- [ ] Brand queries "etimaad engineering" (3 impr, pos 5.7): ask owner if "Etimaad" spelling is acceptable to mention once on About page; do not add unverified claims.
 - [x] Titles <=65, descriptions <=160, image sizes (14 Dec)
 - [ ] Indexing: most URLs unknown to Google (14 Dec); watch with gsc-wizard
 - [ ] Off-page: Google Business Profile, directory listings, social profiles with same NAP
